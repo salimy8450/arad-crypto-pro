@@ -7537,6 +7537,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ERA_USDT|SHORT|EARLY|1795900890",
+      "symbol": "ERA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.06698,
+      "sl": 0.06715208595069404,
+      "tp": [
+        0.06680791404930596,
+        0.06672187107395894,
+        0.06663582809861192,
+        0.0665497851232649,
+        0.06646374214791788,
+        0.06629165619722384
+      ],
+      "created_at": 1795900890,
+      "first_candle_time": 1795901100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
