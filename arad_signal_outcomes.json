@@ -7520,6 +7520,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "NEAR_USDT|SHORT|EARLY|1795900887",
+      "symbol": "NEAR_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 2.935,
+      "sl": 2.9498630184729877,
+      "tp": [
+        2.9201369815270124,
+        2.9127054722905186
+      ],
+      "created_at": 1795900887,
+      "first_candle_time": 1795901100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
