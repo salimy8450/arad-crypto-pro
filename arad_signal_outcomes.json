@@ -7575,6 +7575,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ONE_USDT|SHORT|EARLY|1795918930",
+      "symbol": "ONE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0009068,
+      "sl": 0.0009142233514225645,
+      "tp": [
+        0.0008993766485774356,
+        0.0008956649728661533
+      ],
+      "created_at": 1795918930,
+      "first_candle_time": 1795919100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
