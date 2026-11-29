@@ -7735,6 +7735,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ZKP_USDT|SHORT|EARLY|1795978541",
+      "symbol": "ZKP_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.02679,
+      "sl": 0.026883947927509033,
+      "tp": [
+        0.02669605207249097,
+        0.026649078108736454,
+        0.026602104144981938,
+        0.02655513018122742,
+        0.026508156217472906,
+        0.026414208289963874
+      ],
+      "created_at": 1795978541,
+      "first_candle_time": 1795978800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
