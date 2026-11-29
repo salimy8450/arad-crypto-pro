@@ -39,10 +39,6 @@
     "type": "WATCH",
     "sent_at": 1795369737
   },
-  "PRL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795341939
-  },
   "BERA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795553632
@@ -85,7 +81,7 @@
   },
   "PRL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1795791055
+    "sent_at": 1795948991
   },
   "CORE_USDT|LONG": {
     "type": "WATCH",
@@ -107,10 +103,6 @@
     "type": "EARLY",
     "sent_at": 1795553627
   },
-  "MELANIA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795341936
-  },
   "XRP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795614082
@@ -130,50 +122,6 @@
   "ETH_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795646901
-  },
-  "KORU_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795314443
-  },
-  "DASH_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795314445
-  },
-  "SENT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795314445
-  },
-  "RENDER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795314447
-  },
-  "ENSO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795341938
-  },
-  "US_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795341930
-  },
-  "EVAA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795341932
-  },
-  "SAPIEN_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795341934
-  },
-  "HYPER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795341937
-  },
-  "ETHFI_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795341937
-  },
-  "CARV_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795341938
   },
   "APR_USDT|LONG": {
     "type": "WATCH",
@@ -265,7 +213,7 @@
   },
   "HOT_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1795553624
+    "sent_at": 1795948984
   },
   "2Z_USDT|LONG": {
     "type": "EARLY",
@@ -453,7 +401,7 @@
   },
   "OPG_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1795840984
+    "sent_at": 1795948990
   },
   "ETH_USDT|SHORT": {
     "type": "WATCH",
@@ -526,5 +474,29 @@
   "GALA_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795918936
+  },
+  "ME_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1795948983
+  },
+  "USELESS_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1795948986
+  },
+  "BIO_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1795948988
+  },
+  "BTW_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1795948989
+  },
+  "SEI_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795948990
+  },
+  "WCT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795948991
   }
 }
