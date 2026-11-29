@@ -7672,6 +7672,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BIO_USDT|LONG|EARLY|1795948987",
+      "symbol": "BIO_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01383,
+      "sl": 0.013781376173877922,
+      "tp": [
+        0.013878623826122078,
+        0.013902935739183117,
+        0.013927247652244156,
+        0.013951559565305196,
+        0.013975871478366235,
+        0.014024495304488313
+      ],
+      "created_at": 1795948987,
+      "first_candle_time": 1795949100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
