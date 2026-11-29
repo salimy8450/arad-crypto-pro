@@ -7592,6 +7592,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "TAO_USDT|SHORT|EARLY|1795918932",
+      "symbol": "TAO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 180.92,
+      "sl": 181.96298792238323,
+      "tp": [
+        179.87701207761674,
+        179.35551811642512
+      ],
+      "created_at": 1795918932,
+      "first_candle_time": 1795919100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
