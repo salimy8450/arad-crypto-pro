@@ -35,10 +35,6 @@
     "type": "WATCH",
     "sent_at": 1795702873
   },
-  "WLD_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795369737
-  },
   "BERA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795553632
@@ -54,14 +50,6 @@
   "ZHIPU_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795404015
-  },
-  "ARB_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795369737
-  },
-  "HYPE_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795369738
   },
   "BMNR_USDT|SHORT": {
     "type": "EARLY",
@@ -95,10 +83,6 @@
     "type": "EARLY",
     "sent_at": 1795646894
   },
-  "YB_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795369736
-  },
   "XPL_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1795553627
@@ -123,10 +107,6 @@
     "type": "WATCH",
     "sent_at": 1795646901
   },
-  "APR_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795369737
-  },
   "POL_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1795387993
@@ -141,7 +121,7 @@
   },
   "XAU_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1795667582
+    "sent_at": 1795978544
   },
   "MON_USDT|LONG": {
     "type": "EARLY",
@@ -184,8 +164,8 @@
     "sent_at": 1795481751
   },
   "ZKP_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795481752
+    "type": "EARLY",
+    "sent_at": 1795978542
   },
   "SILVER_USDT|LONG": {
     "type": "EARLY",
@@ -212,8 +192,8 @@
     "sent_at": 1795516567
   },
   "HOT_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795948984
+    "type": "WATCH",
+    "sent_at": 1795978544
   },
   "2Z_USDT|LONG": {
     "type": "EARLY",
@@ -344,8 +324,8 @@
     "sent_at": 1795755607
   },
   "OP_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795755608
+    "type": "EARLY",
+    "sent_at": 1795978537
   },
   "SQD_USDT|SHORT": {
     "type": "WATCH",
@@ -498,5 +478,21 @@
   "WCT_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795948991
+  },
+  "ZIL_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1795978540
+  },
+  "1000PEPE_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1795978543
+  },
+  "TIA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1795978543
+  },
+  "ENA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1795978545
   }
 }
