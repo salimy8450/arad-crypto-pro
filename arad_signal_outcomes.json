@@ -7558,6 +7558,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BICO_USDT|SHORT|EARLY|1795918928",
+      "symbol": "BICO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01038,
+      "sl": 0.010490142384307396,
+      "tp": [
+        0.010269857615692605,
+        0.010214786423538907
+      ],
+      "created_at": 1795918928,
+      "first_candle_time": 1795919100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
