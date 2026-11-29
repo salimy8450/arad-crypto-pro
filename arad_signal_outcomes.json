@@ -7714,6 +7714,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ZIL_USDT|SHORT|EARLY|1795978539",
+      "symbol": "ZIL_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.000835,
+      "sl": 0.0008395603408209029,
+      "tp": [
+        0.0008304396591790971,
+        0.0008281594887686458,
+        0.0008258793183581943,
+        0.0008235991479477428,
+        0.0008213189775372914,
+        0.0008167586367163885
+      ],
+      "created_at": 1795978539,
+      "first_candle_time": 1795978800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
