@@ -3,10 +3,6 @@
     "type": "WATCH",
     "sent_at": 1795516568
   },
-  "ERA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795299928
-  },
   "HMSTR_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1795404011
@@ -130,18 +126,6 @@
   "HUMA_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795734505
-  },
-  "ABBV_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795299928
-  },
-  "PHA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795299929
-  },
-  "MIRA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795299929
   },
   "ETH_USDT|LONG": {
     "type": "WATCH",
@@ -510,5 +494,37 @@
   "1000000BABYDOGE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795900893
+  },
+  "BICO_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1795918929
+  },
+  "ONE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1795918931
+  },
+  "TAO_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1795918933
+  },
+  "ILV_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795918934
+  },
+  "SSV_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795918934
+  },
+  "SUI_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795918935
+  },
+  "WAXP_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795918935
+  },
+  "GALA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1795918936
   }
 }
