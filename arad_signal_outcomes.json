@@ -7925,6 +7925,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "USUAL_USDT|LONG|EARLY|1796079399",
+      "symbol": "USUAL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.011353,
+      "sl": 0.011320854626834239,
+      "tp": [
+        0.011385145373165761,
+        0.011401218059748641,
+        0.011417290746331523,
+        0.011433363432914404,
+        0.011449436119497284,
+        0.011481581492663045
+      ],
+      "created_at": 1796079399,
+      "first_candle_time": 1796079600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
