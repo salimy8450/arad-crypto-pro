@@ -7790,6 +7790,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BAT_USDT|LONG|EARLY|1796000481",
+      "symbol": "BAT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.07384,
+      "sl": 0.07289724080765674,
+      "tp": [
+        0.07478275919234327,
+        0.0752541387885149
+      ],
+      "created_at": 1796000481,
+      "first_candle_time": 1796000700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
