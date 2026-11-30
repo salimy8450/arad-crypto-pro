@@ -7807,6 +7807,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ZHIPU_USDT|LONG|EARLY|1796031716",
+      "symbol": "ZHIPU_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 44.19,
+      "sl": 43.774282275636494,
+      "tp": [
+        44.6057177243635,
+        44.81357658654525,
+        45.021435448727004,
+        45.229294310908756,
+        45.43715317309051,
+        45.85287089745401
+      ],
+      "created_at": 1796031716,
+      "first_candle_time": 1796031900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
