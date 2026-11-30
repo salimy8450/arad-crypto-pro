@@ -7946,6 +7946,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "PARTI_USDT|LONG|EARLY|1796079401",
+      "symbol": "PARTI_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.04415,
+      "sl": 0.043981102767605106,
+      "tp": [
+        0.0443188972323949,
+        0.044403345848592346,
+        0.044487794464789794,
+        0.04457224308098724,
+        0.04465669169718469,
+        0.044825588929579586
+      ],
+      "created_at": 1796079401,
+      "first_candle_time": 1796079600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
