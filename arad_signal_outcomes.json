@@ -7849,6 +7849,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "INTC_USDT|LONG|EARLY|1796031720",
+      "symbol": "INTC_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 58.59,
+      "sl": 58.403267627780195,
+      "tp": [
+        58.77673237221981,
+        58.870098558329715
+      ],
+      "created_at": 1796031720,
+      "first_candle_time": 1796031900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
