@@ -3,10 +3,6 @@
     "type": "WATCH",
     "sent_at": 1795516568
   },
-  "HMSTR_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795404011
-  },
   "ZKC_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1795646898
@@ -44,8 +40,8 @@
     "sent_at": 1795702873
   },
   "ZHIPU_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795404015
+    "type": "EARLY",
+    "sent_at": 1796031718
   },
   "BMNR_USDT|SHORT": {
     "type": "EARLY",
@@ -110,26 +106,6 @@
   "XAU_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1796000478
-  },
-  "MON_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795404015
-  },
-  "KERNEL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795404015
-  },
-  "MINIMAX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795404016
-  },
-  "RARE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795404016
-  },
-  "TWST_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795404016
   },
   "PROM_USDT|SHORT": {
     "type": "EARLY",
@@ -377,7 +353,7 @@
   },
   "GUN_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1795840984
+    "sent_at": 1796031726
   },
   "TRUMPSOL_USDT|SHORT": {
     "type": "EARLY",
@@ -496,7 +472,35 @@
     "sent_at": 1796000483
   },
   "INTC_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796031722
+  },
+  "MANTA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796031719
+  },
+  "DRAM_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796031724
+  },
+  "HYPE_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796031726
+  },
+  "BE_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1796000483
+    "sent_at": 1796031727
+  },
+  "TAC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796031728
+  },
+  "NEAR_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796031728
+  },
+  "REZ_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796031729
   }
 }
