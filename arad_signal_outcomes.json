@@ -7866,6 +7866,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "DRAM_USDT|LONG|EARLY|1796031723",
+      "symbol": "DRAM_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 40.24,
+      "sl": 40.0881796921694,
+      "tp": [
+        40.391820307830606,
+        40.46773046174591
+      ],
+      "created_at": 1796031723,
+      "first_candle_time": 1796031900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
