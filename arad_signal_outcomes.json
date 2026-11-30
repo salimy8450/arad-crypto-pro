@@ -7756,6 +7756,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "XAU_USDT|LONG|EARLY|1796000477",
+      "symbol": "XAU_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 3693.82,
+      "sl": 3673.53309,
+      "tp": [
+        3714.1069100000004,
+        3724.250365000001
+      ],
+      "created_at": 1796000477,
+      "first_candle_time": 1796000700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
