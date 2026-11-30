@@ -7828,6 +7828,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "MANTA_USDT|LONG|EARLY|1796031718",
+      "symbol": "MANTA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.03473,
+      "sl": 0.03453647932092424,
+      "tp": [
+        0.034923520679075754,
+        0.03502028101861363,
+        0.03511704135815151,
+        0.03521380169768939,
+        0.03531056203722727,
+        0.03550408271630302
+      ],
+      "created_at": 1796031718,
+      "first_candle_time": 1796031900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
