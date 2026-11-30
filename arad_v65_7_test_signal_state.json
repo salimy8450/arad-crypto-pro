@@ -43,10 +43,6 @@
     "type": "WATCH",
     "sent_at": 1795702873
   },
-  "INIT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795387995
-  },
   "ZHIPU_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795404015
@@ -107,21 +103,13 @@
     "type": "WATCH",
     "sent_at": 1795646901
   },
-  "POL_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795387993
-  },
   "IRYS_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795481752
   },
-  "USELESS_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795387995
-  },
   "XAU_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795978544
+    "type": "EARLY",
+    "sent_at": 1796000478
   },
   "MON_USDT|LONG": {
     "type": "EARLY",
@@ -152,8 +140,8 @@
     "sent_at": 1795439691
   },
   "PAXG_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795667578
+    "type": "WATCH",
+    "sent_at": 1796000483
   },
   "LINEA_USDT|SHORT": {
     "type": "WATCH",
@@ -192,8 +180,8 @@
     "sent_at": 1795516567
   },
   "HOT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795978544
+    "type": "EARLY",
+    "sent_at": 1796000480
   },
   "2Z_USDT|LONG": {
     "type": "EARLY",
@@ -269,7 +257,7 @@
   },
   "XAUT_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1795667581
+    "sent_at": 1796000482
   },
   "SQD_USDT|LONG": {
     "type": "WATCH",
@@ -494,5 +482,21 @@
   "ENA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795978545
+  },
+  "BAT_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796000482
+  },
+  "NBIS_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796000482
+  },
+  "MSTU_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796000483
+  },
+  "INTC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796000483
   }
 }
