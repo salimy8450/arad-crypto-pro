@@ -7984,6 +7984,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "XRP_USDT|SHORT|EARLY|1796124508",
+      "symbol": "XRP_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.9592,
+      "sl": 0.9641547630228313,
+      "tp": [
+        0.9542452369771688,
+        0.9517678554657532
+      ],
+      "created_at": 1796124508,
+      "first_candle_time": 1796124600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
