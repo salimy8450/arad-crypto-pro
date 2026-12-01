@@ -1,8 +1,4 @@
 {
-  "HBAR_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795516568
-  },
   "ZKC_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1795646898
@@ -51,10 +47,6 @@
     "type": "EARLY",
     "sent_at": 1795702864
   },
-  "US_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795481750
-  },
   "PRL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795948991
@@ -68,8 +60,8 @@
     "sent_at": 1795553627
   },
   "XRP_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795614082
+    "type": "EARLY",
+    "sent_at": 1796124509
   },
   "MELANIA_USDT|SHORT": {
     "type": "WATCH",
@@ -87,33 +79,17 @@
     "type": "WATCH",
     "sent_at": 1795646901
   },
-  "IRYS_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795481752
-  },
   "XAU_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796000478
+    "type": "WATCH",
+    "sent_at": 1796124510
   },
   "PAXG_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796000483
   },
-  "LINEA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795481751
-  },
-  "MOVE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795481751
-  },
   "ZKP_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1795978542
-  },
-  "SILVER_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795516564
   },
   "SHELL_USDT|LONG": {
     "type": "WATCH",
@@ -130,10 +106,6 @@
   "RENDER_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1795702867
-  },
-  "GMT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795516567
   },
   "HOT_USDT|LONG": {
     "type": "EARLY",
@@ -213,7 +185,7 @@
   },
   "XAUT_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1796000482
+    "sent_at": 1796124510
   },
   "SQD_USDT|LONG": {
     "type": "WATCH",
@@ -497,7 +469,7 @@
   },
   "PLUME_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1796079404
+    "sent_at": 1796124512
   },
   "HOME_USDT|LONG": {
     "type": "WATCH",
@@ -506,5 +478,17 @@
   "ROBO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796079405
+  },
+  "DOT_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796124507
+  },
+  "INJ_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796124511
+  },
+  "TRUMPSOL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796124512
   }
 }
