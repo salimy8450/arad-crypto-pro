@@ -7967,6 +7967,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "DOT_USDT|SHORT|EARLY|1796124506",
+      "symbol": "DOT_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.673,
+      "sl": 0.6753342807498629,
+      "tp": [
+        0.6706657192501372,
+        0.6694985788752057
+      ],
+      "created_at": 1796124506,
+      "first_candle_time": 1796124600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
