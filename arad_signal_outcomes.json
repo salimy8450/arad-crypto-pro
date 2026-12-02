@@ -8022,6 +8022,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "HNT_USDT|LONG|EARLY|1796203254",
+      "symbol": "HNT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.2053,
+      "sl": 0.20489671411370508,
+      "tp": [
+        0.20570328588629494,
+        0.2059049288294424,
+        0.20610657177258987,
+        0.20630821471573735,
+        0.2065098576588848,
+        0.20691314354517973
+      ],
+      "created_at": 1796203254,
+      "first_candle_time": 1796203500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
