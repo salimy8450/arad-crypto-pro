@@ -8001,6 +8001,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "LAB_USDT|LONG|EARLY|1796203252",
+      "symbol": "LAB_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.0357,
+      "sl": 0.03531871201195076,
+      "tp": [
+        0.03608128798804924,
+        0.03627193198207386,
+        0.036462575976098484,
+        0.03665321997012311,
+        0.036843863964147724,
+        0.037225151952196965
+      ],
+      "created_at": 1796203252,
+      "first_candle_time": 1796203500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
