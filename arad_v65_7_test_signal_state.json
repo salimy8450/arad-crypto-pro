@@ -23,10 +23,6 @@
     "type": "WATCH",
     "sent_at": 1795702873
   },
-  "BERA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795553632
-  },
   "LINK_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1795702873
@@ -39,10 +35,6 @@
     "type": "EARLY",
     "sent_at": 1795820576
   },
-  "TAC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795553632
-  },
   "INTC_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1795702864
@@ -54,10 +46,6 @@
   "LINK_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1795646894
-  },
-  "XPL_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795553627
   },
   "XRP_USDT|SHORT": {
     "type": "EARLY",
@@ -111,41 +99,9 @@
     "type": "EARLY",
     "sent_at": 1796000480
   },
-  "2Z_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795553629
-  },
-  "SKHY_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795553631
-  },
-  "CBRS_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795553631
-  },
-  "SLP_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795553632
-  },
   "SPCX_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795614081
-  },
-  "RPL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795578790
-  },
-  "ONG_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795578790
-  },
-  "TOWNS_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795578790
-  },
-  "PAXG_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795578791
   },
   "NEAR_USDT|SHORT": {
     "type": "EARLY",
@@ -173,7 +129,7 @@
   },
   "ZEC_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1795667579
+    "sent_at": 1796203258
   },
   "SQQQ_USDT|LONG": {
     "type": "EARLY",
@@ -201,7 +157,7 @@
   },
   "TRIA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1795702872
+    "sent_at": 1796203262
   },
   "MON_USDT|SHORT": {
     "type": "WATCH",
@@ -490,5 +446,33 @@
   "TRUMPSOL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796124512
+  },
+  "LAB_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796203253
+  },
+  "HNT_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796203256
+  },
+  "RIVER_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796203260
+  },
+  "JCT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796203260
+  },
+  "HAEDAL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796203261
+  },
+  "SECZ_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796203261
+  },
+  "LTC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796203262
   }
 }
