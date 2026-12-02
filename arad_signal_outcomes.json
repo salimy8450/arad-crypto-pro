@@ -8064,6 +8064,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "RIVER_USDT|LONG|EARLY|1796203259",
+      "symbol": "RIVER_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.7306,
+      "sl": 0.7049023067996444,
+      "tp": [
+        0.7562976932003557,
+        0.7691465398005335
+      ],
+      "created_at": 1796203259,
+      "first_candle_time": 1796203500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
