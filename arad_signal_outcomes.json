@@ -8043,6 +8043,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ZEC_USDT|LONG|EARLY|1796203256",
+      "symbol": "ZEC_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 803.71,
+      "sl": 801.4280524541847,
+      "tp": [
+        805.9919475458154,
+        807.132921318723,
+        808.2738950916307,
+        809.4148688645384,
+        810.5558426374461,
+        812.8377901832614
+      ],
+      "created_at": 1796203256,
+      "first_candle_time": 1796203500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
