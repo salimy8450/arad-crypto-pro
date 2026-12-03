@@ -8081,6 +8081,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BIGTIME_USDT|LONG|EARLY|1796298476",
+      "symbol": "BIGTIME_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.003994,
+      "sl": 0.003941191288305334,
+      "tp": [
+        0.004046808711694667,
+        0.004073213067542,
+        0.004099617423389333,
+        0.004126021779236666,
+        0.004152426135083999,
+        0.004205234846778666
+      ],
+      "created_at": 1796298476,
+      "first_candle_time": 1796298600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
