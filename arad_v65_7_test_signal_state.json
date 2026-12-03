@@ -1,8 +1,4 @@
 {
-  "ZKC_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795646898
-  },
   "CORE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795755609
@@ -14,10 +10,6 @@
   "UNI_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795873226
-  },
-  "SOPH_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795614079
   },
   "BLESS_USDT|LONG": {
     "type": "WATCH",
@@ -43,17 +35,9 @@
     "type": "WATCH",
     "sent_at": 1795948991
   },
-  "LINK_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795646894
-  },
   "XRP_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1796124509
-  },
-  "MELANIA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795614080
   },
   "ACE_USDT|SHORT": {
     "type": "WATCH",
@@ -62,10 +46,6 @@
   "HUMA_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795734505
-  },
-  "ETH_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795646901
   },
   "XAU_USDT|LONG": {
     "type": "WATCH",
@@ -99,10 +79,6 @@
     "type": "EARLY",
     "sent_at": 1796000480
   },
-  "SPCX_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795614081
-  },
   "NEAR_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1795900889
@@ -111,41 +87,13 @@
     "type": "WATCH",
     "sent_at": 1795900892
   },
-  "ONG_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795646899
-  },
-  "LAYER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795667582
-  },
-  "BTC_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795646900
-  },
-  "GT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795646901
-  },
   "ZEC_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1796203258
   },
-  "SQQQ_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1795667581
-  },
-  "ANT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795667581
-  },
   "XAUT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796124510
-  },
-  "SQD_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795667582
   },
   "COHR_USDT|SHORT": {
     "type": "EARLY",
@@ -273,7 +221,7 @@
   },
   "REZ_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1795873226
+    "sent_at": 1796298481
   },
   "HOT_USDT|SHORT": {
     "type": "WATCH",
@@ -474,5 +422,29 @@
   "LTC_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796203262
+  },
+  "BIGTIME_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796298477
+  },
+  "SAHARA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796298480
+  },
+  "GOOGL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796298480
+  },
+  "CELR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796298481
+  },
+  "HBAR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796298482
+  },
+  "MINIMAX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796298482
   }
 }
