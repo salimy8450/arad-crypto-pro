@@ -8102,6 +8102,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SAHARA_USDT|LONG|EARLY|1796298478",
+      "symbol": "SAHARA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.004442,
+      "sl": 0.004339655942376396,
+      "tp": [
+        0.0045443440576236034,
+        0.004595516086435405
+      ],
+      "created_at": 1796298478,
+      "first_candle_time": 1796298600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
