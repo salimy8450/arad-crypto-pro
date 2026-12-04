@@ -8208,6 +8208,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "OGN_USDT|LONG|EARLY|1796401088",
+      "symbol": "OGN_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.017,
+      "sl": 0.01689804900498277,
+      "tp": [
+        0.017101950995017233,
+        0.01715292649252585
+      ],
+      "created_at": 1796401088,
+      "first_candle_time": 1796401200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
