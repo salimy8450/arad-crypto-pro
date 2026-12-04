@@ -8140,6 +8140,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "MU_USDT|SHORT|EARLY|1796369297",
+      "symbol": "MU_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 722.55,
+      "sl": 730.344116577224,
+      "tp": [
+        714.7558834227759,
+        710.8588251341639
+      ],
+      "created_at": 1796369297,
+      "first_candle_time": 1796369400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
