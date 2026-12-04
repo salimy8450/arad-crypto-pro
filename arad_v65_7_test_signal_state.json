@@ -7,10 +7,6 @@
     "type": "EARLY",
     "sent_at": 1796031718
   },
-  "BMNR_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795820576
-  },
   "PRL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795948991
@@ -30,10 +26,6 @@
   "ZKP_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1795978542
-  },
-  "BNB_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795820582
   },
   "HOT_USDT|LONG": {
     "type": "EARLY",
@@ -62,34 +54,6 @@
   "OP_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1795978537
-  },
-  "LAYER_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795820578
-  },
-  "MSTU_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795820580
-  },
-  "OPG_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795820584
-  },
-  "BTC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795820584
-  },
-  "SAGA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795820585
-  },
-  "AT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795820585
-  },
-  "WCT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795820586
   },
   "USUAL_USDT|LONG": {
     "type": "EARLY",
@@ -406,5 +370,13 @@
   "XAN_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796401093
+  },
+  "ANT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796426487
+  },
+  "HYPE_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796426488
   }
 }
