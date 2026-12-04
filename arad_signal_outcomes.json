@@ -8225,6 +8225,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "CORE_USDT|LONG|EARLY|1796401090",
+      "symbol": "CORE_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.00639,
+      "sl": 0.006288105929541114,
+      "tp": [
+        0.006491894070458886,
+        0.0065428411056883285
+      ],
+      "created_at": 1796401090,
+      "first_candle_time": 1796401200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
