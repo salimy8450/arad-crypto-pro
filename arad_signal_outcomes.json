@@ -8157,6 +8157,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SOXSX_USDT|SHORT|EARLY|1796401082",
+      "symbol": "SOXSX_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 46.48,
+      "sl": 47.64415339714366,
+      "tp": [
+        45.31584660285633,
+        44.7337699042845
+      ],
+      "created_at": 1796401082,
+      "first_candle_time": 1796401200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
