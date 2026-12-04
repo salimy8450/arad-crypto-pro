@@ -8191,6 +8191,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ARM_USDT|LONG|EARLY|1796401087",
+      "symbol": "ARM_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 162.21,
+      "sl": 159.67742871731235,
+      "tp": [
+        164.74257128268766,
+        166.00885692403148
+      ],
+      "created_at": 1796401087,
+      "first_candle_time": 1796401200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
