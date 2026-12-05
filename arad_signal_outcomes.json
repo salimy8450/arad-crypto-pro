@@ -8263,6 +8263,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "CVC_USDT|LONG|EARLY|1796445179",
+      "symbol": "CVC_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01248,
+      "sl": 0.012284005196416783,
+      "tp": [
+        0.012675994803583217,
+        0.012773992205374826,
+        0.012871989607166434,
+        0.012969987008958041,
+        0.01306798441074965,
+        0.013263979214332868
+      ],
+      "created_at": 1796445179,
+      "first_candle_time": 1796445300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
