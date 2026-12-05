@@ -8326,6 +8326,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "CELR_USDT|LONG|EARLY|1796445186",
+      "symbol": "CELR_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.00155,
+      "sl": 0.0015271412356266973,
+      "tp": [
+        0.0015728587643733026,
+        0.001584288146559954,
+        0.0015957175287466053,
+        0.0016071469109332566,
+        0.001618576293119908,
+        0.0016414350574932106
+      ],
+      "created_at": 1796445186,
+      "first_candle_time": 1796445300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
