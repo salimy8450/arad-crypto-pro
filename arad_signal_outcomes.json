@@ -8347,6 +8347,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "UAI_USDT|LONG|EARLY|1796506382",
+      "symbol": "UAI_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.03119,
+      "sl": 0.028888667255080616,
+      "tp": [
+        0.03349133274491938,
+        0.03464199911737907
+      ],
+      "created_at": 1796506382,
+      "first_candle_time": 1796506500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
