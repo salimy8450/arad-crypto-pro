@@ -67,21 +67,9 @@
     "type": "WATCH",
     "sent_at": 1795948990
   },
-  "ETH_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795840984
-  },
   "GUN_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796031726
-  },
-  "TRUMPSOL_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795873225
-  },
-  "SSV_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1795873225
   },
   "REZ_USDT|SHORT": {
     "type": "WATCH",
@@ -90,10 +78,6 @@
   "HOT_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1795900894
-  },
-  "ICP_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795873226
   },
   "ERA_USDT|SHORT": {
     "type": "EARLY",
@@ -410,5 +394,25 @@
   "WLFI_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796445189
+  },
+  "ZEREBRO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796478152
+  },
+  "ZHIPU_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796478153
+  },
+  "APR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796478153
+  },
+  "UAI_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796478154
+  },
+  "MON_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796478154
   }
 }
