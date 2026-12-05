@@ -8305,6 +8305,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ETH_USDT|LONG|EARLY|1796445183",
+      "symbol": "ETH_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 1408.71,
+      "sl": 1393.2721909595987,
+      "tp": [
+        1424.1478090404014,
+        1431.866713560602,
+        1439.5856180808028,
+        1447.3045226010036,
+        1455.0234271212041,
+        1470.4612361616055
+      ],
+      "created_at": 1796445183,
+      "first_candle_time": 1796445300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
