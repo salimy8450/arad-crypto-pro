@@ -31,14 +31,6 @@
     "type": "EARLY",
     "sent_at": 1796000480
   },
-  "NEAR_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795900889
-  },
-  "SOL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795900892
-  },
   "ZEC_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1796203258
@@ -74,22 +66,6 @@
   "REZ_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796298481
-  },
-  "HOT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795900894
-  },
-  "ERA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1795900891
-  },
-  "PUMPFUN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795900892
-  },
-  "1000000BABYDOGE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1795900893
   },
   "BICO_USDT|SHORT": {
     "type": "EARLY",
@@ -408,11 +384,35 @@
     "sent_at": 1796478153
   },
   "UAI_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796478154
+    "type": "EARLY",
+    "sent_at": 1796506383
   },
   "MON_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796478154
+  },
+  "MON_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796506385
+  },
+  "STRK_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796506386
+  },
+  "VVV_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796506386
+  },
+  "SILVER_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796506386
+  },
+  "ZIL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796506387
+  },
+  "CT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796506387
   }
 }
