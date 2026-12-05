@@ -61,7 +61,7 @@
   },
   "ARB_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1795900893
+    "sent_at": 1796445188
   },
   "OPG_USDT|LONG": {
     "type": "WATCH",
@@ -377,6 +377,38 @@
   },
   "HYPE_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796426488
+    "sent_at": 1796445188
+  },
+  "XRP_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796445178
+  },
+  "CVC_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796445180
+  },
+  "BTC_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796445182
+  },
+  "ETH_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796445185
+  },
+  "CELR_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796445187
+  },
+  "TWST_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796445187
+  },
+  "USUAL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796445189
+  },
+  "WLFI_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796445189
   }
 }
