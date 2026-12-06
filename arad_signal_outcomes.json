@@ -8381,6 +8381,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "WLFI_USDT|SHORT|EARLY|1796524963",
+      "symbol": "WLFI_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.00715,
+      "sl": 0.007221574347064779,
+      "tp": [
+        0.007078425652935221,
+        0.007042638479402831,
+        0.0070068513058704415,
+        0.006971064132338052,
+        0.006935276958805662,
+        0.006863702611740883
+      ],
+      "created_at": 1796524963,
+      "first_candle_time": 1796525100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
