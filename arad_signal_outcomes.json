@@ -8402,6 +8402,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SHIB_USDT|SHORT|EARLY|1796554612",
+      "symbol": "SHIB_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 3.106e-06,
+      "sl": 3.1190037000880508e-06,
+      "tp": [
+        3.0929962999119492e-06,
+        3.086494449867924e-06,
+        3.0799925998238985e-06,
+        3.073490749779873e-06,
+        3.0669888997358477e-06,
+        3.053985199647797e-06
+      ],
+      "created_at": 1796554612,
+      "first_candle_time": 1796554800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
