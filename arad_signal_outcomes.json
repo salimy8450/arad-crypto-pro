@@ -8423,6 +8423,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SOL_USDT|LONG|CONFIRMED|1796554615",
+      "symbol": "SOL_USDT",
+      "direction": "LONG",
+      "alert_type": "CONFIRMED",
+      "entry": 59.88,
+      "sl": 59.5143844245746,
+      "tp": [
+        60.245615575425404,
+        60.42842336313811,
+        60.611231150850806,
+        60.7940389385635,
+        60.97684672627621,
+        61.34246230170161
+      ],
+      "created_at": 1796554615,
+      "first_candle_time": 1796554800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
