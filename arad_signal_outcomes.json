@@ -8715,6 +8715,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "1000000BABYDOGE_USDT|LONG|EARLY|1796685837",
+      "symbol": "1000000BABYDOGE_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.0002146,
+      "sl": 0.0002130304911585017,
+      "tp": [
+        0.0002161695088414983,
+        0.00021695426326224745
+      ],
+      "created_at": 1796685837,
+      "first_candle_time": 1796685900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
