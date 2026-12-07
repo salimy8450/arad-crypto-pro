@@ -8482,6 +8482,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BOME_USDT|SHORT|EARLY|1796605787",
+      "symbol": "BOME_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0004092,
+      "sl": 0.0004135014699872744,
+      "tp": [
+        0.00040489853001272566,
+        0.0004027477950190885,
+        0.0004005970600254513,
+        0.00039844632503181407,
+        0.0003962955900381769,
+        0.00039199412005090254
+      ],
+      "created_at": 1796605787,
+      "first_candle_time": 1796605800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
