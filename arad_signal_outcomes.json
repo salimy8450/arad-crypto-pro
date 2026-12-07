@@ -8681,6 +8681,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "LINK_USDT|LONG|EARLY|1796685832",
+      "symbol": "LINK_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 7.486,
+      "sl": 7.416745931843838,
+      "tp": [
+        7.555254068156161,
+        7.5898811022342425
+      ],
+      "created_at": 1796685832,
+      "first_candle_time": 1796685900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
