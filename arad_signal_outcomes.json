@@ -8554,6 +8554,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "LTC_USDT|SHORT|EARLY|1796636866",
+      "symbol": "LTC_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 34.94,
+      "sl": 35.19031751619264,
+      "tp": [
+        34.68968248380735,
+        34.56452372571103,
+        34.43936496761471,
+        34.31420620951839,
+        34.18904745142206,
+        33.93872993522942
+      ],
+      "created_at": 1796636866,
+      "first_candle_time": 1796637000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
