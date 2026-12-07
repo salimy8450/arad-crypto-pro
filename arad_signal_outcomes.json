@@ -8503,6 +8503,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "TIA_USDT|SHORT|EARLY|1796605790",
+      "symbol": "TIA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.2558,
+      "sl": 0.25886120223464015,
+      "tp": [
+        0.2527387977653599,
+        0.25120819664803984
+      ],
+      "created_at": 1796605790,
+      "first_candle_time": 1796605800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
