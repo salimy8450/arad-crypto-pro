@@ -8461,6 +8461,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "RAVE_USDT|SHORT|EARLY|1796605785",
+      "symbol": "RAVE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0741,
+      "sl": 0.07529451949225299,
+      "tp": [
+        0.072905480507747,
+        0.07230822076162051,
+        0.07171096101549401,
+        0.07111370126936752,
+        0.07051644152324102,
+        0.06932192203098803
+      ],
+      "created_at": 1796605785,
+      "first_candle_time": 1796605800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
