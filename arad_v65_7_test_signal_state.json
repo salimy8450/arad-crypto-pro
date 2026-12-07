@@ -15,14 +15,6 @@
     "type": "WATCH",
     "sent_at": 1796124510
   },
-  "PAXG_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796000483
-  },
-  "HOT_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796000480
-  },
   "ZEC_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1796203258
@@ -54,18 +46,6 @@
   "SUI_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796401093
-  },
-  "BAT_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796000482
-  },
-  "NBIS_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796000482
-  },
-  "MSTU_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796000483
   },
   "INTC_USDT|LONG": {
     "type": "EARLY",
@@ -233,7 +213,7 @@
   },
   "SAHARA_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796401092
+    "sent_at": 1796605798
   },
   "CFX_USDT|SHORT": {
     "type": "WATCH",
@@ -260,8 +240,8 @@
     "sent_at": 1796445178
   },
   "CVC_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796445180
+    "type": "WATCH",
+    "sent_at": 1796605797
   },
   "BTC_USDT|LONG": {
     "type": "EARLY",
@@ -386,5 +366,37 @@
   "ILV_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796583747
+  },
+  "RAVE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796605786
+  },
+  "BOME_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796605789
+  },
+  "TIA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796605791
+  },
+  "WLD_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796605794
+  },
+  "TAC_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796605796
+  },
+  "EUL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796605797
+  },
+  "ZEC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796605797
+  },
+  "WCT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796605801
   }
 }
