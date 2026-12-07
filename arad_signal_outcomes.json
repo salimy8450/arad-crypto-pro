@@ -8609,6 +8609,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "DOGE_USDT|SHORT|EARLY|1796636873",
+      "symbol": "DOGE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.05029,
+      "sl": 0.050830140400666385,
+      "tp": [
+        0.04974985959933362,
+        0.049479789399000426
+      ],
+      "created_at": 1796636873,
+      "first_candle_time": 1796637000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
