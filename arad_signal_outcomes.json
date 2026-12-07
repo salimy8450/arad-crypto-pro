@@ -8698,6 +8698,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "UNI_USDT|LONG|EARLY|1796685834",
+      "symbol": "UNI_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 3.942,
+      "sl": 3.916531769276359,
+      "tp": [
+        3.9674682307236413,
+        3.980202346085462
+      ],
+      "created_at": 1796685834,
+      "first_candle_time": 1796685900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
