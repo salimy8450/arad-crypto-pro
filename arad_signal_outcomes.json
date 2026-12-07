@@ -8664,6 +8664,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SOL_USDT|LONG|EARLY|1796685830",
+      "symbol": "SOL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 59.54,
+      "sl": 58.85046927384046,
+      "tp": [
+        60.22953072615954,
+        60.57429608923931
+      ],
+      "created_at": 1796685830,
+      "first_candle_time": 1796685900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
