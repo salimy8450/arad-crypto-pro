@@ -23,10 +23,6 @@
     "type": "WATCH",
     "sent_at": 1796203262
   },
-  "USUAL_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796079401
-  },
   "ARB_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796445188
@@ -43,33 +39,9 @@
     "type": "WATCH",
     "sent_at": 1796583747
   },
-  "REZ_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796079398
-  },
-  "PARTI_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796079403
-  },
-  "SENT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796079403
-  },
-  "FOGO_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796079404
-  },
   "PLUME_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796124512
-  },
-  "HOME_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796079405
-  },
-  "ROBO_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796079405
   },
   "DOT_USDT|SHORT": {
     "type": "EARLY",
@@ -312,8 +284,8 @@
     "sent_at": 1796554615
   },
   "SOL_USDT|LONG": {
-    "type": "CONFIRMED",
-    "sent_at": 1796554617
+    "type": "EARLY",
+    "sent_at": 1796685831
   },
   "PUMPFUN_USDT|LONG": {
     "type": "EARLY",
@@ -344,8 +316,8 @@
     "sent_at": 1796605789
   },
   "TIA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796605791
+    "type": "WATCH",
+    "sent_at": 1796685840
   },
   "WLD_USDT|SHORT": {
     "type": "EARLY",
@@ -382,5 +354,37 @@
   "SNDK_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796636878
+  },
+  "EIGEN_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796685829
+  },
+  "LINK_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796685834
+  },
+  "UNI_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796685836
+  },
+  "1000000BABYDOGE_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796685838
+  },
+  "USELESS_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796685839
+  },
+  "REZ_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796685839
+  },
+  "ENA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796685840
+  },
+  "PLUME_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796685841
   }
 }
