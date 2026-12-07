@@ -8537,6 +8537,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "TAC_USDT|SHORT|EARLY|1796605795",
+      "symbol": "TAC_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.000851,
+      "sl": 0.0008624559689010522,
+      "tp": [
+        0.0008395440310989478,
+        0.0008338160466484217
+      ],
+      "created_at": 1796605795,
+      "first_candle_time": 1796605800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
