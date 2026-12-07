@@ -3,10 +3,6 @@
     "type": "EARLY",
     "sent_at": 1796369296
   },
-  "ZHIPU_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796031718
-  },
   "XRP_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1796124509
@@ -35,41 +31,13 @@
     "type": "WATCH",
     "sent_at": 1796445188
   },
-  "GUN_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796031726
-  },
   "REZ_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796298481
   },
   "SUI_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796401093
-  },
-  "INTC_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1796031722
-  },
-  "MANTA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796031719
-  },
-  "DRAM_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796031724
-  },
-  "HYPE_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796031726
-  },
-  "BE_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796031727
-  },
-  "TAC_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796031728
+    "sent_at": 1796636877
   },
   "NEAR_USDT|LONG": {
     "type": "WATCH",
@@ -140,8 +108,8 @@
     "sent_at": 1796203261
   },
   "LTC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796203262
+    "type": "EARLY",
+    "sent_at": 1796636868
   },
   "BIGTIME_USDT|LONG": {
     "type": "EARLY",
@@ -168,8 +136,8 @@
     "sent_at": 1796298482
   },
   "MU_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796369298
+    "type": "WATCH",
+    "sent_at": 1796636877
   },
   "ARM_USDT|SHORT": {
     "type": "WATCH",
@@ -321,7 +289,7 @@
   },
   "ANT_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796524967
+    "sent_at": 1796636879
   },
   "ADA_USDT|LONG": {
     "type": "WATCH",
@@ -389,7 +357,7 @@
   },
   "EUL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796605797
+    "sent_at": 1796636878
   },
   "ZEC_USDT|SHORT": {
     "type": "WATCH",
@@ -398,5 +366,21 @@
   "WCT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796605801
+  },
+  "PUMPFUN_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796636870
+  },
+  "ETH_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796636872
+  },
+  "DOGE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796636875
+  },
+  "SNDK_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796636878
   }
 }
