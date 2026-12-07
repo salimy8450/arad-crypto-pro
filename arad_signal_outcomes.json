@@ -8643,6 +8643,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "EIGEN_USDT|SHORT|EARLY|1796685827",
+      "symbol": "EIGEN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0695,
+      "sl": 0.0701601123267055,
+      "tp": [
+        0.0688398876732945,
+        0.06850983150994175,
+        0.068179775346589,
+        0.06784971918323626,
+        0.0675196630198835,
+        0.066859550693178
+      ],
+      "created_at": 1796685827,
+      "first_candle_time": 1796685900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
