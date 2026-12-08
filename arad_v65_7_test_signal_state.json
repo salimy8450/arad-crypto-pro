@@ -3,21 +3,9 @@
     "type": "EARLY",
     "sent_at": 1796369296
   },
-  "XRP_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796124509
-  },
-  "XAU_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796124510
-  },
   "ZEC_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1796203258
-  },
-  "XAUT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796124510
   },
   "TRIA_USDT|LONG": {
     "type": "WATCH",
@@ -38,22 +26,6 @@
   "NEAR_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796583747
-  },
-  "PLUME_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796124512
-  },
-  "DOT_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796124507
-  },
-  "INJ_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796124511
-  },
-  "TRUMPSOL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796124512
   },
   "LAB_USDT|LONG": {
     "type": "EARLY",
@@ -93,7 +65,7 @@
   },
   "GOOGL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796298480
+    "sent_at": 1796762488
   },
   "CELR_USDT|SHORT": {
     "type": "WATCH",
@@ -402,5 +374,33 @@
   "USUAL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796718244
+  },
+  "POWER_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796762483
+  },
+  "MELANIA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796762485
+  },
+  "BE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796762488
+  },
+  "WAL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796762489
+  },
+  "NVDA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796762489
+  },
+  "POL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796762490
+  },
+  "TWST_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796762490
   }
 }
