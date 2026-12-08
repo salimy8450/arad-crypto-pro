@@ -8795,6 +8795,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "POWER_USDT|SHORT|EARLY|1796762481",
+      "symbol": "POWER_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.10969,
+      "sl": 0.11536381246807219,
+      "tp": [
+        0.1040161875319278,
+        0.10117928129789171
+      ],
+      "created_at": 1796762481,
+      "first_candle_time": 1796762700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
