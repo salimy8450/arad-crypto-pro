@@ -8732,6 +8732,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "RVN_USDT|LONG|EARLY|1796718235",
+      "symbol": "RVN_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.000617,
+      "sl": 0.000611555733691298,
+      "tp": [
+        0.0006224442663087021,
+        0.000625166399463053,
+        0.0006278885326174041,
+        0.0006306106657717552,
+        0.0006333327989261062,
+        0.0006387770652348082
+      ],
+      "created_at": 1796718235,
+      "first_candle_time": 1796718300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
