@@ -8812,6 +8812,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "MELANIA_USDT|LONG|EARLY|1796762484",
+      "symbol": "MELANIA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.04452,
+      "sl": 0.04436730496389512,
+      "tp": [
+        0.044672695036104874,
+        0.04474904255415731,
+        0.04482539007220975,
+        0.04490173759026219,
+        0.04497808510831463,
+        0.045130780144419506
+      ],
+      "created_at": 1796762484,
+      "first_candle_time": 1796762700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
