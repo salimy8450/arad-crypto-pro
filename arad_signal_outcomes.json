@@ -8833,6 +8833,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BE_USDT|SHORT|EARLY|1796762486",
+      "symbol": "BE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 188.67,
+      "sl": 189.29680538883284,
+      "tp": [
+        188.04319461116714,
+        187.7297919167507,
+        187.4163892223343,
+        187.10298652791786,
+        186.78958383350144,
+        186.1627784446686
+      ],
+      "created_at": 1796762486,
+      "first_candle_time": 1796762700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
