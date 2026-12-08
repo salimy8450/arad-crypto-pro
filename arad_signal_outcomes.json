@@ -8753,6 +8753,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "REZ_USDT|SHORT|EARLY|1796718238",
+      "symbol": "REZ_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.002408,
+      "sl": 0.002427349830273671,
+      "tp": [
+        0.002388650169726329,
+        0.0023789752545894933,
+        0.002369300339452658,
+        0.0023596254243158222,
+        0.0023499505091789867,
+        0.0023306006789053156
+      ],
+      "created_at": 1796718238,
+      "first_candle_time": 1796718300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
