@@ -8774,6 +8774,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "PIXEL_USDT|LONG|EARLY|1796718240",
+      "symbol": "PIXEL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.002418,
+      "sl": 0.0024115769514984065,
+      "tp": [
+        0.0024244230485015936,
+        0.0024276345727523903,
+        0.002430846097003187,
+        0.002434057621253984,
+        0.0024372691455047807,
+        0.0024436921940063742
+      ],
+      "created_at": 1796718240,
+      "first_candle_time": 1796718300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
