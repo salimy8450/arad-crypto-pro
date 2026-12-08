@@ -28,8 +28,8 @@
     "sent_at": 1796445188
   },
   "REZ_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796298481
+    "type": "EARLY",
+    "sent_at": 1796718239
   },
   "SUI_USDT|SHORT": {
     "type": "EARLY",
@@ -101,7 +101,7 @@
   },
   "HBAR_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796298482
+    "sent_at": 1796718244
   },
   "MINIMAX_USDT|LONG": {
     "type": "WATCH",
@@ -137,7 +137,7 @@
   },
   "DOT_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1796554614
+    "sent_at": 1796718243
   },
   "ARM_USDT|LONG": {
     "type": "EARLY",
@@ -305,7 +305,7 @@
   },
   "ILV_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1796583747
+    "sent_at": 1796718242
   },
   "RAVE_USDT|SHORT": {
     "type": "EARLY",
@@ -386,5 +386,21 @@
   "PLUME_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796685841
+  },
+  "RVN_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796718237
+  },
+  "PIXEL_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796718242
+  },
+  "FET_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1796718243
+  },
+  "USUAL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796718244
   }
 }
