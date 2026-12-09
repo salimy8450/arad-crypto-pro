@@ -8934,6 +8934,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SUI_USDT|SHORT|EARLY|1796792802",
+      "symbol": "SUI_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.5857,
+      "sl": 0.586999732014755,
+      "tp": [
+        0.584400267985245,
+        0.5837504019778675,
+        0.58310053597049,
+        0.5824506699631126,
+        0.5818008039557351,
+        0.5805010719409801
+      ],
+      "created_at": 1796792802,
+      "first_candle_time": 1796793000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
