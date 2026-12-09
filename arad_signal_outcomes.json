@@ -8913,6 +8913,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "LINK_USDT|SHORT|EARLY|1796792801",
+      "symbol": "LINK_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 7.177,
+      "sl": 7.187958959637834,
+      "tp": [
+        7.166041040362165,
+        7.160561560543248,
+        7.1550820807243305,
+        7.149602600905413,
+        7.144123121086496,
+        7.133164161448661
+      ],
+      "created_at": 1796792801,
+      "first_candle_time": 1796793000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
