@@ -8854,6 +8854,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SOXL_USDT|LONG|EARLY|1796792795",
+      "symbol": "SOXL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 31.12,
+      "sl": 30.65986231862387,
+      "tp": [
+        31.580137681376133,
+        31.8102065220642
+      ],
+      "created_at": 1796792795,
+      "first_candle_time": 1796793000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
