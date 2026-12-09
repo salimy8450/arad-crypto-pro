@@ -8871,6 +8871,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BTC_USDT|SHORT|EARLY|1796792797",
+      "symbol": "BTC_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 47519.9,
+      "sl": 47599.246674354195,
+      "tp": [
+        47440.55332564581,
+        47400.87998846871,
+        47361.20665129161,
+        47321.53331411452,
+        47281.85997693742,
+        47202.513302583226
+      ],
+      "created_at": 1796792797,
+      "first_candle_time": 1796793000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
