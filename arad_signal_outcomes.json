@@ -8955,6 +8955,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "IOTX_USDT|LONG|EARLY|1796842417",
+      "symbol": "IOTX_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.004268,
+      "sl": 0.003926900475855239,
+      "tp": [
+        0.004609099524144761,
+        0.004779649286217141
+      ],
+      "created_at": 1796842417,
+      "first_candle_time": 1796842500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
