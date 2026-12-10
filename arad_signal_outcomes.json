@@ -9023,6 +9023,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ROBO_USDT|SHORT|EARLY|1796889638",
+      "symbol": "ROBO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.002478,
+      "sl": 0.002515610523853807,
+      "tp": [
+        0.0024403894761461935,
+        0.00242158421421929
+      ],
+      "created_at": 1796889638,
+      "first_candle_time": 1796889900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
