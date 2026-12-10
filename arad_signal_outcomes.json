@@ -8989,6 +8989,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "PAXG_USDT|SHORT|EARLY|1796889633",
+      "symbol": "PAXG_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 3744.52,
+      "sl": 3762.36226,
+      "tp": [
+        3726.67774,
+        3717.7566100000004
+      ],
+      "created_at": 1796889633,
+      "first_candle_time": 1796889900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
