@@ -9040,6 +9040,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "HYPER_USDT|SHORT|EARLY|1796889641",
+      "symbol": "HYPER_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.03381,
+      "sl": 0.03399329948284857,
+      "tp": [
+        0.03362670051715143,
+        0.033535050775727146
+      ],
+      "created_at": 1796889641,
+      "first_candle_time": 1796889900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
