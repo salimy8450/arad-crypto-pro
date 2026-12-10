@@ -9057,6 +9057,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ICP_USDT|SHORT|EARLY|1796889644",
+      "symbol": "ICP_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 1.613,
+      "sl": 1.6203492117785623,
+      "tp": [
+        1.6056507882214377,
+        1.6019761823321566
+      ],
+      "created_at": 1796889644,
+      "first_candle_time": 1796889900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
