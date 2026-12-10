@@ -9006,6 +9006,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "TRIA_USDT|LONG|EARLY|1796889636",
+      "symbol": "TRIA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.002284,
+      "sl": 0.0022550838010093337,
+      "tp": [
+        0.0023129161989906663,
+        0.0023273742984859995
+      ],
+      "created_at": 1796889636,
+      "first_candle_time": 1796889900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
