@@ -28,8 +28,8 @@
     "sent_at": 1796298477
   },
   "SAHARA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796298480
+    "type": "WATCH",
+    "sent_at": 1796889647
   },
   "GOOGL_USDT|SHORT": {
     "type": "WATCH",
@@ -414,5 +414,41 @@
   "NFLX_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796842422
+  },
+  "PAXG_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796889635
+  },
+  "TRIA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1796889637
+  },
+  "ROBO_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796889640
+  },
+  "HYPER_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796889643
+  },
+  "ICP_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1796889645
+  },
+  "ZEC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796889646
+  },
+  "FOGO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796889646
+  },
+  "ARB_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796889647
+  },
+  "APT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1796889648
   }
 }
