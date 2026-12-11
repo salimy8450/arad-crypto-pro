@@ -9112,6 +9112,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "WLD_USDT|SHORT|EARLY|1796952106",
+      "symbol": "WLD_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.2027,
+      "sl": 0.203210784238668,
+      "tp": [
+        0.20218921576133198,
+        0.20193382364199797,
+        0.20167843152266396,
+        0.20142303940332995,
+        0.20116764728399594,
+        0.20065686304532793
+      ],
+      "created_at": 1796952106,
+      "first_candle_time": 1796952300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
