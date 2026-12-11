@@ -9074,6 +9074,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BERA_USDT|SHORT|EARLY|1796952101",
+      "symbol": "BERA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.06191,
+      "sl": 0.06214086706999894,
+      "tp": [
+        0.06167913293000106,
+        0.061563699395001587,
+        0.06144826586000212,
+        0.061332832325002654,
+        0.06121739879000318,
+        0.06098653172000424
+      ],
+      "created_at": 1796952101,
+      "first_candle_time": 1796952300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
