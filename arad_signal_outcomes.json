@@ -9133,6 +9133,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "LTC_USDT|LONG|EARLY|1797007023",
+      "symbol": "LTC_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 37.89,
+      "sl": 37.558934890711775,
+      "tp": [
+        38.221065109288226,
+        38.386597663932335,
+        38.55213021857645,
+        38.71766277322057,
+        38.88319532786468,
+        39.2142604371529
+      ],
+      "created_at": 1797007023,
+      "first_candle_time": 1797007200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
