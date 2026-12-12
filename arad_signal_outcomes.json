@@ -9175,6 +9175,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "GT_USDT|SHORT|EARLY|1797064049",
+      "symbol": "GT_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 6.247,
+      "sl": 6.255057166792497,
+      "tp": [
+        6.238942833207503,
+        6.234914249811254,
+        6.230885666415006,
+        6.226857083018757,
+        6.2228284996225085,
+        6.214771332830011
+      ],
+      "created_at": 1797064049,
+      "first_candle_time": 1797064200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
