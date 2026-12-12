@@ -1,8 +1,4 @@
 {
-  "ARB_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796445188
-  },
   "REZ_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1796718239
@@ -51,41 +47,17 @@
     "type": "WATCH",
     "sent_at": 1796605798
   },
-  "ANT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796426487
-  },
   "HYPE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796952108
-  },
-  "XRP_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796445178
   },
   "CVC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796605797
   },
-  "BTC_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796445182
-  },
-  "ETH_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796445185
-  },
   "CELR_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796554614
-  },
-  "TWST_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796445187
-  },
-  "USUAL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796445189
   },
   "WLFI_USDT|SHORT": {
     "type": "EARLY",
@@ -201,7 +173,7 @@
   },
   "TIA_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796792805
+    "sent_at": 1797064051
   },
   "WLD_USDT|SHORT": {
     "type": "EARLY",
@@ -288,8 +260,8 @@
     "sent_at": 1796718244
   },
   "POWER_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796762483
+    "type": "WATCH",
+    "sent_at": 1797064051
   },
   "MELANIA_USDT|LONG": {
     "type": "EARLY",
@@ -341,7 +313,7 @@
   },
   "OP_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796792806
+    "sent_at": 1797064052
   },
   "IOTX_USDT|LONG": {
     "type": "EARLY",
@@ -422,5 +394,21 @@
   "BIO_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797007026
+  },
+  "SAGA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797064049
+  },
+  "GT_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797064050
+  },
+  "BLUR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797064051
+  },
+  "FF_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797064052
   }
 }
