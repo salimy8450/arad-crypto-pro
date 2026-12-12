@@ -9154,6 +9154,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SAGA_USDT|SHORT|EARLY|1797064047",
+      "symbol": "SAGA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01235,
+      "sl": 0.01238434329037264,
+      "tp": [
+        0.01231565670962736,
+        0.01229848506444104,
+        0.01228131341925472,
+        0.012264141774068399,
+        0.01224697012888208,
+        0.01221262683850944
+      ],
+      "created_at": 1797064047,
+      "first_candle_time": 1797064200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
