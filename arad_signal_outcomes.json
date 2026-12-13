@@ -9217,6 +9217,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ADA_USDT|LONG|EARLY|1797169388",
+      "symbol": "ADA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.1238,
+      "sl": 0.1233557136363677,
+      "tp": [
+        0.12424428636363229,
+        0.12446642954544843,
+        0.12468857272726458,
+        0.12491071590908073,
+        0.1251328590908969,
+        0.12557714545452917
+      ],
+      "created_at": 1797169388,
+      "first_candle_time": 1797169500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
