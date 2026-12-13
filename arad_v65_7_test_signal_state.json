@@ -63,49 +63,9 @@
     "type": "EARLY",
     "sent_at": 1796524965
   },
-  "ZEREBRO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796478152
-  },
-  "ZHIPU_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796478153
-  },
-  "APR_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796478153
-  },
-  "UAI_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796506383
-  },
-  "MON_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796478154
-  },
-  "MON_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796506385
-  },
-  "STRK_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796506386
-  },
   "VVV_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796524966
-  },
-  "SILVER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796506386
-  },
-  "ZIL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796506387
-  },
-  "CT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796506387
   },
   "BERA_USDT|SHORT": {
     "type": "EARLY",
@@ -380,8 +340,8 @@
     "sent_at": 1796952109
   },
   "LTC_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797007025
+    "type": "WATCH",
+    "sent_at": 1797121540
   },
   "JOE_USDT|LONG": {
     "type": "WATCH",
@@ -410,5 +370,21 @@
   "FF_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797064052
+  },
+  "JUP_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797121538
+  },
+  "ZKC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797121539
+  },
+  "TNSR_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797121539
+  },
+  "ALLO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797121539
   }
 }
