@@ -9196,6 +9196,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "HYPE_USDT|LONG|EARLY|1797169386",
+      "symbol": "HYPE_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 61.285,
+      "sl": 61.00752223852078,
+      "tp": [
+        61.562477761479215,
+        61.701216642218824,
+        61.839955522958434,
+        61.97869440369804,
+        62.11743328443765,
+        62.39491104591687
+      ],
+      "created_at": 1797169386,
+      "first_candle_time": 1797169500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
