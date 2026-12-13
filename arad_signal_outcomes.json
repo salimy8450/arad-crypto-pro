@@ -9238,6 +9238,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "RESOLV_USDT|LONG|EARLY|1797169391",
+      "symbol": "RESOLV_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01006,
+      "sl": 0.010043019964601435,
+      "tp": [
+        0.010076980035398564,
+        0.010085470053097845,
+        0.010093960070797128,
+        0.01010245008849641,
+        0.010110940106195692,
+        0.010127920141594256
+      ],
+      "created_at": 1797169391,
+      "first_candle_time": 1797169500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
