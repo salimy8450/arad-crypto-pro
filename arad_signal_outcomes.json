@@ -9259,6 +9259,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "EVAA_USDT|SHORT|EARLY|1797223190",
+      "symbol": "EVAA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.5596,
+      "sl": 0.5811482809526088,
+      "tp": [
+        0.5380517190473911,
+        0.5272775785710867
+      ],
+      "created_at": 1797223190,
+      "first_candle_time": 1797223200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
