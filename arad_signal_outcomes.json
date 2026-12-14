@@ -9318,6 +9318,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "TIA_USDT|SHORT|CONFIRMED|1797284331",
+      "symbol": "TIA_USDT",
+      "direction": "SHORT",
+      "alert_type": "CONFIRMED",
+      "entry": 0.2301,
+      "sl": 0.23145175171496457,
+      "tp": [
+        0.22874824828503543,
+        0.22807237242755313,
+        0.22739649657007086,
+        0.22672062071258858,
+        0.22604474485510628,
+        0.2246929931401417
+      ],
+      "created_at": 1797284331,
+      "first_candle_time": 1797284400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
