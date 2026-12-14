@@ -7,10 +7,6 @@
     "type": "EARLY",
     "sent_at": 1796792804
   },
-  "LTC_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796636868
-  },
   "SAHARA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796889647
@@ -26,10 +22,6 @@
   "HBAR_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796718244
-  },
-  "MU_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796636877
   },
   "DRAM_USDT|SHORT": {
     "type": "WATCH",
@@ -47,10 +39,6 @@
     "type": "EARLY",
     "sent_at": 1796952103
   },
-  "ANT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796636879
-  },
   "SOL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796842423
@@ -60,32 +48,16 @@
     "sent_at": 1797169393
   },
   "TIA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797064051
+    "type": "CONFIRMED",
+    "sent_at": 1797284332
   },
   "WLD_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1796952107
   },
-  "EUL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796636878
-  },
   "ZEC_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797007025
-  },
-  "PUMPFUN_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796636870
-  },
-  "ETH_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796636872
-  },
-  "DOGE_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796636875
   },
   "SNDK_USDT|SHORT": {
     "type": "WATCH",
@@ -133,7 +105,7 @@
   },
   "FET_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1796718243
+    "sent_at": 1797284329
   },
   "USUAL_USDT|LONG": {
     "type": "WATCH",
@@ -193,7 +165,7 @@
   },
   "OP_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797064052
+    "sent_at": 1797284329
   },
   "IOTX_USDT|LONG": {
     "type": "EARLY",
@@ -350,5 +322,21 @@
   "BNB_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797223196
+  },
+  "CFX_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797284329
+  },
+  "SAHARA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797284329
+  },
+  "ERA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797284330
+  },
+  "INIT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797284330
   }
 }
