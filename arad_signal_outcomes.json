@@ -9276,6 +9276,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "STBL_USDT|SHORT|EARLY|1797223192",
+      "symbol": "STBL_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01798,
+      "sl": 0.018029056848658995,
+      "tp": [
+        0.017930943151341003,
+        0.017906414727011506,
+        0.017881886302682008,
+        0.01785735787835251,
+        0.01783282945402301,
+        0.017783772605364016
+      ],
+      "created_at": 1797223192,
+      "first_candle_time": 1797223200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
