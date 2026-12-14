@@ -9297,6 +9297,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "CFX_USDT|SHORT|EARLY|1797284327",
+      "symbol": "CFX_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.02761,
+      "sl": 0.027703129300830583,
+      "tp": [
+        0.027516870699169416,
+        0.027470306048754126,
+        0.027423741398338832,
+        0.02737717674792354,
+        0.02733061209750825,
+        0.027237482796677665
+      ],
+      "created_at": 1797284327,
+      "first_candle_time": 1797284400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
