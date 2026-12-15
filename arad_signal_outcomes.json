@@ -9339,6 +9339,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "BLESS_USDT|SHORT|EARLY|1797349467",
+      "symbol": "BLESS_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01092,
+      "sl": 0.011183793361110007,
+      "tp": [
+        0.010656206638889991,
+        0.010524309958334987,
+        0.010392413277779983,
+        0.010260516597224979,
+        0.010128619916669974,
+        0.009864826555559966
+      ],
+      "created_at": 1797349467,
+      "first_candle_time": 1797349500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
