@@ -9411,6 +9411,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SOPH_USDT|SHORT|EARLY|1797445080",
+      "symbol": "SOPH_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0005735,
+      "sl": 0.0005766204006898267,
+      "tp": [
+        0.0005703795993101733,
+        0.00056881939896526,
+        0.0005672591986203466,
+        0.0005656989982754332,
+        0.0005641387979305199,
+        0.0005610183972406932
+      ],
+      "created_at": 1797445080,
+      "first_candle_time": 1797445200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
