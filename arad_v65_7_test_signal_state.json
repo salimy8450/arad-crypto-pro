@@ -274,5 +274,29 @@
   "DOLO_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797406324
+  },
+  "SOPH_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797445081
+  },
+  "CLO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797445082
+  },
+  "DOT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797445082
+  },
+  "HBAR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797445083
+  },
+  "MELANIA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797445083
+  },
+  "ZIL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797445084
   }
 }
