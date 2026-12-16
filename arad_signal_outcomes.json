@@ -9360,6 +9360,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "REZ_USDT|LONG|EARLY|1797406317",
+      "symbol": "REZ_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.002382,
+      "sl": 0.002360658243016553,
+      "tp": [
+        0.002403341756983447,
+        0.002414012635475171
+      ],
+      "created_at": 1797406317,
+      "first_candle_time": 1797406500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
