@@ -1,19 +1,7 @@
 {
-  "SUI_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796792804
-  },
   "SAHARA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1796889647
-  },
-  "GOOGL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796762488
-  },
-  "CELR_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796792805
   },
   "DRAM_USDT|SHORT": {
     "type": "WATCH",
@@ -58,54 +46,6 @@
   "POWER_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797064051
-  },
-  "MELANIA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796762485
-  },
-  "BE_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796762488
-  },
-  "WAL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796762489
-  },
-  "NVDA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796762489
-  },
-  "POL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796762490
-  },
-  "TWST_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796762490
-  },
-  "SOXL_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796792796
-  },
-  "BTC_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796792798
-  },
-  "DOT_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796792800
-  },
-  "LINK_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796792802
-  },
-  "USDEX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796792804
-  },
-  "FF_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796792805
   },
   "OP_USDT|SHORT": {
     "type": "WATCH",
@@ -280,8 +220,8 @@
     "sent_at": 1797284330
   },
   "INIT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797284330
+    "type": "EARLY",
+    "sent_at": 1797406323
   },
   "BLESS_USDT|SHORT": {
     "type": "EARLY",
@@ -306,5 +246,33 @@
   "MRVL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797349471
+  },
+  "REZ_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797406319
+  },
+  "POLYX_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797406321
+  },
+  "CC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797406323
+  },
+  "ZETA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797406323
+  },
+  "1000000MOG_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797406324
+  },
+  "FRAX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797406324
+  },
+  "DOLO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797406324
   }
 }
