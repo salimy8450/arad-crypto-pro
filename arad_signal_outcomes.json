@@ -9377,6 +9377,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "POLYX_USDT|LONG|EARLY|1797406319",
+      "symbol": "POLYX_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02201,
+      "sl": 0.02170451999648032,
+      "tp": [
+        0.022315480003519676,
+        0.022468220005279517
+      ],
+      "created_at": 1797406319,
+      "first_candle_time": 1797406500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
