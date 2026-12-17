@@ -9657,6 +9657,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "FF_USDT|LONG|EARLY|1797544978",
+      "symbol": "FF_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.04581,
+      "sl": 0.04548947234556582,
+      "tp": [
+        0.04613052765443417,
+        0.04629079148165126
+      ],
+      "created_at": 1797544978,
+      "first_candle_time": 1797545100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
