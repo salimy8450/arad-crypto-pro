@@ -9517,6 +9517,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "CATI_USDT|LONG|EARLY|1797487724",
+      "symbol": "CATI_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.03381,
+      "sl": 0.03317253231503135,
+      "tp": [
+        0.03444746768496865,
+        0.03476620152745297
+      ],
+      "created_at": 1797487724,
+      "first_candle_time": 1797487800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
