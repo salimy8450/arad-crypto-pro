@@ -9551,6 +9551,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "PUMPFUN_USDT|SHORT|EARLY|1797512155",
+      "symbol": "PUMPFUN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.00254,
+      "sl": 0.00256536846153806,
+      "tp": [
+        0.00251463153846194,
+        0.0025019473076929102
+      ],
+      "created_at": 1797512155,
+      "first_candle_time": 1797512400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
