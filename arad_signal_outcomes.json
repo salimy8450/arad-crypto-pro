@@ -9432,6 +9432,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "AMD_USDT|SHORT|EARLY|1797466778",
+      "symbol": "AMD_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 456.18,
+      "sl": 460.5642959341206,
+      "tp": [
+        451.7957040658794,
+        449.6035560988191
+      ],
+      "created_at": 1797466778,
+      "first_candle_time": 1797466800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
