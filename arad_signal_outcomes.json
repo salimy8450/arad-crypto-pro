@@ -9602,6 +9602,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "INIT_USDT|SHORT|EARLY|1797531096",
+      "symbol": "INIT_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.23426,
+      "sl": 0.23680875961959652,
+      "tp": [
+        0.23171124038040347,
+        0.2304368605706052,
+        0.22916248076080695,
+        0.2278881009510087,
+        0.22661372114121042,
+        0.2240649615216139
+      ],
+      "created_at": 1797531096,
+      "first_candle_time": 1797531300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
