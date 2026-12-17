@@ -9500,6 +9500,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "2Z_USDT|SHORT|EARLY|1797466785",
+      "symbol": "2Z_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01233,
+      "sl": 0.012432715320880066,
+      "tp": [
+        0.012227284679119935,
+        0.012175927018679903
+      ],
+      "created_at": 1797466785,
+      "first_candle_time": 1797466800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
