@@ -9534,6 +9534,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "LUMIA_USDT|SHORT|EARLY|1797487726",
+      "symbol": "LUMIA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.033,
+      "sl": 0.033534021184681934,
+      "tp": [
+        0.03246597881531807,
+        0.032198968222977103
+      ],
+      "created_at": 1797487726,
+      "first_candle_time": 1797487800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
