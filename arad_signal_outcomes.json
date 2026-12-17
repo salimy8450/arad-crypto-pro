@@ -9623,6 +9623,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "COOKIE_USDT|SHORT|EARLY|1797544974",
+      "symbol": "COOKIE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.006046,
+      "sl": 0.0061009715438519446,
+      "tp": [
+        0.005991028456148056,
+        0.005963542684222084
+      ],
+      "created_at": 1797544974,
+      "first_candle_time": 1797545100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
