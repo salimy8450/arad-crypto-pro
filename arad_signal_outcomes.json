@@ -9585,6 +9585,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "ZETA_USDT|SHORT|EARLY|1797531094",
+      "symbol": "ZETA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.02282,
+      "sl": 0.02301910011942071,
+      "tp": [
+        0.02262089988057929,
+        0.022521349820868935
+      ],
+      "created_at": 1797531094,
+      "first_candle_time": 1797531300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
