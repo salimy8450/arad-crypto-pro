@@ -1,8 +1,4 @@
 {
-  "SAHARA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796889647
-  },
   "DRAM_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1796952108
@@ -47,41 +43,13 @@
     "type": "WATCH",
     "sent_at": 1797284329
   },
-  "PAXG_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796889635
-  },
-  "TRIA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796889637
-  },
-  "ROBO_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796889640
-  },
-  "HYPER_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796889643
-  },
-  "ICP_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796889645
-  },
   "ZEC_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797487730
-  },
-  "FOGO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796889646
+    "sent_at": 1797512159
   },
   "ARB_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797223195
-  },
-  "APT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796889648
   },
   "XRP_USDT|SHORT": {
     "type": "EARLY",
@@ -213,7 +181,7 @@
   },
   "STRK_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797349470
+    "sent_at": 1797512160
   },
   "MINIMAX_USDT|SHORT": {
     "type": "WATCH",
@@ -338,5 +306,25 @@
   "SILVER_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797487730
+  },
+  "PUMPFUN_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797512156
+  },
+  "WOO_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797512158
+  },
+  "POWER_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797512158
+  },
+  "SAPIEN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797512159
+  },
+  "GUN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797512159
   }
 }
