@@ -9483,6 +9483,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "SQD_USDT|SHORT|EARLY|1797466783",
+      "symbol": "SQD_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.00936,
+      "sl": 0.009431362806756837,
+      "tp": [
+        0.009288637193243163,
+        0.009252955789864745
+      ],
+      "created_at": 1797466783,
+      "first_candle_time": 1797466800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
