@@ -65,7 +65,7 @@
   },
   "LTC_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797121540
+    "sent_at": 1797544982
   },
   "JOE_USDT|LONG": {
     "type": "WATCH",
@@ -217,7 +217,7 @@
   },
   "FRAX_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797406324
+    "sent_at": 1797544983
   },
   "DOLO_USDT|LONG": {
     "type": "WATCH",
@@ -257,7 +257,7 @@
   },
   "MOVE_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1797466783
+    "sent_at": 1797544981
   },
   "SQD_USDT|SHORT": {
     "type": "EARLY",
@@ -346,5 +346,29 @@
   "MELANIA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797531100
+  },
+  "COOKIE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797544975
+  },
+  "GUN_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797544977
+  },
+  "FF_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797544979
+  },
+  "MIRA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797544981
+  },
+  "1000PEPE_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797544982
+  },
+  "BERA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797544982
   }
 }
