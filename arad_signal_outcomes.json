@@ -9674,6 +9674,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "MOVE_USDT|SHORT|EARLY|1797544980",
+      "symbol": "MOVE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.003745,
+      "sl": 0.0037511235,
+      "tp": [
+        0.0037388765,
+        0.00373581475,
+        0.003732753,
+        0.00372969125,
+        0.0037266295,
+        0.003720506
+      ],
+      "created_at": 1797544980,
+      "first_candle_time": 1797545100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
