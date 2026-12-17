@@ -9640,6 +9640,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "GUN_USDT|SHORT|EARLY|1797544976",
+      "symbol": "GUN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.001069,
+      "sl": 0.0010727321805819893,
+      "tp": [
+        0.0010652678194180108,
+        0.0010634017291270162
+      ],
+      "created_at": 1797544976,
+      "first_candle_time": 1797545100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
