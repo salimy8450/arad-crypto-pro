@@ -15,10 +15,6 @@
     "type": "EARLY",
     "sent_at": 1796952103
   },
-  "SOL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796842423
-  },
   "ILV_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797169393
@@ -50,22 +46,6 @@
   "OP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797284329
-  },
-  "IOTX_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1796842419
-  },
-  "HEI_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796842421
-  },
-  "SAPIEN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796842422
-  },
-  "NFLX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1796842422
   },
   "PAXG_USDT|SHORT": {
     "type": "EARLY",
@@ -185,7 +165,7 @@
   },
   "RVN_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797169394
+    "sent_at": 1797466788
   },
   "EVAA_USDT|SHORT": {
     "type": "EARLY",
@@ -298,5 +278,41 @@
   "ZIL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797445084
+  },
+  "AMD_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797466779
+  },
+  "LTC_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797466781
+  },
+  "MOVE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797466783
+  },
+  "SQD_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797466785
+  },
+  "2Z_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797466787
+  },
+  "BANK_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797466787
+  },
+  "MEME_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797466788
+  },
+  "SPCX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797466788
+  },
+  "ERA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797466789
   }
 }
