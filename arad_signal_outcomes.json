@@ -9568,6 +9568,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "WOO_USDT|SHORT|EARLY|1797512157",
+      "symbol": "WOO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01303,
+      "sl": 0.013275317096810684,
+      "tp": [
+        0.012784682903189315,
+        0.012662024354783974
+      ],
+      "created_at": 1797512157,
+      "first_candle_time": 1797512400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
