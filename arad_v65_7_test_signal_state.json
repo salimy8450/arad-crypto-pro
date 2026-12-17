@@ -169,7 +169,7 @@
   },
   "INIT_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1797406323
+    "sent_at": 1797531098
   },
   "BLESS_USDT|SHORT": {
     "type": "EARLY",
@@ -208,8 +208,8 @@
     "sent_at": 1797406323
   },
   "ZETA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797406323
+    "type": "EARLY",
+    "sent_at": 1797531095
   },
   "1000000MOG_USDT|SHORT": {
     "type": "WATCH",
@@ -326,5 +326,25 @@
   "GUN_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797512159
+  },
+  "CFX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797531098
+  },
+  "SOPH_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797531099
+  },
+  "IOTX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797531099
+  },
+  "SQD_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797531100
+  },
+  "MELANIA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797531100
   }
 }
