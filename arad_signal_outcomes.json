@@ -9695,6 +9695,23 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "PORTAL_USDT|LONG|EARLY|1797576784",
+      "symbol": "PORTAL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01554,
+      "sl": 0.015406641664419381,
+      "tp": [
+        0.015673358335580617,
+        0.015740037503370927
+      ],
+      "created_at": 1797576784,
+      "first_candle_time": 1797576900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
