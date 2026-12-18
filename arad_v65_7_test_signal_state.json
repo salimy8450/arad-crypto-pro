@@ -344,8 +344,8 @@
     "sent_at": 1797576788
   },
   "PREDICT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797576788
+    "type": "EARLY",
+    "sent_at": 1797632065
   },
   "DRAM_USDT|SHORT": {
     "type": "WATCH",
@@ -398,5 +398,29 @@
   "FRAX_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797618034
+  },
+  "KAVA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797632062
+  },
+  "GMT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797632065
+  },
+  "OP_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797632066
+  },
+  "1000000BABYDOGE_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797632066
+  },
+  "TIA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797632066
+  },
+  "PENGU_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797632067
   }
 }
