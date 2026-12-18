@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CORE_USDT|SHORT|EARLY|1794257168",
-      "symbol": "CORE_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.01187,
-      "sl": 0.011972296111989578,
-      "tp": [
-        0.011767703888010423,
-        0.011716555832015633
-      ],
-      "created_at": 1794257168,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794261900
-    },
-    {
       "id": "FOGO_USDT|SHORT|EARLY|1794257170",
       "symbol": "FOGO_USDT",
       "direction": "SHORT",
@@ -9753,6 +9735,23 @@
       ],
       "created_at": 1797618028,
       "first_candle_time": 1797618300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "KAVA_USDT|LONG|EARLY|1797632061",
+      "symbol": "KAVA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02624,
+      "sl": 0.026039093453207856,
+      "tp": [
+        0.026440906546792143,
+        0.026541359820188216
+      ],
+      "created_at": 1797632061,
+      "first_candle_time": 1797632100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
