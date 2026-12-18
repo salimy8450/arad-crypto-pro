@@ -1,16 +1,4 @@
 {
-  "DRAM_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796952108
-  },
-  "HYPE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796952108
-  },
-  "BERA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796952103
-  },
   "ILV_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797169393
@@ -19,17 +7,9 @@
     "type": "CONFIRMED",
     "sent_at": 1797284332
   },
-  "WLD_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796952107
-  },
   "ZEC_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797007025
-  },
-  "SNDK_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796952109
   },
   "FET_USDT|SHORT": {
     "type": "WATCH",
@@ -50,18 +30,6 @@
   "ARB_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797223195
-  },
-  "XRP_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1796952105
-  },
-  "KORU_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796952108
-  },
-  "SILVER_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1796952109
   },
   "LTC_USDT|LONG": {
     "type": "WATCH",
@@ -337,7 +305,7 @@
   },
   "IOTX_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797531099
+    "sent_at": 1797557072
   },
   "SQD_USDT|LONG": {
     "type": "WATCH",
@@ -370,5 +338,21 @@
   "BERA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797544982
+  },
+  "MEME_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797557072
+  },
+  "PORTAL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797557073
+  },
+  "SPY_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797557073
+  },
+  "SXT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797557074
   }
 }
