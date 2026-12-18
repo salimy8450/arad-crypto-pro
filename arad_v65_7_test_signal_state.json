@@ -21,7 +21,7 @@
   },
   "OP_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797284329
+    "sent_at": 1797600606
   },
   "ZEC_USDT|LONG": {
     "type": "WATCH",
@@ -220,8 +220,8 @@
     "sent_at": 1797466779
   },
   "LTC_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797466781
+    "type": "WATCH",
+    "sent_at": 1797600607
   },
   "MOVE_USDT|SHORT": {
     "type": "EARLY",
@@ -374,5 +374,13 @@
   "ORDER_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797576790
+  },
+  "HOT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797600606
+  },
+  "INJ_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797600607
   }
 }
