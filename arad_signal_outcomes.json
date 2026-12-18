@@ -9712,6 +9712,27 @@
       "status": "OPEN",
       "result": null,
       "max_tp": 0
+    },
+    {
+      "id": "NOT_USDT|LONG|EARLY|1797576786",
+      "symbol": "NOT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.0002827,
+      "sl": 0.00028130184212932886,
+      "tp": [
+        0.0002840981578706711,
+        0.0002847972368060067,
+        0.00028549631574134224,
+        0.0002861953946766778,
+        0.00028689447361201337,
+        0.0002882926314826845
+      ],
+      "created_at": 1797576786,
+      "first_candle_time": 1797576900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
     }
   ]
 }
