@@ -108,8 +108,8 @@
     "sent_at": 1797223191
   },
   "STBL_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797223193
+    "type": "WATCH",
+    "sent_at": 1797576790
   },
   "STBL_USDT|LONG": {
     "type": "WATCH",
@@ -344,8 +344,8 @@
     "sent_at": 1797557072
   },
   "PORTAL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797557073
+    "type": "EARLY",
+    "sent_at": 1797576785
   },
   "SPY_USDT|SHORT": {
     "type": "WATCH",
@@ -354,5 +354,25 @@
   "SXT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797557074
+  },
+  "NOT_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797576788
+  },
+  "PREDICT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797576788
+  },
+  "DRAM_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797576789
+  },
+  "APR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797576789
+  },
+  "ORDER_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797576790
   }
 }
