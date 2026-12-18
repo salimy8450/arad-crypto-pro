@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "NFLX_USDT|SHORT|EARLY|1794257164",
-      "symbol": "NFLX_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 63.82,
-      "sl": 63.96191,
-      "tp": [
-        63.67809,
-        63.607135
-      ],
-      "created_at": 1794257164,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "BNB_USDT|SHORT|EARLY|1794257166",
       "symbol": "BNB_USDT",
       "direction": "SHORT",
@@ -9750,6 +9732,23 @@
         2.3102282877533016
       ],
       "created_at": 1797618024,
+      "first_candle_time": 1797618300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "EDEN_USDT|SHORT|EARLY|1797618026",
+      "symbol": "EDEN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.08137,
+      "sl": 0.0875213901146323,
+      "tp": [
+        0.0752186098853677,
+        0.07214291482805155
+      ],
+      "created_at": 1797618026,
       "first_candle_time": 1797618300,
       "status": "OPEN",
       "result": null,
