@@ -13,7 +13,7 @@
   },
   "OP_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797600606
+    "sent_at": 1797711780
   },
   "ZEC_USDT|LONG": {
     "type": "WATCH",
@@ -209,7 +209,7 @@
   },
   "MEME_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797466788
+    "sent_at": 1797711781
   },
   "SPCX_USDT|SHORT": {
     "type": "WATCH",
@@ -478,5 +478,17 @@
   "JOE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797700806
+  },
+  "TAC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797711779
+  },
+  "MIRA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797711780
+  },
+  "SONIC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797711781
   }
 }
