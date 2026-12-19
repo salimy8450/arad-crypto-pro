@@ -125,7 +125,7 @@
   },
   "BLESS_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1797349469
+    "sent_at": 1797643187
   },
   "BE_USDT|LONG": {
     "type": "WATCH",
@@ -321,7 +321,7 @@
   },
   "BERA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797544982
+    "sent_at": 1797643193
   },
   "MEME_USDT|LONG": {
     "type": "WATCH",
@@ -422,5 +422,29 @@
   "PENGU_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797632067
+  },
+  "PUMPFUN_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797643190
+  },
+  "GALA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797643193
+  },
+  "XPL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797643194
+  },
+  "DOT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797643194
+  },
+  "HBAR_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797643195
+  },
+  "FOGO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797643196
   }
 }
