@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "DNA_USDT|SHORT|EARLY|1794257175",
-      "symbol": "DNA_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.1651,
-      "sl": 0.16609483693694513,
-      "tp": [
-        0.16410516306305487,
-        0.1636077445945823
-      ],
-      "created_at": 1794257175,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "BABA_USDT|LONG|EARLY|1794257176",
       "symbol": "BABA_USDT",
       "direction": "LONG",
@@ -9752,6 +9734,27 @@
         0.0028079588382394953
       ],
       "created_at": 1797643188,
+      "first_candle_time": 1797643200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "GALA_USDT|LONG|EARLY|1797643191",
+      "symbol": "GALA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.00095,
+      "sl": 0.0009375429848471262,
+      "tp": [
+        0.0009624570151528738,
+        0.0009686855227293106,
+        0.0009749140303057475,
+        0.0009811425378821845,
+        0.0009873710454586212,
+        0.000999828060611495
+      ],
+      "created_at": 1797643191,
       "first_candle_time": 1797643200,
       "status": "OPEN",
       "result": null,
