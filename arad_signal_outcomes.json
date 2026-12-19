@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ICNT_USDT|LONG|EARLY|1794257186",
-      "symbol": "ICNT_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.3293,
-      "sl": 0.3229327812210191,
-      "tp": [
-        0.33566721877898087,
-        0.33885082816847134
-      ],
-      "created_at": 1794257186,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794258300
-    },
-    {
       "id": "KNC_USDT|SHORT|EARLY|1794257188",
       "symbol": "KNC_USDT",
       "direction": "SHORT",
@@ -9766,6 +9748,27 @@
       ],
       "created_at": 1797700804,
       "first_candle_time": 1797701100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "GUN_USDT|SHORT|EARLY|1797722122",
+      "symbol": "GUN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.001077,
+      "sl": 0.0010793550000474865,
+      "tp": [
+        0.0010746449999525136,
+        0.0010734674999287705,
+        0.0010722899999050272,
+        0.0010711124998812839,
+        0.0010699349998575408,
+        0.0010675799998100543
+      ],
+      "created_at": 1797722122,
+      "first_candle_time": 1797722400,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
