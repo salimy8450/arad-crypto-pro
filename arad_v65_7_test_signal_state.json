@@ -149,7 +149,7 @@
   },
   "1000000MOG_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797406324
+    "sent_at": 1797722124
   },
   "FRAX_USDT|LONG": {
     "type": "WATCH",
@@ -289,7 +289,7 @@
   },
   "GUN_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1797544977
+    "sent_at": 1797722124
   },
   "FF_USDT|LONG": {
     "type": "EARLY",
@@ -490,5 +490,21 @@
   "SONIC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797711781
+  },
+  "BILL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797722124
+  },
+  "XAN_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797722125
+  },
+  "CHILLGUY_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797722125
+  },
+  "STONK_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797722126
   }
 }
