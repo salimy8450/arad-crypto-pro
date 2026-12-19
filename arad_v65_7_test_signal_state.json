@@ -77,7 +77,7 @@
   },
   "STBL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797576790
+    "sent_at": 1797700807
   },
   "STBL_USDT|LONG": {
     "type": "WATCH",
@@ -160,8 +160,8 @@
     "sent_at": 1797406324
   },
   "SOPH_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797445081
+    "type": "WATCH",
+    "sent_at": 1797700810
   },
   "CLO_USDT|LONG": {
     "type": "WATCH",
@@ -181,7 +181,7 @@
   },
   "ZIL_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797445084
+    "sent_at": 1797700806
   },
   "AMD_USDT|SHORT": {
     "type": "EARLY",
@@ -470,5 +470,13 @@
   "LUMIA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797684148
+  },
+  "BASED_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797700805
+  },
+  "JOE_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797700806
   }
 }
