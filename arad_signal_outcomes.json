@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BABA_USDT|LONG|EARLY|1794257176",
-      "symbol": "BABA_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 105.82,
-      "sl": 105.69709,
-      "tp": [
-        105.94290999999998,
-        106.00436499999998
-      ],
-      "created_at": 1794257176,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "IOST_USDT|SHORT|EARLY|1794257178",
       "symbol": "IOST_USDT",
       "direction": "SHORT",
@@ -9756,6 +9738,23 @@
       ],
       "created_at": 1797643191,
       "first_candle_time": 1797643200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "BERA_USDT|LONG|EARLY|1797661863",
+      "symbol": "BERA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.06645,
+      "sl": 0.06626669314103197,
+      "tp": [
+        0.06663330685896802,
+        0.06672496028845204
+      ],
+      "created_at": 1797661863,
+      "first_candle_time": 1797662100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
