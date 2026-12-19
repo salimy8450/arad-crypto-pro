@@ -29,7 +29,7 @@
   },
   "LTC_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797544982
+    "sent_at": 1797661868
   },
   "SAGA_USDT|SHORT": {
     "type": "EARLY",
@@ -316,12 +316,12 @@
     "sent_at": 1797544981
   },
   "1000PEPE_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797544982
+    "type": "EARLY",
+    "sent_at": 1797661867
   },
   "BERA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797643193
+    "type": "EARLY",
+    "sent_at": 1797661865
   },
   "MEME_USDT|LONG": {
     "type": "WATCH",
@@ -446,5 +446,21 @@
   "FOGO_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797643196
+  },
+  "OGN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797661867
+  },
+  "EVAA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797661868
+  },
+  "DRAM_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797661869
+  },
+  "SLP_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797661869
   }
 }
