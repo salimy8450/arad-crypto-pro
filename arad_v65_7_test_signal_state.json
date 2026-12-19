@@ -11,10 +11,6 @@
     "type": "WATCH",
     "sent_at": 1797284329
   },
-  "POWER_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797064051
-  },
   "OP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797600606
@@ -30,18 +26,6 @@
   "LTC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797661868
-  },
-  "SAGA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797064049
-  },
-  "GT_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797064050
-  },
-  "BLUR_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797064051
   },
   "FF_USDT|SHORT": {
     "type": "WATCH",
@@ -233,7 +217,7 @@
   },
   "ERA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797466789
+    "sent_at": 1797684146
   },
   "CATI_USDT|LONG": {
     "type": "EARLY",
@@ -268,8 +252,8 @@
     "sent_at": 1797512158
   },
   "POWER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797512158
+    "type": "EARLY",
+    "sent_at": 1797684145
   },
   "SAPIEN_USDT|LONG": {
     "type": "WATCH",
@@ -462,5 +446,29 @@
   "SLP_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797661869
+  },
+  "IOTA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797684141
+  },
+  "1000FLOKI_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797684143
+  },
+  "SPCX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797684146
+  },
+  "USELESS_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797684147
+  },
+  "VET_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797684148
+  },
+  "LUMIA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797684148
   }
 }
