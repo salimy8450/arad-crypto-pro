@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "KNC_USDT|SHORT|EARLY|1794257188",
-      "symbol": "KNC_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.1042,
-      "sl": 0.10467740588589787,
-      "tp": [
-        0.10372259411410213,
-        0.1034838911711532
-      ],
-      "created_at": 1794257188,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794258600
-    },
-    {
       "id": "BMT_USDT|LONG|EARLY|1794257189",
       "symbol": "BMT_USDT",
       "direction": "LONG",
@@ -9769,6 +9751,27 @@
       ],
       "created_at": 1797722122,
       "first_candle_time": 1797722400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "OP_USDT|LONG|EARLY|1797731956",
+      "symbol": "OP_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.06345,
+      "sl": 0.063264077821211,
+      "tp": [
+        0.06363592217878901,
+        0.06372888326818352,
+        0.06382184435757801,
+        0.0639148054469725,
+        0.06400776653636701,
+        0.06419368871515602
+      ],
+      "created_at": 1797731956,
+      "first_candle_time": 1797732000,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
