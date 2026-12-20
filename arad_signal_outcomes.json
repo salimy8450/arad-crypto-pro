@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CYBER_USDT|SHORT|EARLY|1794257194",
-      "symbol": "CYBER_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.264,
-      "sl": 0.2659360922539367,
-      "tp": [
-        0.2620639077460633,
-        0.2610958616190949
-      ],
-      "created_at": 1794257194,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "CRV_USDT|SHORT|EARLY|1794257196",
       "symbol": "CRV_USDT",
       "direction": "SHORT",
@@ -9780,6 +9762,27 @@
         0.04411396798528278
       ],
       "created_at": 1797789656,
+      "first_candle_time": 1797789900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "FRAX_USDT|SHORT|EARLY|1797789658",
+      "symbol": "FRAX_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.3095,
+      "sl": 0.3139781421259656,
+      "tp": [
+        0.3050218578740344,
+        0.30278278681105164,
+        0.3005437157480688,
+        0.298304644685086,
+        0.29606557362210323,
+        0.29158743149613764
+      ],
+      "created_at": 1797789658,
       "first_candle_time": 1797789900,
       "status": "OPEN",
       "result": null,
