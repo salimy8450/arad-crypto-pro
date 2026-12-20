@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "TAO_USDT|SHORT|EARLY|1794257191",
-      "symbol": "TAO_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 223.31,
-      "sl": 224.95449087839395,
-      "tp": [
-        221.66550912160605,
-        220.8432636824091
-      ],
-      "created_at": 1794257191,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794270600
-    },
-    {
       "id": "SONIC_USDT|SHORT|EARLY|1794257193",
       "symbol": "SONIC_USDT",
       "direction": "SHORT",
@@ -9775,6 +9757,27 @@
       ],
       "created_at": 1797731958,
       "first_candle_time": 1797732000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "IOTX_USDT|LONG|EARLY|1797752498",
+      "symbol": "IOTX_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.003072,
+      "sl": 0.003065664141983747,
+      "tp": [
+        0.0030783358580162533,
+        0.00308150378702438,
+        0.0030846717160325065,
+        0.003087839645040633,
+        0.0030910075740487597,
+        0.003097343432065013
+      ],
+      "created_at": 1797752498,
+      "first_candle_time": 1797752700,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
