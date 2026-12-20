@@ -31,22 +31,6 @@
     "type": "WATCH",
     "sent_at": 1797223194
   },
-  "JUP_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797121538
-  },
-  "ZKC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797121539
-  },
-  "TNSR_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797121539
-  },
-  "ALLO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797121539
-  },
   "HYPE_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797169388
@@ -392,8 +376,8 @@
     "sent_at": 1797632065
   },
   "OP_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797632066
+    "type": "EARLY",
+    "sent_at": 1797731957
   },
   "1000000BABYDOGE_USDT|LONG": {
     "type": "WATCH",
@@ -485,15 +469,15 @@
   },
   "MIRA_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797711780
+    "sent_at": 1797731959
   },
   "SONIC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797711781
   },
   "BILL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797722124
+    "type": "EARLY",
+    "sent_at": 1797731959
   },
   "XAN_USDT|SHORT": {
     "type": "WATCH",
@@ -506,5 +490,21 @@
   "STONK_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797722126
+  },
+  "PI_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797731959
+  },
+  "ROBO_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797731960
+  },
+  "RED_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797731960
+  },
+  "BLUR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797731960
   }
 }
