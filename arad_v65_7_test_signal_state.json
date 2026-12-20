@@ -208,8 +208,8 @@
     "sent_at": 1797487726
   },
   "LUMIA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797487728
+    "type": "WATCH",
+    "sent_at": 1797752500
   },
   "NATGAS_USDT|SHORT": {
     "type": "WATCH",
@@ -256,8 +256,8 @@
     "sent_at": 1797531099
   },
   "IOTX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797557072
+    "type": "EARLY",
+    "sent_at": 1797752499
   },
   "SQD_USDT|LONG": {
     "type": "WATCH",
@@ -506,5 +506,21 @@
   "BLUR_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797731960
+  },
+  "DYDX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797752500
+  },
+  "SAGA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797752500
+  },
+  "BIO_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797752501
+  },
+  "SXT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797752501
   }
 }
