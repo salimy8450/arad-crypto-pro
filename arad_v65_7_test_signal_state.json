@@ -1,8 +1,4 @@
 {
-  "ILV_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797169393
-  },
   "TIA_USDT|SHORT": {
     "type": "CONFIRMED",
     "sent_at": 1797284332
@@ -29,27 +25,7 @@
   },
   "FF_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797223194
-  },
-  "HYPE_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797169388
-  },
-  "ADA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797169390
-  },
-  "RESOLV_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797169392
-  },
-  "EDEN_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797169393
-  },
-  "KORU_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797169393
+    "sent_at": 1797774606
   },
   "RVN_USDT|SHORT": {
     "type": "WATCH",
@@ -340,8 +316,8 @@
     "sent_at": 1797618026
   },
   "EDEN_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797618028
+    "type": "WATCH",
+    "sent_at": 1797774605
   },
   "BICO_USDT|SHORT": {
     "type": "EARLY",
@@ -522,5 +498,17 @@
   "SXT_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797752501
+  },
+  "FET_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797774606
+  },
+  "XAN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797774606
+  },
+  "PIXEL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797774607
   }
 }
