@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BMT_USDT|LONG|EARLY|1794257189",
-      "symbol": "BMT_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.02318,
-      "sl": 0.023058543209234086,
-      "tp": [
-        0.023301456790765913,
-        0.023362185186148868
-      ],
-      "created_at": 1794257189,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 2,
-      "exit_candle": 1794258000
-    },
-    {
       "id": "TAO_USDT|SHORT|EARLY|1794257191",
       "symbol": "TAO_USDT",
       "direction": "SHORT",
@@ -9771,6 +9753,27 @@
         0.06419368871515602
       ],
       "created_at": 1797731956,
+      "first_candle_time": 1797732000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "BILL_USDT|LONG|EARLY|1797731958",
+      "symbol": "BILL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.003711,
+      "sl": 0.0037000136087751165,
+      "tp": [
+        0.0037219863912248833,
+        0.003727479586837325,
+        0.0037329727824497666,
+        0.0037384659780622083,
+        0.00374395917367465,
+        0.0037549455648995334
+      ],
+      "created_at": 1797731958,
       "first_candle_time": 1797732000,
       "status": "OPEN",
       "result": null,
