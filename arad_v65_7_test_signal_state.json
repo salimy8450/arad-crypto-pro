@@ -1,7 +1,7 @@
 {
   "TIA_USDT|SHORT": {
-    "type": "CONFIRMED",
-    "sent_at": 1797284332
+    "type": "WATCH",
+    "sent_at": 1797801598
   },
   "FET_USDT|SHORT": {
     "type": "WATCH",
@@ -526,5 +526,21 @@
   "TLM_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797789661
+  },
+  "PIXEL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797801597
+  },
+  "ARB_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797801597
+  },
+  "APE_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797801598
+  },
+  "FIL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797801598
   }
 }
