@@ -152,8 +152,8 @@
     "sent_at": 1797600607
   },
   "MOVE_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797544981
+    "type": "WATCH",
+    "sent_at": 1797789661
   },
   "SQD_USDT|SHORT": {
     "type": "EARLY",
@@ -320,8 +320,8 @@
     "sent_at": 1797774605
   },
   "BICO_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797618029
+    "type": "WATCH",
+    "sent_at": 1797789660
   },
   "WLFI_USDT|LONG": {
     "type": "WATCH",
@@ -340,8 +340,8 @@
     "sent_at": 1797618034
   },
   "FRAX_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797618034
+    "type": "EARLY",
+    "sent_at": 1797789659
   },
   "KAVA_USDT|LONG": {
     "type": "EARLY",
@@ -510,5 +510,21 @@
   "PIXEL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797774607
+  },
+  "BEAT_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797789658
+  },
+  "SONIC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797789660
+  },
+  "INIT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797789660
+  },
+  "TLM_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797789661
   }
 }
