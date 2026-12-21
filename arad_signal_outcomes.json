@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "NXPC_USDT|SHORT|EARLY|1794257203",
-      "symbol": "NXPC_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.1559,
-      "sl": 0.16005231075479806,
-      "tp": [
-        0.15174768924520196,
-        0.14967153386780294
-      ],
-      "created_at": 1794257203,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794268800
-    },
-    {
       "id": "AIINU_USDT|LONG|EARLY|1794257204",
       "symbol": "AIINU_USDT",
       "direction": "LONG",
@@ -9788,6 +9770,27 @@
       ],
       "created_at": 1797813190,
       "first_candle_time": 1797813300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "REZ_USDT|SHORT|EARLY|1797833513",
+      "symbol": "REZ_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.002394,
+      "sl": 0.002404056974915961,
+      "tp": [
+        0.002383943025084039,
+        0.0023789145376260585,
+        0.002373886050168078,
+        0.0023688575627100975,
+        0.002363829075252117,
+        0.002353772100336156
+      ],
+      "created_at": 1797833513,
+      "first_candle_time": 1797833700,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
