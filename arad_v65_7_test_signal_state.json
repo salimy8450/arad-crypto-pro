@@ -3,10 +3,6 @@
     "type": "WATCH",
     "sent_at": 1797801598
   },
-  "FET_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797284329
-  },
   "OP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797711780
@@ -30,18 +26,6 @@
   "STBL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797700807
-  },
-  "CFX_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797284329
-  },
-  "SAHARA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797284329
-  },
-  "ERA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797284330
   },
   "INIT_USDT|SHORT": {
     "type": "EARLY",
@@ -204,8 +188,8 @@
     "sent_at": 1797512159
   },
   "CFX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797531098
+    "type": "EARLY",
+    "sent_at": 1797892620
   },
   "SOPH_USDT|LONG": {
     "type": "WATCH",
@@ -581,10 +565,30 @@
   },
   "USUAL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797865821
+    "sent_at": 1797892625
   },
   "VET_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797865821
+  },
+  "ZKC_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797892623
+  },
+  "GMT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797892623
+  },
+  "ENA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797892624
+  },
+  "TRX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797892624
+  },
+  "ONDO_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797892624
   }
 }
