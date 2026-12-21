@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BSB_USDT|LONG|EARLY|1794257214",
-      "symbol": "BSB_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.08091,
-      "sl": 0.08061530124792518,
-      "tp": [
-        0.08120469875207481,
-        0.08135204812811223
-      ],
-      "created_at": 1794257214,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "GRVT_USDT|SHORT|EARLY|1794257216",
       "symbol": "GRVT_USDT",
       "direction": "SHORT",
@@ -9800,6 +9782,27 @@
         0.02844915534803657
       ],
       "created_at": 1797892619,
+      "first_candle_time": 1797892800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ZKC_USDT|SHORT|EARLY|1797892621",
+      "symbol": "ZKC_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01731,
+      "sl": 0.017341291757073118,
+      "tp": [
+        0.01727870824292688,
+        0.01726306236439032,
+        0.01724741648585376,
+        0.017231770607317204,
+        0.017216124728780643,
+        0.017184832971707524
+      ],
+      "created_at": 1797892621,
       "first_candle_time": 1797892800,
       "status": "OPEN",
       "result": null,
