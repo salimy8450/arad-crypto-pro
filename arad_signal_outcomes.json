@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "PREDICT_USDT|LONG|EARLY|1794257201",
-      "symbol": "PREDICT_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 1.1859,
-      "sl": 1.1786410191460037,
-      "tp": [
-        1.1931589808539962,
-        1.1967884712809944
-      ],
-      "created_at": 1794257201,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794258600
-    },
-    {
       "id": "NXPC_USDT|SHORT|EARLY|1794257203",
       "symbol": "NXPC_USDT",
       "direction": "SHORT",
@@ -9784,6 +9766,27 @@
         1.2019433512344313
       ],
       "created_at": 1797813188,
+      "first_candle_time": 1797813300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "EIGEN_USDT|LONG|EARLY|1797813190",
+      "symbol": "EIGEN_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.07955,
+      "sl": 0.07925785331687649,
+      "tp": [
+        0.0798421466831235,
+        0.07998822002468525,
+        0.08013429336624701,
+        0.08028036670780878,
+        0.08042644004937052,
+        0.08071858673249403
+      ],
+      "created_at": 1797813190,
       "first_candle_time": 1797813300,
       "status": "OPEN",
       "result": null,
