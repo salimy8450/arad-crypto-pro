@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CYS_USDT|SHORT|EARLY|1794257200",
-      "symbol": "CYS_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.0871,
-      "sl": 0.09003475149765992,
-      "tp": [
-        0.08416524850234007,
-        0.08269787275351011
-      ],
-      "created_at": 1794257200,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794269700
-    },
-    {
       "id": "PREDICT_USDT|LONG|EARLY|1794257201",
       "symbol": "PREDICT_USDT",
       "direction": "LONG",
@@ -9785,6 +9767,23 @@
         0.052521008619925806
       ],
       "created_at": 1797813185,
+      "first_candle_time": 1797813300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "RIVER_USDT|LONG|EARLY|1797813188",
+      "symbol": "RIVER_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 1.1765,
+      "sl": 1.1595377658437127,
+      "tp": [
+        1.1934622341562875,
+        1.2019433512344313
+      ],
+      "created_at": 1797813188,
       "first_candle_time": 1797813300,
       "status": "OPEN",
       "result": null,
