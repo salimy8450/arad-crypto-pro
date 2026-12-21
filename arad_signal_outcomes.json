@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "STBL_USDT|SHORT|EARLY|1794257198",
-      "symbol": "STBL_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.02189,
-      "sl": 0.022013256938406302,
-      "tp": [
-        0.021766743061593697,
-        0.021705114592390544
-      ],
-      "created_at": 1794257198,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794258000
-    },
-    {
       "id": "CYS_USDT|SHORT|EARLY|1794257200",
       "symbol": "CYS_USDT",
       "direction": "SHORT",
@@ -9782,6 +9764,27 @@
         0.05643031974527269
       ],
       "created_at": 1797813183,
+      "first_candle_time": 1797813300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "APE_USDT|LONG|EARLY|1797813185",
+      "symbol": "APE_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.05096,
+      "sl": 0.050569747845018546,
+      "tp": [
+        0.05135025215498145,
+        0.051545378232472176,
+        0.0517405043099629,
+        0.05193563038745363,
+        0.052130756464944354,
+        0.052521008619925806
+      ],
+      "created_at": 1797813185,
       "first_candle_time": 1797813300,
       "status": "OPEN",
       "result": null,
