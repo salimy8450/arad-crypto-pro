@@ -15,10 +15,6 @@
     "type": "WATCH",
     "sent_at": 1797512159
   },
-  "ARB_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797223195
-  },
   "LTC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797661868
@@ -31,25 +27,9 @@
     "type": "WATCH",
     "sent_at": 1797813194
   },
-  "EVAA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797223191
-  },
   "STBL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797700807
-  },
-  "STBL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797223194
-  },
-  "RIVER_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797223195
-  },
-  "BNB_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797223196
   },
   "CFX_USDT|SHORT": {
     "type": "EARLY",
@@ -84,8 +64,8 @@
     "sent_at": 1797349470
   },
   "TRX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797349471
+    "type": "EARLY",
+    "sent_at": 1797833517
   },
   "MRVL_USDT|LONG": {
     "type": "WATCH",
@@ -121,7 +101,7 @@
   },
   "SOPH_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797700810
+    "sent_at": 1797833525
   },
   "CLO_USDT|LONG": {
     "type": "WATCH",
@@ -185,7 +165,7 @@
   },
   "LUMIA_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797752500
+    "sent_at": 1797833526
   },
   "NATGAS_USDT|SHORT": {
     "type": "WATCH",
@@ -562,5 +542,33 @@
   "DOGE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797813194
+  },
+  "REZ_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797833515
+  },
+  "XPL_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797833519
+  },
+  "MSTU_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797833521
+  },
+  "XRP_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797833523
+  },
+  "PREDICT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797833524
+  },
+  "ZEC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797833524
+  },
+  "EGLD_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797833525
   }
 }
