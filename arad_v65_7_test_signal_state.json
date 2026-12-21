@@ -29,7 +29,7 @@
   },
   "RVN_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797466788
+    "sent_at": 1797813194
   },
   "EVAA_USDT|SHORT": {
     "type": "EARLY",
@@ -76,8 +76,8 @@
     "sent_at": 1797349469
   },
   "STRK_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797512160
+    "type": "EARLY",
+    "sent_at": 1797813184
   },
   "MINIMAX_USDT|SHORT": {
     "type": "WATCH",
@@ -317,11 +317,11 @@
   },
   "EDEN_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797774605
+    "sent_at": 1797813192
   },
   "BICO_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797789660
+    "sent_at": 1797813195
   },
   "WLFI_USDT|LONG": {
     "type": "WATCH",
@@ -542,5 +542,25 @@
   "FIL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797801598
+  },
+  "APE_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797813187
+  },
+  "RIVER_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797813189
+  },
+  "EIGEN_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797813191
+  },
+  "IOTX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797813192
+  },
+  "DOGE_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797813194
   }
 }
