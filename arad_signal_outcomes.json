@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "FLR_USDT|SHORT|EARLY|1794257212",
-      "symbol": "FLR_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.005447,
-      "sl": 0.005475851395639901,
-      "tp": [
-        0.005418148604360098,
-        0.0054037229065401465
-      ],
-      "created_at": 1794257212,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "BSB_USDT|LONG|EARLY|1794257214",
       "symbol": "BSB_USDT",
       "direction": "LONG",
@@ -9802,6 +9784,23 @@
       ],
       "created_at": 1797865818,
       "first_candle_time": 1797866100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "CFX_USDT|LONG|EARLY|1797892619",
+      "symbol": "CFX_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02821,
+      "sl": 0.02805056310130895,
+      "tp": [
+        0.028369436898691047,
+        0.02844915534803657
+      ],
+      "created_at": 1797892619,
+      "first_candle_time": 1797892800,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
