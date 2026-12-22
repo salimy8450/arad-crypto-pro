@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ZCSH_USDT|SHORT|EARLY|1794257223",
-      "symbol": "ZCSH_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 31.2,
-      "sl": 31.599870061503047,
-      "tp": [
-        30.80012993849695,
-        30.600194907745426
-      ],
-      "created_at": 1794257223,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794265200
-    },
-    {
       "id": "ZEN_USDT|SHORT|EARLY|1794257225",
       "symbol": "ZEN_USDT",
       "direction": "SHORT",
@@ -9799,6 +9781,23 @@
         39.970323390268966
       ],
       "created_at": 1797936226,
+      "first_candle_time": 1797936300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "NBIS_USDT|LONG|EARLY|1797936228",
+      "symbol": "NBIS_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 96.01,
+      "sl": 95.44572562939167,
+      "tp": [
+        96.57427437060834,
+        96.8564115559125
+      ],
+      "created_at": 1797936228,
       "first_candle_time": 1797936300,
       "status": "OPEN",
       "result": null,
