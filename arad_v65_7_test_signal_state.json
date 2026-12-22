@@ -88,8 +88,8 @@
     "sent_at": 1797833525
   },
   "CLO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797445082
+    "type": "EARLY",
+    "sent_at": 1797910335
   },
   "DOT_USDT|SHORT": {
     "type": "WATCH",
@@ -590,5 +590,33 @@
   "ONDO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797892624
+  },
+  "APR_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797910338
+  },
+  "ORCL_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797910341
+  },
+  "MANTA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797910341
+  },
+  "LA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797910342
+  },
+  "INX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797910342
+  },
+  "SOXL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797910342
+  },
+  "SOXSX_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797910343
   }
 }
