@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "PLUME_USDT|SHORT|EARLY|1794257227",
-      "symbol": "PLUME_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.01285,
-      "sl": 0.012954054644270822,
-      "tp": [
-        0.012745945355729179,
-        0.012693918033593769
-      ],
-      "created_at": 1794257227,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794263400
-    },
-    {
       "id": "CRDO_USDT|LONG|EARLY|1794257228",
       "symbol": "CRDO_USDT",
       "direction": "LONG",
@@ -9801,6 +9783,27 @@
         0.010168828087620587
       ],
       "created_at": 1797936230,
+      "first_candle_time": 1797936300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "PREDICT_USDT|LONG|EARLY|1797936232",
+      "symbol": "PREDICT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.6849,
+      "sl": 0.6794326923739834,
+      "tp": [
+        0.6903673076260165,
+        0.6931009614390248,
+        0.695834615252033,
+        0.6985682690650413,
+        0.7013019228780496,
+        0.7067692305040661
+      ],
+      "created_at": 1797936232,
       "first_candle_time": 1797936300,
       "status": "OPEN",
       "result": null,
