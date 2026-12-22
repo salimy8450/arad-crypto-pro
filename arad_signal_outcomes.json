@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CRDO_USDT|LONG|EARLY|1794257228",
-      "symbol": "CRDO_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 135.2,
-      "sl": 133.51546524248948,
-      "tp": [
-        136.8845347575105,
-        137.72680213626575
-      ],
-      "created_at": 1794257228,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794257400
-    },
-    {
       "id": "XTZ_USDT|SHORT|EARLY|1794257230",
       "symbol": "XTZ_USDT",
       "direction": "SHORT",
@@ -9804,6 +9786,27 @@
         0.7067692305040661
       ],
       "created_at": 1797936232,
+      "first_candle_time": 1797936300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "XAN_USDT|LONG|EARLY|1797936234",
+      "symbol": "XAN_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.007443,
+      "sl": 0.007405271436248342,
+      "tp": [
+        0.007480728563751658,
+        0.0074995928456274875,
+        0.007518457127503316,
+        0.007537321409379145,
+        0.007556185691254974,
+        0.007593914255006632
+      ],
+      "created_at": 1797936234,
       "first_candle_time": 1797936300,
       "status": "OPEN",
       "result": null,
