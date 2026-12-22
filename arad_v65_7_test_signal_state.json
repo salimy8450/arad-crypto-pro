@@ -281,7 +281,7 @@
   },
   "PHA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797618033
+    "sent_at": 1797978718
   },
   "ANT_USDT|LONG": {
     "type": "WATCH",
@@ -453,7 +453,7 @@
   },
   "FET_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797774606
+    "sent_at": 1797978718
   },
   "XAN_USDT|LONG": {
     "type": "EARLY",
@@ -634,5 +634,29 @@
   "SAHARA_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797961446
+  },
+  "MRNA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797978713
+  },
+  "EVAA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797978715
+  },
+  "SKYAI_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797978717
+  },
+  "LAYER_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797978718
+  },
+  "RECALL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797978718
+  },
+  "HOME_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797978719
   }
 }
