@@ -160,8 +160,8 @@
     "sent_at": 1797865820
   },
   "SQQQ_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797487729
+    "type": "EARLY",
+    "sent_at": 1797936227
   },
   "SILVER_USDT|LONG": {
     "type": "WATCH",
@@ -176,8 +176,8 @@
     "sent_at": 1797512158
   },
   "POWER_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797684145
+    "type": "WATCH",
+    "sent_at": 1797936238
   },
   "SAPIEN_USDT|LONG": {
     "type": "WATCH",
@@ -253,7 +253,7 @@
   },
   "PREDICT_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1797632065
+    "sent_at": 1797936233
   },
   "DRAM_USDT|SHORT": {
     "type": "WATCH",
@@ -468,12 +468,12 @@
     "sent_at": 1797774606
   },
   "XAN_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797774606
+    "type": "EARLY",
+    "sent_at": 1797936235
   },
   "PIXEL_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797774607
+    "sent_at": 1797936237
   },
   "BEAT_USDT|LONG": {
     "type": "EARLY",
@@ -618,5 +618,21 @@
   "SOXSX_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797910343
+  },
+  "NBIS_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797936229
+  },
+  "GRIFFAIN_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1797936231
+  },
+  "HAEDAL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1797936236
+  },
+  "KAT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797936238
   }
 }
