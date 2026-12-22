@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SOLV_USDT|SHORT|EARLY|1794257219",
-      "symbol": "SOLV_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.004461,
-      "sl": 0.004494747159047155,
-      "tp": [
-        0.004427252840952844,
-        0.004410379261429266
-      ],
-      "created_at": 1794257219,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794259500
-    },
-    {
       "id": "CELO_USDT|SHORT|EARLY|1794257221",
       "symbol": "CELO_USDT",
       "direction": "SHORT",
@@ -9801,6 +9783,23 @@
         0.022347745113649967
       ],
       "created_at": 1797910335,
+      "first_candle_time": 1797910500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ORCL_USDT|SHORT|EARLY|1797910339",
+      "symbol": "ORCL_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 121.17,
+      "sl": 121.610585,
+      "tp": [
+        120.729415,
+        120.5091225
+      ],
+      "created_at": 1797910339,
       "first_candle_time": 1797910500,
       "status": "OPEN",
       "result": null,
