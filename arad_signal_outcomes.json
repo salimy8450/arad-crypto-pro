@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SSV_USDT|SHORT|EARLY|1794257235",
-      "symbol": "SSV_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 2.097,
-      "sl": 2.112861424937756,
-      "tp": [
-        2.0811385750622438,
-        2.0732078625933656
-      ],
-      "created_at": 1794257235,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794266100
-    },
-    {
       "id": "SHELL_USDT|SHORT|EARLY|1794257237",
       "symbol": "SHELL_USDT",
       "direction": "SHORT",
@@ -9816,6 +9798,27 @@
         246.71133199999986
       ],
       "created_at": 1797978712,
+      "first_candle_time": 1797978900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "EVAA_USDT|SHORT|EARLY|1797978714",
+      "symbol": "EVAA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.4713,
+      "sl": 0.47428630886283596,
+      "tp": [
+        0.46831369113716403,
+        0.4668205367057461,
+        0.46532738227432807,
+        0.46383422784291006,
+        0.4623410734114921,
+        0.45935476454865615
+      ],
+      "created_at": 1797978714,
       "first_candle_time": 1797978900,
       "status": "OPEN",
       "result": null,
