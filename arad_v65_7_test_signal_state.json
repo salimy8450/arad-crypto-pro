@@ -43,18 +43,6 @@
     "type": "EARLY",
     "sent_at": 1797833517
   },
-  "REZ_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797406319
-  },
-  "POLYX_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797406321
-  },
-  "CC_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797406323
-  },
   "ZETA_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1797531095
@@ -66,10 +54,6 @@
   "FRAX_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797544983
-  },
-  "DOLO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797406324
   },
   "SOPH_USDT|SHORT": {
     "type": "WATCH",
@@ -129,7 +113,7 @@
   },
   "ERA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797684146
+    "sent_at": 1798017329
   },
   "CATI_USDT|LONG": {
     "type": "WATCH",
@@ -666,5 +650,29 @@
   "HOME_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797994199
+  },
+  "STONK_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798017325
+  },
+  "CYS_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798017327
+  },
+  "TLM_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798017327
+  },
+  "1000000MOG_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798017328
+  },
+  "LINEA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798017328
+  },
+  "KAT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798017330
   }
 }
