@@ -24,8 +24,8 @@
     "sent_at": 1797813194
   },
   "STBL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797700807
+    "type": "EARLY",
+    "sent_at": 1798044092
   },
   "INIT_USDT|SHORT": {
     "type": "EARLY",
@@ -145,7 +145,7 @@
   },
   "WOO_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1797512158
+    "sent_at": 1798044098
   },
   "POWER_USDT|LONG": {
     "type": "WATCH",
@@ -157,7 +157,7 @@
   },
   "GUN_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797512159
+    "sent_at": 1798044099
   },
   "CFX_USDT|LONG": {
     "type": "EARLY",
@@ -329,7 +329,7 @@
   },
   "OGN_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797661867
+    "sent_at": 1798044099
   },
   "EVAA_USDT|LONG": {
     "type": "WATCH",
@@ -448,8 +448,8 @@
     "sent_at": 1797936237
   },
   "BEAT_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797789658
+    "type": "WATCH",
+    "sent_at": 1798044100
   },
   "SONIC_USDT|SHORT": {
     "type": "WATCH",
@@ -628,8 +628,8 @@
     "sent_at": 1797978715
   },
   "SKYAI_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797978717
+    "type": "WATCH",
+    "sent_at": 1798044098
   },
   "LAYER_USDT|LONG": {
     "type": "WATCH",
@@ -673,6 +673,10 @@
   },
   "KAT_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798017330
+    "sent_at": 1798044100
+  },
+  "CHZ_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798044095
   }
 }
