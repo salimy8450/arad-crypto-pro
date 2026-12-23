@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SANTOS_USDT|SHORT|EARLY|1794257246",
-      "symbol": "SANTOS_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.3902,
-      "sl": 0.3924812397339916,
-      "tp": [
-        0.38791876026600836,
-        0.38677814039901254
-      ],
-      "created_at": 1794257246,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794265200
-    },
-    {
       "id": "SUPER_USDT|SHORT|EARLY|1794257248",
       "symbol": "SUPER_USDT",
       "direction": "SHORT",
@@ -9818,6 +9800,27 @@
         0.060597886644165426
       ],
       "created_at": 1798017323,
+      "first_candle_time": 1798017600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "CYS_USDT|LONG|EARLY|1798017325",
+      "symbol": "CYS_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.03923,
+      "sl": 0.03909613717817477,
+      "tp": [
+        0.03936386282182523,
+        0.03943079423273785,
+        0.039497725643650464,
+        0.03956465705456308,
+        0.039631588465475695,
+        0.039765451287300926
+      ],
+      "created_at": 1798017325,
       "first_candle_time": 1798017600,
       "status": "OPEN",
       "result": null,
