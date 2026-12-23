@@ -36,8 +36,8 @@
     "sent_at": 1797643187
   },
   "STRK_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797813184
+    "type": "WATCH",
+    "sent_at": 1797994199
   },
   "TRX_USDT|LONG": {
     "type": "EARLY",
@@ -132,8 +132,8 @@
     "sent_at": 1797684146
   },
   "CATI_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797487726
+    "type": "WATCH",
+    "sent_at": 1797994200
   },
   "LUMIA_USDT|SHORT": {
     "type": "WATCH",
@@ -188,8 +188,8 @@
     "sent_at": 1797752499
   },
   "SQD_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797531100
+    "type": "EARLY",
+    "sent_at": 1797994196
   },
   "MELANIA_USDT|LONG": {
     "type": "WATCH",
@@ -297,7 +297,7 @@
   },
   "KAVA_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1797632062
+    "sent_at": 1797994194
   },
   "GMT_USDT|LONG": {
     "type": "WATCH",
@@ -445,7 +445,7 @@
   },
   "BIO_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797752501
+    "sent_at": 1797994200
   },
   "SXT_USDT|SHORT": {
     "type": "WATCH",
@@ -553,7 +553,7 @@
   },
   "USUAL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797892625
+    "sent_at": 1797994198
   },
   "VET_USDT|SHORT": {
     "type": "WATCH",
@@ -658,5 +658,13 @@
   "HOME_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797978719
+  },
+  "SMSN_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1797994198
+  },
+  "HOME_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1797994199
   }
 }
