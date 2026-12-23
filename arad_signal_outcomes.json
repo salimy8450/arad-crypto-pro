@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "IO_USDT|SHORT|EARLY|1794257259",
-      "symbol": "IO_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.117,
-      "sl": 0.11781786384142928,
-      "tp": [
-        0.11618213615857073,
-        0.11577320423785609
-      ],
-      "created_at": 1794257259,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794258600
-    },
-    {
       "id": "KAIA_USDT|SHORT|EARLY|1794257260",
       "symbol": "KAIA_USDT",
       "direction": "SHORT",
@@ -9827,6 +9809,27 @@
         4.399923855265978
       ],
       "created_at": 1798061855,
+      "first_candle_time": 1798062000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ENA_USDT|LONG|EARLY|1798061857",
+      "symbol": "ENA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.12602,
+      "sl": 0.12520477391055665,
+      "tp": [
+        0.12683522608944334,
+        0.127242839134165,
+        0.12765045217888668,
+        0.12805806522360835,
+        0.12846567826833002,
+        0.12928090435777337
+      ],
+      "created_at": 1798061857,
       "first_candle_time": 1798062000,
       "status": "OPEN",
       "result": null,
