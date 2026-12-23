@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "FIDA_USDT|SHORT|EARLY|1794257241",
-      "symbol": "FIDA_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.01529,
-      "sl": 0.015425619316483967,
-      "tp": [
-        0.015154380683516032,
-        0.015086571025274048
-      ],
-      "created_at": 1794257241,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794265800
-    },
-    {
       "id": "ICP_USDT|SHORT|EARLY|1794257243",
       "symbol": "ICP_USDT",
       "direction": "SHORT",
@@ -9821,6 +9803,23 @@
         0.02743260243956043
       ],
       "created_at": 1797994192,
+      "first_candle_time": 1797994200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "SQD_USDT|LONG|EARLY|1797994194",
+      "symbol": "SQD_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01005,
+      "sl": 0.009873474580095555,
+      "tp": [
+        0.010226525419904445,
+        0.010314788129856667
+      ],
+      "created_at": 1797994194,
       "first_candle_time": 1797994200,
       "status": "OPEN",
       "result": null,
