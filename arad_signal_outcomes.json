@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BLESS_USDT|SHORT|EARLY|1794257244",
-      "symbol": "BLESS_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.008132,
-      "sl": 0.008199024519670023,
-      "tp": [
-        0.008064975480329977,
-        0.008031463220494965
-      ],
-      "created_at": 1794257244,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794259200
-    },
-    {
       "id": "SANTOS_USDT|SHORT|EARLY|1794257246",
       "symbol": "SANTOS_USDT",
       "direction": "SHORT",
@@ -9820,6 +9802,23 @@
       ],
       "created_at": 1797994197,
       "first_candle_time": 1797994200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "STONK_USDT|LONG|EARLY|1798017323",
+      "symbol": "STONK_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.05983,
+      "sl": 0.059318075570556385,
+      "tp": [
+        0.06034192442944362,
+        0.060597886644165426
+      ],
+      "created_at": 1798017323,
+      "first_candle_time": 1798017600,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
