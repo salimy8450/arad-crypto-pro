@@ -67,14 +67,6 @@
     "type": "WATCH",
     "sent_at": 1797865821
   },
-  "HBAR_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797445083
-  },
-  "MELANIA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797445083
-  },
   "ZIL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797700806
@@ -197,7 +189,7 @@
   },
   "1000PEPE_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1797661867
+    "sent_at": 1798061855
   },
   "BERA_USDT|LONG": {
     "type": "EARLY",
@@ -288,8 +280,8 @@
     "sent_at": 1797632065
   },
   "OP_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797731957
+    "type": "WATCH",
+    "sent_at": 1798061859
   },
   "1000000BABYDOGE_USDT|LONG": {
     "type": "WATCH",
@@ -317,7 +309,7 @@
   },
   "DOT_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797643194
+    "sent_at": 1798061860
   },
   "HBAR_USDT|LONG": {
     "type": "WATCH",
@@ -325,7 +317,7 @@
   },
   "FOGO_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797643196
+    "sent_at": 1798061859
   },
   "OGN_USDT|LONG": {
     "type": "WATCH",
@@ -552,8 +544,8 @@
     "sent_at": 1797892623
   },
   "ENA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797892624
+    "type": "EARLY",
+    "sent_at": 1798061859
   },
   "TRX_USDT|SHORT": {
     "type": "WATCH",
@@ -678,5 +670,21 @@
   "CHZ_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798044095
+  },
+  "HYPE_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798061853
+  },
+  "UNI_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798061857
+  },
+  "WAL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798061860
+  },
+  "SNDK_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798061860
   }
 }
