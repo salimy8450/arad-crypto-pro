@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CARV_USDT|SHORT|EARLY|1794257239",
-      "symbol": "CARV_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.02835,
-      "sl": 0.028554927404056216,
-      "tp": [
-        0.028145072595943784,
-        0.028042608893915674
-      ],
-      "created_at": 1794257239,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794261900
-    },
-    {
       "id": "FIDA_USDT|SHORT|EARLY|1794257241",
       "symbol": "FIDA_USDT",
       "direction": "SHORT",
@@ -9823,6 +9805,23 @@
       ],
       "created_at": 1797978716,
       "first_candle_time": 1797978900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "KAVA_USDT|LONG|EARLY|1797994192",
+      "symbol": "KAVA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02709,
+      "sl": 0.02686159837362638,
+      "tp": [
+        0.02731840162637362,
+        0.02743260243956043
+      ],
+      "created_at": 1797994192,
+      "first_candle_time": 1797994200,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
