@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "OKB_USDT|LONG|EARLY|1794257253",
-      "symbol": "OKB_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 96.54,
-      "sl": 96.22419709745468,
-      "tp": [
-        96.85580290254534,
-        97.013704353818
-      ],
-      "created_at": 1794257253,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794258600
-    },
-    {
       "id": "BERA_USDT|SHORT|EARLY|1794257255",
       "symbol": "BERA_USDT",
       "direction": "SHORT",
@@ -9831,6 +9813,23 @@
       ],
       "created_at": 1798044096,
       "first_candle_time": 1798044300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "HYPE_USDT|LONG|EARLY|1798061851",
+      "symbol": "HYPE_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 67.942,
+      "sl": 67.27286140626197,
+      "tp": [
+        68.61113859373802,
+        68.94570789060703
+      ],
+      "created_at": 1798061851,
+      "first_candle_time": 1798062000,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
