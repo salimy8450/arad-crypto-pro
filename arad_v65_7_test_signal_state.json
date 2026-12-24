@@ -71,10 +71,6 @@
     "type": "WATCH",
     "sent_at": 1797700806
   },
-  "AMD_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797466779
-  },
   "LTC_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797600607
@@ -83,25 +79,13 @@
     "type": "WATCH",
     "sent_at": 1797961446
   },
-  "SQD_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797466785
-  },
   "2Z_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797961445
   },
-  "BANK_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797466787
-  },
   "MEME_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797711781
-  },
-  "SPCX_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797466788
   },
   "ERA_USDT|LONG": {
     "type": "WATCH",
@@ -305,7 +289,7 @@
   },
   "XPL_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797643194
+    "sent_at": 1798077180
   },
   "DOT_USDT|LONG": {
     "type": "WATCH",
@@ -480,8 +464,8 @@
     "sent_at": 1797813189
   },
   "EIGEN_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797813191
+    "type": "WATCH",
+    "sent_at": 1798077180
   },
   "IOTX_USDT|SHORT": {
     "type": "WATCH",
@@ -686,5 +670,21 @@
   "SNDK_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798061860
+  },
+  "1000000BABYDOGE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798077179
+  },
+  "LINK_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798077180
+  },
+  "DYM_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798077180
+  },
+  "ETH_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798077181
   }
 }
