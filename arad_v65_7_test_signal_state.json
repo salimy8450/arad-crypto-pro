@@ -28,8 +28,8 @@
     "sent_at": 1798044092
   },
   "INIT_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797531098
+    "type": "WATCH",
+    "sent_at": 1798099181
   },
   "BLESS_USDT|SHORT": {
     "type": "EARLY",
@@ -84,8 +84,8 @@
     "sent_at": 1797961445
   },
   "MEME_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797711781
+    "type": "EARLY",
+    "sent_at": 1798099176
   },
   "ERA_USDT|LONG": {
     "type": "WATCH",
@@ -99,10 +99,6 @@
     "type": "WATCH",
     "sent_at": 1797833526
   },
-  "NATGAS_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797487728
-  },
   "MAV_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797865820
@@ -110,10 +106,6 @@
   "SQQQ_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1797936227
-  },
-  "SILVER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797487730
   },
   "PUMPFUN_USDT|SHORT": {
     "type": "EARLY",
@@ -153,7 +145,7 @@
   },
   "MELANIA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797531100
+    "sent_at": 1798099182
   },
   "COOKIE_USDT|SHORT": {
     "type": "EARLY",
@@ -532,8 +524,8 @@
     "sent_at": 1798061859
   },
   "TRX_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797892624
+    "type": "EARLY",
+    "sent_at": 1798099179
   },
   "ONDO_USDT|SHORT": {
     "type": "WATCH",
@@ -604,8 +596,8 @@
     "sent_at": 1797978715
   },
   "SKYAI_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798044098
+    "type": "EARLY",
+    "sent_at": 1798099171
   },
   "LAYER_USDT|LONG": {
     "type": "WATCH",
@@ -686,5 +678,25 @@
   "ETH_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798077181
+  },
+  "FET_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798099173
+  },
+  "TOSHI_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798099177
+  },
+  "TAC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798099180
+  },
+  "MRNA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798099182
+  },
+  "SAHARA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798099183
   }
 }
