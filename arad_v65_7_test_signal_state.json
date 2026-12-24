@@ -39,10 +39,6 @@
     "type": "EARLY",
     "sent_at": 1797833517
   },
-  "ZETA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797531095
-  },
   "1000000MOG_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797722124
@@ -89,7 +85,7 @@
   },
   "CATI_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797994200
+    "sent_at": 1798145453
   },
   "LUMIA_USDT|SHORT": {
     "type": "WATCH",
@@ -118,10 +114,6 @@
   "CFX_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797892620
-  },
-  "SOPH_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797531099
   },
   "IOTX_USDT|LONG": {
     "type": "EARLY",
@@ -341,7 +333,7 @@
   },
   "SONIC_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797711781
+    "sent_at": 1798145454
   },
   "BILL_USDT|LONG": {
     "type": "EARLY",
@@ -612,8 +604,8 @@
     "sent_at": 1798017325
   },
   "CYS_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798017327
+    "type": "WATCH",
+    "sent_at": 1798145454
   },
   "TLM_USDT|LONG": {
     "type": "WATCH",
@@ -702,5 +694,13 @@
   "MU_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798126255
+  },
+  "ZBT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798145453
+  },
+  "BTW_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798145455
   }
 }
