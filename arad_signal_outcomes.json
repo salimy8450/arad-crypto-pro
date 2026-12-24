@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "KAIA_USDT|SHORT|EARLY|1794257260",
-      "symbol": "KAIA_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.03118,
-      "sl": 0.03133280525825424,
-      "tp": [
-        0.031027194741745756,
-        0.030950792112618634
-      ],
-      "created_at": 1794257260,
-      "first_candle_time": 1794257400,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794264900
-    },
-    {
       "id": "BTW_USDT|LONG|EARLY|1794413710",
       "symbol": "BTW_USDT",
       "direction": "LONG",
@@ -9831,6 +9813,27 @@
       ],
       "created_at": 1798061857,
       "first_candle_time": 1798062000,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "1000000BABYDOGE_USDT|SHORT|EARLY|1798077178",
+      "symbol": "1000000BABYDOGE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0002177,
+      "sl": 0.00021816531,
+      "tp": [
+        0.00021723469000000002,
+        0.00021700203500000002,
+        0.00021676938000000004,
+        0.00021653672500000006,
+        0.00021630407000000005,
+        0.00021583876000000007
+      ],
+      "created_at": 1798077178,
+      "first_candle_time": 1798077300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
