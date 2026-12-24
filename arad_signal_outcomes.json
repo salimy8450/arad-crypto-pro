@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "TUT_USDT|LONG|EARLY|1794413719",
-      "symbol": "TUT_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.0168,
-      "sl": 0.016590492262509717,
-      "tp": [
-        0.01700950773749028,
-        0.01711426160623542
-      ],
-      "created_at": 1794413719,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "NVDA_USDT|LONG|EARLY|1794413721",
       "symbol": "NVDA_USDT",
       "direction": "LONG",
@@ -9834,6 +9816,27 @@
       ],
       "created_at": 1798099178,
       "first_candle_time": 1798099200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "STRK_USDT|LONG|EARLY|1798126248",
+      "symbol": "STRK_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.06223,
+      "sl": 0.060923100327228995,
+      "tp": [
+        0.06353689967277101,
+        0.0641903495091565,
+        0.06484379934554202,
+        0.06549724918192751,
+        0.06615069901831303,
+        0.06745759869108403
+      ],
+      "created_at": 1798126248,
+      "first_candle_time": 1798126500,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
