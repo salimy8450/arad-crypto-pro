@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "TWT_USDT|SHORT|EARLY|1794413717",
-      "symbol": "TWT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.3862,
-      "sl": 0.3898331249745464,
-      "tp": [
-        0.38256687502545356,
-        0.38075031253818037
-      ],
-      "created_at": 1794413717,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794426300
-    },
-    {
       "id": "TUT_USDT|LONG|EARLY|1794413719",
       "symbol": "TUT_USDT",
       "direction": "LONG",
@@ -9834,6 +9816,23 @@
         0.000370370864565526
       ],
       "created_at": 1798099174,
+      "first_candle_time": 1798099200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "TRX_USDT|SHORT|EARLY|1798099178",
+      "symbol": "TRX_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.28549,
+      "sl": 0.285952745,
+      "tp": [
+        0.28502725500000003,
+        0.28479588250000004
+      ],
+      "created_at": 1798099178,
       "first_candle_time": 1798099200,
       "status": "OPEN",
       "result": null,
