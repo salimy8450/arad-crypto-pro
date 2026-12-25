@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BEAM_USDT|LONG|EARLY|1794413735",
-      "symbol": "BEAM_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.004435,
-      "sl": 0.004395969131484149,
-      "tp": [
-        0.004474030868515851,
-        0.004493546302773776
-      ],
-      "created_at": 1794413735,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794417300
-    },
-    {
       "id": "BX_USDT|LONG|EARLY|1794413738",
       "symbol": "BX_USDT",
       "direction": "LONG",
@@ -9845,6 +9827,23 @@
         0.0015391268000000005
       ],
       "created_at": 1798230138,
+      "first_candle_time": 1798230300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "MINA_USDT|SHORT|EARLY|1798230140",
+      "symbol": "MINA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.03677,
+      "sl": 0.03696850213495671,
+      "tp": [
+        0.03657149786504328,
+        0.036472246797564924
+      ],
+      "created_at": 1798230140,
       "first_candle_time": 1798230300,
       "status": "OPEN",
       "result": null,
