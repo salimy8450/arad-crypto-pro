@@ -59,10 +59,6 @@
     "type": "WATCH",
     "sent_at": 1797700806
   },
-  "LTC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797600607
-  },
   "MOVE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797961446
@@ -146,14 +142,6 @@
   "PREDICT_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797936233
-  },
-  "HOT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797600606
-  },
-  "INJ_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797600607
   },
   "NEAR_USDT|SHORT": {
     "type": "EARLY",
@@ -694,5 +682,33 @@
   "JTO_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798183191
+  },
+  "ICNT_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798210532
+  },
+  "CHIP_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798210534
+  },
+  "USELESS_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798210535
+  },
+  "SIREN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798210535
+  },
+  "GOOGL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798210535
+  },
+  "SPCX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798210536
+  },
+  "ZEREBRO_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798210536
   }
 }
