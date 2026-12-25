@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "NAVER_USDT|LONG|EARLY|1794413732",
-      "symbol": "NAVER_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 147.54,
-      "sl": 147.21623,
-      "tp": [
-        147.86377,
-        148.02565499999997
-      ],
-      "created_at": 1794413732,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794417300
-    },
-    {
       "id": "BEAM_USDT|LONG|EARLY|1794413735",
       "symbol": "BEAM_USDT",
       "direction": "LONG",
@@ -9843,6 +9825,27 @@
       ],
       "created_at": 1798210533,
       "first_candle_time": 1798210800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "CELR_USDT|SHORT|EARLY|1798230138",
+      "symbol": "CELR_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.001561,
+      "sl": 0.0015664683,
+      "tp": [
+        0.0015555317000000002,
+        0.0015527975500000003,
+        0.0015500634000000003,
+        0.0015473292500000004,
+        0.0015445951000000004,
+        0.0015391268000000005
+      ],
+      "created_at": 1798230138,
+      "first_candle_time": 1798230300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
