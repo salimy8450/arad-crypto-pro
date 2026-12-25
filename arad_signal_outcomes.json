@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BX_USDT|LONG|EARLY|1794413738",
-      "symbol": "BX_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 123.11,
-      "sl": 122.77530512139707,
-      "tp": [
-        123.44469487860293,
-        123.6120423179044
-      ],
-      "created_at": 1794413738,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794417600
-    },
-    {
       "id": "CTR_USDT|SHORT|EARLY|1794413740",
       "symbol": "CTR_USDT",
       "direction": "SHORT",
@@ -9844,6 +9826,23 @@
         0.036472246797564924
       ],
       "created_at": 1798230140,
+      "first_candle_time": 1798230300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "SAHARA_USDT|SHORT|EARLY|1798230142",
+      "symbol": "SAHARA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.003768,
+      "sl": 0.003785884,
+      "tp": [
+        0.003750116,
+        0.003741174
+      ],
+      "created_at": 1798230142,
       "first_candle_time": 1798230300,
       "status": "OPEN",
       "result": null,
