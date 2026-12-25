@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "PLTR_USDT|LONG|EARLY|1794413722",
-      "symbol": "PLTR_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 173.66,
-      "sl": 172.37807768905498,
-      "tp": [
-        174.94192231094502,
-        175.5828834664175
-      ],
-      "created_at": 1794413722,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794431400
-    },
-    {
       "id": "SNPS_USDT|LONG|EARLY|1794413724",
       "symbol": "SNPS_USDT",
       "direction": "LONG",
@@ -9840,6 +9822,23 @@
       ],
       "created_at": 1798126251,
       "first_candle_time": 1798126500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "KAT_USDT|LONG|EARLY|1798183184",
+      "symbol": "KAT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.002381,
+      "sl": 0.0023726772148799347,
+      "tp": [
+        0.002389322785120065,
+        0.0023934841776800976
+      ],
+      "created_at": 1798183184,
+      "first_candle_time": 1798183200,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
