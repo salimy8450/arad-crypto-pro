@@ -43,10 +43,6 @@
     "type": "WATCH",
     "sent_at": 1797722124
   },
-  "FRAX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797544983
-  },
   "SOPH_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797833525
@@ -127,21 +123,13 @@
     "type": "WATCH",
     "sent_at": 1798099182
   },
-  "COOKIE_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797544975
-  },
   "GUN_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1797722124
   },
-  "FF_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797544979
-  },
   "MIRA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797544981
+    "sent_at": 1798160202
   },
   "1000PEPE_USDT|LONG": {
     "type": "WATCH",
@@ -357,7 +345,7 @@
   },
   "ROBO_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797731960
+    "sent_at": 1798160203
   },
   "RED_USDT|LONG": {
     "type": "WATCH",
@@ -677,7 +665,7 @@
   },
   "SAHARA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798099183
+    "sent_at": 1798160203
   },
   "NBIS_USDT|SHORT": {
     "type": "EARLY",
@@ -702,5 +690,13 @@
   "BTW_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798145455
+  },
+  "WOO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798160203
+  },
+  "MINA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798160204
   }
 }
