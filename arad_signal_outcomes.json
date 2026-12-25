@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "VST_USDT|LONG|EARLY|1794413730",
-      "symbol": "VST_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 135.75,
-      "sl": 135.11403416904443,
-      "tp": [
-        136.38596583095557,
-        136.70394874643335
-      ],
-      "created_at": 1794413730,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "NAVER_USDT|LONG|EARLY|1794413732",
       "symbol": "NAVER_USDT",
       "direction": "LONG",
@@ -9839,6 +9821,27 @@
         0.28902776387298446
       ],
       "created_at": 1798210531,
+      "first_candle_time": 1798210800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "CHIP_USDT|LONG|EARLY|1798210533",
+      "symbol": "CHIP_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01935,
+      "sl": 0.019231118993791402,
+      "tp": [
+        0.019468881006208597,
+        0.019528321509312895,
+        0.019587762012417194,
+        0.019647202515521493,
+        0.01970664301862579,
+        0.01982552402483439
+      ],
+      "created_at": 1798210533,
       "first_candle_time": 1798210800,
       "status": "OPEN",
       "result": null,
