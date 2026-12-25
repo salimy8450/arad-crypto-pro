@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "NVO_USDT|LONG|EARLY|1794413728",
-      "symbol": "NVO_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 40.48,
-      "sl": 40.279759999999996,
-      "tp": [
-        40.68024,
-        40.78036
-      ],
-      "created_at": 1794413728,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "VST_USDT|LONG|EARLY|1794413730",
       "symbol": "VST_USDT",
       "direction": "LONG",
@@ -9841,6 +9823,23 @@
       ],
       "created_at": 1798183188,
       "first_candle_time": 1798183200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ICNT_USDT|LONG|EARLY|1798210531",
+      "symbol": "ICNT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.2795,
+      "sl": 0.2731481574180104,
+      "tp": [
+        0.28585184258198965,
+        0.28902776387298446
+      ],
+      "created_at": 1798210531,
+      "first_candle_time": 1798210800,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
