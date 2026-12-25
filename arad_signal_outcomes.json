@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BLACKBERRY_USDT|LONG|EARLY|1794413725",
-      "symbol": "BLACKBERRY_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 9.54,
-      "sl": 9.414935224380669,
-      "tp": [
-        9.66506477561933,
-        9.727597163428996
-      ],
-      "created_at": 1794413725,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794419100
-    },
-    {
       "id": "NVO_USDT|LONG|EARLY|1794413728",
       "symbol": "NVO_USDT",
       "direction": "LONG",
@@ -9837,6 +9819,27 @@
         466.94379749999996
       ],
       "created_at": 1798183186,
+      "first_candle_time": 1798183200,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "RESOLV_USDT|SHORT|EARLY|1798183188",
+      "symbol": "RESOLV_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.00788,
+      "sl": 0.007906358402129493,
+      "tp": [
+        0.007853641597870506,
+        0.00784046239680576,
+        0.007827283195741013,
+        0.007814103994676266,
+        0.007800924793611519,
+        0.007774566391482026
+      ],
+      "created_at": 1798183188,
       "first_candle_time": 1798183200,
       "status": "OPEN",
       "result": null,
