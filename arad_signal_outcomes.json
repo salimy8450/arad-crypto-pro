@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "PORTAL_USDT|LONG|EARLY|1794413747",
-      "symbol": "PORTAL_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.01272,
-      "sl": 0.012564222484162373,
-      "tp": [
-        0.012875777515837628,
-        0.01295366627375644
-      ],
-      "created_at": 1794413747,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794417300
-    },
-    {
       "id": "ONE_USDT|LONG|EARLY|1794413749",
       "symbol": "ONE_USDT",
       "direction": "LONG",
@@ -9847,6 +9829,27 @@
         0.04304357589419956
       ],
       "created_at": 1798244405,
+      "first_candle_time": 1798244700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "MANA_USDT|SHORT|EARLY|1798244409",
+      "symbol": "MANA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.04679,
+      "sl": 0.046894436977470956,
+      "tp": [
+        0.04668556302252904,
+        0.04663334453379356,
+        0.04658112604505808,
+        0.04652890755632261,
+        0.046476689067587125,
+        0.04637225209011617
+      ],
+      "created_at": 1798244409,
       "first_candle_time": 1798244700,
       "status": "OPEN",
       "result": null,
