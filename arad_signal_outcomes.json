@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SMR_USDT|LONG|EARLY|1794413752",
-      "symbol": "SMR_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 5.388,
-      "sl": 5.329283209656269,
-      "tp": [
-        5.446716790343731,
-        5.476075185515597
-      ],
-      "created_at": 1794413752,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794415200
-    },
-    {
       "id": "HOME_USDT|SHORT|EARLY|1794413755",
       "symbol": "HOME_USDT",
       "direction": "SHORT",
@@ -9852,6 +9834,27 @@
         0.0045843688966783515
       ],
       "created_at": 1798265697,
+      "first_candle_time": 1798265700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "GALA_USDT|SHORT|EARLY|1798265699",
+      "symbol": "GALA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.00089,
+      "sl": 0.0008920794597721498,
+      "tp": [
+        0.0008879205402278501,
+        0.0008868808103417753,
+        0.0008858410804557003,
+        0.0008848013505696254,
+        0.0008837616206835505,
+        0.0008816821609114007
+      ],
+      "created_at": 1798265699,
       "first_candle_time": 1798265700,
       "status": "OPEN",
       "result": null,
