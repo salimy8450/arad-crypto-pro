@@ -7,10 +7,6 @@
     "type": "WATCH",
     "sent_at": 1797711780
   },
-  "LTC_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797661868
-  },
   "FF_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798230145
@@ -25,7 +21,7 @@
   },
   "INIT_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798099181
+    "sent_at": 1798290467
   },
   "STRK_USDT|LONG": {
     "type": "EARLY",
@@ -127,10 +123,6 @@
     "type": "WATCH",
     "sent_at": 1798126254
   },
-  "BERA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797661865
-  },
   "NOT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798126254
@@ -178,42 +170,6 @@
   "OGN_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798265701
-  },
-  "EVAA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797661868
-  },
-  "DRAM_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797661869
-  },
-  "SLP_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797661869
-  },
-  "IOTA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797684141
-  },
-  "1000FLOKI_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797684143
-  },
-  "SPCX_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797684146
-  },
-  "USELESS_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797684147
-  },
-  "VET_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797684148
-  },
-  "LUMIA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797684148
   },
   "BASED_USDT|LONG": {
     "type": "EARLY",
@@ -380,8 +336,8 @@
     "sent_at": 1797865820
   },
   "UAI_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797865820
+    "type": "EARLY",
+    "sent_at": 1798290462
   },
   "USUAL_USDT|SHORT": {
     "type": "WATCH",
@@ -473,7 +429,7 @@
   },
   "EVAA_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1797978715
+    "sent_at": 1798290459
   },
   "SKYAI_USDT|SHORT": {
     "type": "EARLY",
@@ -485,7 +441,7 @@
   },
   "RECALL_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1797978718
+    "sent_at": 1798290466
   },
   "HOME_USDT|LONG": {
     "type": "WATCH",
@@ -676,8 +632,8 @@
     "sent_at": 1798230145
   },
   "1000PEPE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798265701
+    "type": "EARLY",
+    "sent_at": 1798290464
   },
   "BB_USDT|SHORT": {
     "type": "WATCH",
@@ -738,5 +694,25 @@
   "NEAR_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798265701
+  },
+  "SKYAI_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798290460
+  },
+  "IDOL_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798290466
+  },
+  "EIGEN_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798290466
+  },
+  "WLD_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798290467
+  },
+  "MON_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798290467
   }
 }
