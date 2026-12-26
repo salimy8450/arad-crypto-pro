@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BIANRENSHENG_USDT|LONG|EARLY|1794413765",
-      "symbol": "BIANRENSHENG_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.4999,
-      "sl": 0.4978853558274218,
-      "tp": [
-        0.5019146441725781,
-        0.5029219662588673
-      ],
-      "created_at": 1794413765,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 2,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "DASH_USDT|LONG|EARLY|1794413767",
       "symbol": "DASH_USDT",
       "direction": "LONG",
@@ -9867,6 +9849,23 @@
       ],
       "created_at": 1798290464,
       "first_candle_time": 1798290600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "1000PEPE_USDT|SHORT|EARLY|1798308153",
+      "symbol": "1000PEPE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0038737,
+      "sl": 0.0038855368500000003,
+      "tp": [
+        0.0038618631499999995,
+        0.0038559447249999993
+      ],
+      "created_at": 1798308153,
+      "first_candle_time": 1798308300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
