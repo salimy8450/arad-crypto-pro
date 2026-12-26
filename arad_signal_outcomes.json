@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ANTHROPIC_USDT|LONG|EARLY|1794413763",
-      "symbol": "ANTHROPIC_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 1410.9,
-      "sl": 1395.1715591837392,
-      "tp": [
-        1426.628440816261,
-        1434.4926612243914
-      ],
-      "created_at": 1794413763,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "BIANRENSHENG_USDT|LONG|EARLY|1794413765",
       "symbol": "BIANRENSHENG_USDT",
       "direction": "LONG",
@@ -9867,6 +9849,23 @@
         0.003862348761005227
       ],
       "created_at": 1798290463,
+      "first_candle_time": 1798290600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "IDOL_USDT|LONG|EARLY|1798290464",
+      "symbol": "IDOL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.031676,
+      "sl": 0.030942986941762167,
+      "tp": [
+        0.03240901305823784,
+        0.032775519587356756
+      ],
+      "created_at": 1798290464,
       "first_candle_time": 1798290600,
       "status": "OPEN",
       "result": null,
