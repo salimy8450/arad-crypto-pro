@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "GRVT_USDT|SHORT|EARLY|1794413757",
-      "symbol": "GRVT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.19025,
-      "sl": 0.19111450110031883,
-      "tp": [
-        0.18938549889968118,
-        0.18895324834952176
-      ],
-      "created_at": 1794413757,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794416100
-    },
-    {
       "id": "CYBER_USDT|LONG|EARLY|1794413759",
       "symbol": "CYBER_USDT",
       "direction": "LONG",
@@ -9858,6 +9840,27 @@
         0.45966389382536144
       ],
       "created_at": 1798290457,
+      "first_candle_time": 1798290600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "SKYAI_USDT|LONG|EARLY|1798290459",
+      "symbol": "SKYAI_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.10724,
+      "sl": 0.10546463159932107,
+      "tp": [
+        0.10901536840067894,
+        0.1099030526010184,
+        0.11079073680135787,
+        0.11167842100169734,
+        0.1125661052020368,
+        0.11434147360271574
+      ],
+      "created_at": 1798290459,
       "first_candle_time": 1798290600,
       "status": "OPEN",
       "result": null,
