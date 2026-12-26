@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "XBI_USDT|LONG|EARLY|1794413741",
-      "symbol": "XBI_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 155.69,
-      "sl": 155.25215500000002,
-      "tp": [
-        156.12784499999998,
-        156.34676749999997
-      ],
-      "created_at": 1794413741,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 2,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "IREN_USDT|LONG|EARLY|1794413743",
       "symbol": "IREN_USDT",
       "direction": "LONG",
@@ -9843,6 +9825,27 @@
       ],
       "created_at": 1798230144,
       "first_candle_time": 1798230300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "COIN_USDT|SHORT|EARLY|1798244398",
+      "symbol": "COIN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 98.79,
+      "sl": 99.09424432119087,
+      "tp": [
+        98.48575567880914,
+        98.3336335182137,
+        98.18151135761828,
+        98.02938919702285,
+        97.87726703642741,
+        97.57302271523655
+      ],
+      "created_at": 1798244398,
+      "first_candle_time": 1798244400,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
