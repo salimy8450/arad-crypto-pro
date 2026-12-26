@@ -3,10 +3,6 @@
     "type": "WATCH",
     "sent_at": 1797801598
   },
-  "OP_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797711780
-  },
   "FF_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798230145
@@ -167,10 +163,6 @@
     "type": "WATCH",
     "sent_at": 1798265701
   },
-  "TAC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797711779
-  },
   "MIRA_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797731959
@@ -253,7 +245,7 @@
   },
   "TLM_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797789661
+    "sent_at": 1798321344
   },
   "PIXEL_USDT|SHORT": {
     "type": "WATCH",
@@ -706,5 +698,21 @@
   "BLESS_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798308158
+  },
+  "ILV_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798321344
+  },
+  "CFX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798321344
+  },
+  "POL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798321345
+  },
+  "ZORA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798321345
   }
 }
