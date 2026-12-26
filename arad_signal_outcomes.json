@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ON_USDT|LONG|EARLY|1794413745",
-      "symbol": "ON_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.0856,
-      "sl": 0.08241391487719914,
-      "tp": [
-        0.08878608512280085,
-        0.09037912768420128
-      ],
-      "created_at": 1794413745,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794418800
-    },
-    {
       "id": "PORTAL_USDT|LONG|EARLY|1794413747",
       "symbol": "PORTAL_USDT",
       "direction": "LONG",
@@ -9848,6 +9830,23 @@
         0.0013227035017377205
       ],
       "created_at": 1798244402,
+      "first_candle_time": 1798244700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "MELANIA_USDT|SHORT|EARLY|1798244405",
+      "symbol": "MELANIA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0434,
+      "sl": 0.043637616070533625,
+      "tp": [
+        0.04316238392946638,
+        0.04304357589419956
+      ],
+      "created_at": 1798244405,
       "first_candle_time": 1798244700,
       "status": "OPEN",
       "result": null,
