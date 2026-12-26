@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "IREN_USDT|LONG|EARLY|1794413743",
-      "symbol": "IREN_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 21.43,
-      "sl": 21.015644206479614,
-      "tp": [
-        21.844355793520386,
-        22.05153369028058
-      ],
-      "created_at": 1794413743,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794423900
-    },
-    {
       "id": "ON_USDT|LONG|EARLY|1794413745",
       "symbol": "ON_USDT",
       "direction": "LONG",
@@ -9846,6 +9828,27 @@
       ],
       "created_at": 1798244398,
       "first_candle_time": 1798244400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "FOGO_USDT|SHORT|EARLY|1798244402",
+      "symbol": "FOGO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.001366,
+      "sl": 0.00137682412456557,
+      "tp": [
+        0.0013551758754344302,
+        0.0013497638131516453,
+        0.0013443517508688603,
+        0.0013389396885860752,
+        0.0013335276263032904,
+        0.0013227035017377205
+      ],
+      "created_at": 1798244402,
+      "first_candle_time": 1798244700,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
