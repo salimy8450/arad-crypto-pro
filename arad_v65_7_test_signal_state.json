@@ -27,10 +27,6 @@
     "type": "WATCH",
     "sent_at": 1798099181
   },
-  "BLESS_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797643187
-  },
   "STRK_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798126250
@@ -167,14 +163,6 @@
     "type": "WATCH",
     "sent_at": 1798061859
   },
-  "PUMPFUN_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797643190
-  },
-  "GALA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797643193
-  },
   "XPL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798077180
@@ -183,17 +171,13 @@
     "type": "WATCH",
     "sent_at": 1798061860
   },
-  "HBAR_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797643195
-  },
   "FOGO_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798061859
   },
   "OGN_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798183191
+    "sent_at": 1798265701
   },
   "EVAA_USDT|LONG": {
     "type": "WATCH",
@@ -628,8 +612,8 @@
     "sent_at": 1798160204
   },
   "BNB_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798183188
+    "type": "WATCH",
+    "sent_at": 1798265702
   },
   "RESOLV_USDT|SHORT": {
     "type": "EARLY",
@@ -693,7 +677,7 @@
   },
   "1000PEPE_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798230146
+    "sent_at": 1798265701
   },
   "BB_USDT|SHORT": {
     "type": "WATCH",
@@ -738,5 +722,21 @@
   "OPG_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798244417
+  },
+  "XAI_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798265698
+  },
+  "GALA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798265700
+  },
+  "ENA_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798265700
+  },
+  "NEAR_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798265701
   }
 }
