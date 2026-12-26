@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "PARTI_USDT|SHORT|EARLY|1794413750",
-      "symbol": "PARTI_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.03488,
-      "sl": 0.03521676097500935,
-      "tp": [
-        0.03454323902499065,
-        0.03437485853748598
-      ],
-      "created_at": 1794413750,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "SMR_USDT|LONG|EARLY|1794413752",
       "symbol": "SMR_USDT",
       "direction": "LONG",
@@ -9850,6 +9832,27 @@
       ],
       "created_at": 1798244412,
       "first_candle_time": 1798244700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "XAI_USDT|LONG|EARLY|1798265697",
+      "symbol": "XAI_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.004503,
+      "sl": 0.004482657775830412,
+      "tp": [
+        0.004523342224169588,
+        0.004533513336254381,
+        0.004543684448339176,
+        0.00455385556042397,
+        0.004564026672508764,
+        0.0045843688966783515
+      ],
+      "created_at": 1798265697,
+      "first_candle_time": 1798265700,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
