@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "DASH_USDT|LONG|EARLY|1794413767",
-      "symbol": "DASH_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 43.85,
-      "sl": 43.364483413322745,
-      "tp": [
-        44.33551658667726,
-        44.57827488001588
-      ],
-      "created_at": 1794413767,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794414300
-    },
-    {
       "id": "BLUAI_USDT|SHORT|EARLY|1794413769",
       "symbol": "BLUAI_USDT",
       "direction": "SHORT",
@@ -9865,6 +9847,27 @@
         0.0038559447249999993
       ],
       "created_at": 1798308153,
+      "first_candle_time": 1798308300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "FOGO_USDT|LONG|EARLY|1798308155",
+      "symbol": "FOGO_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.001339,
+      "sl": 0.0013329252890992931,
+      "tp": [
+        0.0013450747109007067,
+        0.0013481120663510601,
+        0.0013511494218014135,
+        0.001354186777251767,
+        0.0013572241327021203,
+        0.0013632988436028271
+      ],
+      "created_at": 1798308155,
       "first_candle_time": 1798308300,
       "status": "OPEN",
       "result": null,
