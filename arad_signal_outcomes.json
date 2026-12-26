@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ONDS_USDT|LONG|EARLY|1794413761",
-      "symbol": "ONDS_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 5.876,
-      "sl": 5.82457183566811,
-      "tp": [
-        5.92742816433189,
-        5.953142246497835
-      ],
-      "created_at": 1794413761,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794414000
-    },
-    {
       "id": "ANTHROPIC_USDT|LONG|EARLY|1794413763",
       "symbol": "ANTHROPIC_USDT",
       "direction": "LONG",
@@ -9864,6 +9846,27 @@
         0.028443577368791998
       ],
       "created_at": 1798290461,
+      "first_candle_time": 1798290600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "1000PEPE_USDT|SHORT|EARLY|1798290463",
+      "symbol": "1000PEPE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.0038793,
+      "sl": 0.0038835378097486933,
+      "tp": [
+        0.0038750621902513068,
+        0.00387294328537696,
+        0.0038708243805026135,
+        0.003868705475628267,
+        0.0038665865707539202,
+        0.003862348761005227
+      ],
+      "created_at": 1798290463,
       "first_candle_time": 1798290600,
       "status": "OPEN",
       "result": null,
