@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CYBER_USDT|LONG|EARLY|1794413759",
-      "symbol": "CYBER_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.2633,
-      "sl": 0.26199387279718733,
-      "tp": [
-        0.2646061272028126,
-        0.26525919080421895
-      ],
-      "created_at": 1794413759,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794418800
-    },
-    {
       "id": "ONDS_USDT|LONG|EARLY|1794413761",
       "symbol": "ONDS_USDT",
       "direction": "LONG",
@@ -9861,6 +9843,27 @@
         0.11434147360271574
       ],
       "created_at": 1798290459,
+      "first_candle_time": 1798290600,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "UAI_USDT|SHORT|EARLY|1798290461",
+      "symbol": "UAI_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.02875,
+      "sl": 0.028826605657802002,
+      "tp": [
+        0.028673394342198,
+        0.028635091513297,
+        0.028596788684396,
+        0.028558485855495,
+        0.028520183026594,
+        0.028443577368791998
+      ],
+      "created_at": 1798290461,
       "first_candle_time": 1798290600,
       "status": "OPEN",
       "result": null,
