@@ -127,10 +127,6 @@
     "type": "WATCH",
     "sent_at": 1797978718
   },
-  "FRAX_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797789659
-  },
   "KAVA_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797994194
@@ -182,14 +178,6 @@
   "BEAT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798044100
-  },
-  "SONIC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797789660
-  },
-  "INIT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797789660
   },
   "TLM_USDT|SHORT": {
     "type": "WATCH",
@@ -413,7 +401,7 @@
   },
   "HYPE_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798308161
+    "sent_at": 1798398184
   },
   "UNI_USDT|LONG": {
     "type": "EARLY",
@@ -702,5 +690,33 @@
   "KII_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798381659
+  },
+  "CLO_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798398178
+  },
+  "MAGMA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798398180
+  },
+  "LTC_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798398182
+  },
+  "RENDER_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798398184
+  },
+  "RECALL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798398184
+  },
+  "0G_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798398185
+  },
+  "BTC_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798398185
   }
 }
