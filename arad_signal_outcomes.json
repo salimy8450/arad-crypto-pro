@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SUPER_USDT|LONG|EARLY|1794463546",
-      "symbol": "SUPER_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.15685,
-      "sl": 0.15650700404724507,
-      "tp": [
-        0.1571929959527549,
-        0.15736449392913238
-      ],
-      "created_at": 1794463546,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794465600
-    },
-    {
       "id": "TRADOOR_USDT|SHORT|EARLY|1794463548",
       "symbol": "TRADOOR_USDT",
       "direction": "SHORT",
@@ -9870,6 +9852,23 @@
         0.45259240691301705
       ],
       "created_at": 1798398179,
+      "first_candle_time": 1798398300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "LTC_USDT|LONG|EARLY|1798398181",
+      "symbol": "LTC_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 42.53,
+      "sl": 42.293590582777924,
+      "tp": [
+        42.76640941722208,
+        42.88461412583312
+      ],
+      "created_at": 1798398181,
       "first_candle_time": 1798398300,
       "status": "OPEN",
       "result": null,
