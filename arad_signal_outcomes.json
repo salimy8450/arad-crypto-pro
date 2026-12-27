@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "DOT_USDT|LONG|EARLY|1794413770",
-      "symbol": "DOT_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.8663,
-      "sl": 0.8603853585486172,
-      "tp": [
-        0.8722146414513827,
-        0.8751719621770742
-      ],
-      "created_at": 1794413770,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794414900
-    },
-    {
       "id": "ICP_USDT|LONG|CONFIRMED|1794413776",
       "symbol": "ICP_USDT",
       "direction": "LONG",
@@ -9867,6 +9849,27 @@
         0.004887966721931608
       ],
       "created_at": 1798355062,
+      "first_candle_time": 1798355100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "LAB_USDT|LONG|EARLY|1798355064",
+      "symbol": "LAB_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02235,
+      "sl": 0.022266717063550164,
+      "tp": [
+        0.022433282936449833,
+        0.022474924404674752,
+        0.022516565872899668,
+        0.022558207341124584,
+        0.022599848809349503,
+        0.022683131745799338
+      ],
+      "created_at": 1798355064,
       "first_candle_time": 1798355100,
       "status": "OPEN",
       "result": null,
