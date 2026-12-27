@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CAKE_USDT|LONG|EARLY|1794463543",
-      "symbol": "CAKE_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 1.8048,
-      "sl": 1.7992108940080935,
-      "tp": [
-        1.8103891059919064,
-        1.8131836589878596
-      ],
-      "created_at": 1794463543,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "SUPER_USDT|LONG|EARLY|1794463546",
       "symbol": "SUPER_USDT",
       "direction": "LONG",
@@ -9871,6 +9853,23 @@
         0.04363763146779575
       ],
       "created_at": 1798398177,
+      "first_candle_time": 1798398300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "MAGMA_USDT|SHORT|EARLY|1798398179",
+      "symbol": "MAGMA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.47947,
+      "sl": 0.49738839539132196,
+      "tp": [
+        0.46155160460867806,
+        0.45259240691301705
+      ],
+      "created_at": 1798398179,
       "first_candle_time": 1798398300,
       "status": "OPEN",
       "result": null,
