@@ -27,10 +27,6 @@
     "type": "EARLY",
     "sent_at": 1797833517
   },
-  "1000000MOG_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797722124
-  },
   "SOPH_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797833525
@@ -175,18 +171,6 @@
     "type": "EARLY",
     "sent_at": 1797731959
   },
-  "XAN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797722125
-  },
-  "CHILLGUY_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797722125
-  },
-  "STONK_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797722126
-  },
   "PI_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797731959
@@ -296,8 +280,8 @@
     "sent_at": 1797833521
   },
   "XRP_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797833523
+    "type": "WATCH",
+    "sent_at": 1798333441
   },
   "PREDICT_USDT|SHORT": {
     "type": "WATCH",
@@ -333,7 +317,7 @@
   },
   "GMT_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797892623
+    "sent_at": 1798333442
   },
   "ENA_USDT|LONG": {
     "type": "EARLY",
@@ -612,8 +596,8 @@
     "sent_at": 1798230145
   },
   "1000PEPE_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798308155
+    "type": "WATCH",
+    "sent_at": 1798333441
   },
   "BB_USDT|SHORT": {
     "type": "WATCH",
@@ -714,5 +698,13 @@
   "ZORA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798321345
+  },
+  "OGN_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798333440
+  },
+  "LINK_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798333442
   }
 }
