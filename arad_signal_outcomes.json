@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "VST_USDT|LONG|EARLY|1794463539",
-      "symbol": "VST_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 131.96,
-      "sl": 131.74402,
-      "tp": [
-        132.17598,
-        132.28397
-      ],
-      "created_at": 1794463539,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794465900
-    },
-    {
       "id": "HAEDAL_USDT|SHORT|EARLY|1794463541",
       "symbol": "HAEDAL_USDT",
       "direction": "SHORT",
@@ -9870,6 +9852,27 @@
       ],
       "created_at": 1798355068,
       "first_candle_time": 1798355100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ASE_USDT|SHORT|EARLY|1798381656",
+      "symbol": "ASE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 15.42,
+      "sl": 15.447254956095271,
+      "tp": [
+        15.392745043904728,
+        15.379117565857094,
+        15.365490087809457,
+        15.35186260976182,
+        15.338235131714185,
+        15.310980175618914
+      ],
+      "created_at": 1798381656,
+      "first_candle_time": 1798381800,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
