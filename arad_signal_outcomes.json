@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BLUAI_USDT|SHORT|EARLY|1794413769",
-      "symbol": "BLUAI_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.00734,
-      "sl": 0.007538221173334061,
-      "tp": [
-        0.007141778826665939,
-        0.007042668239998909
-      ],
-      "created_at": 1794413769,
-      "first_candle_time": 1794414000,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794427500
-    },
-    {
       "id": "DOT_USDT|LONG|EARLY|1794413770",
       "symbol": "DOT_USDT",
       "direction": "LONG",
@@ -9869,6 +9851,23 @@
       ],
       "created_at": 1798308155,
       "first_candle_time": 1798308300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "BABY_USDT|LONG|EARLY|1798355062",
+      "symbol": "BABY_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.00486,
+      "sl": 0.004841355518712261,
+      "tp": [
+        0.0048786444812877385,
+        0.004887966721931608
+      ],
+      "created_at": 1798355062,
+      "first_candle_time": 1798355100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
