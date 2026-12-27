@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "TRADOOR_USDT|SHORT|EARLY|1794463548",
-      "symbol": "TRADOOR_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.5862,
-      "sl": 0.5882342500694406,
-      "tp": [
-        0.5841657499305595,
-        0.5831486248958392
-      ],
-      "created_at": 1794463548,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464700
-    },
-    {
       "id": "BERA_USDT|LONG|EARLY|1794463550",
       "symbol": "BERA_USDT",
       "direction": "LONG",
@@ -9870,6 +9852,27 @@
       ],
       "created_at": 1798398181,
       "first_candle_time": 1798398300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "WAL_USDT|LONG|EARLY|1798411946",
+      "symbol": "WAL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01886,
+      "sl": 0.018780381618274864,
+      "tp": [
+        0.018939618381725132,
+        0.0189794275725877,
+        0.019019236763450267,
+        0.019059045954312834,
+        0.0190988551451754,
+        0.019178473526900535
+      ],
+      "created_at": 1798411946,
+      "first_candle_time": 1798412100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
