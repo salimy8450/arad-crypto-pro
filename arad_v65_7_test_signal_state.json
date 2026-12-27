@@ -1,8 +1,4 @@
 {
-  "TIA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797801598
-  },
   "FF_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798230145
@@ -183,21 +179,9 @@
     "type": "WATCH",
     "sent_at": 1798321344
   },
-  "PIXEL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797801597
-  },
   "ARB_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798308160
-  },
-  "APE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797801598
-  },
-  "FIL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797801598
   },
   "APE_USDT|LONG": {
     "type": "EARLY",
@@ -233,7 +217,7 @@
   },
   "XRP_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798333441
+    "sent_at": 1798411949
   },
   "PREDICT_USDT|SHORT": {
     "type": "WATCH",
@@ -409,7 +393,7 @@
   },
   "WAL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798061860
+    "sent_at": 1798411950
   },
   "SNDK_USDT|LONG": {
     "type": "WATCH",
@@ -718,5 +702,21 @@
   "BTC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798398185
+  },
+  "WAL_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798411948
+  },
+  "SUI_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798411948
+  },
+  "ICP_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798411949
+  },
+  "WLD_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798411950
   }
 }
