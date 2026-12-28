@@ -1,7 +1,7 @@
 {
   "FF_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798230145
+    "sent_at": 1798452785
   },
   "STBL_USDT|SHORT": {
     "type": "EARLY",
@@ -15,14 +15,6 @@
     "type": "EARLY",
     "sent_at": 1798425004
   },
-  "TRX_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797833517
-  },
-  "SOPH_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797833525
-  },
   "CLO_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797910335
@@ -33,7 +25,7 @@
   },
   "MOVE_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1797961446
+    "sent_at": 1798452784
   },
   "2Z_USDT|SHORT": {
     "type": "WATCH",
@@ -50,10 +42,6 @@
   "CATI_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798145453
-  },
-  "LUMIA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797833526
   },
   "MAV_USDT|LONG": {
     "type": "EARLY",
@@ -183,33 +171,9 @@
     "type": "WATCH",
     "sent_at": 1798230146
   },
-  "REZ_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797833515
-  },
-  "XPL_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797833519
-  },
-  "MSTU_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797833521
-  },
   "XRP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798411949
-  },
-  "PREDICT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797833524
-  },
-  "ZEC_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797833524
-  },
-  "EGLD_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797833525
   },
   "XAU_USDT|SHORT": {
     "type": "WATCH",
@@ -696,8 +660,8 @@
     "sent_at": 1798411949
   },
   "WLD_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798411950
+    "type": "EARLY",
+    "sent_at": 1798452781
   },
   "ZIL_USDT|LONG": {
     "type": "WATCH",
@@ -706,5 +670,21 @@
   "IOTX_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798425007
+  },
+  "ADA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798452783
+  },
+  "PUMPFUN_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798452783
+  },
+  "TRUST_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798452784
+  },
+  "HOLO_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798452784
   }
 }
