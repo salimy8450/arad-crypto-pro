@@ -19,10 +19,6 @@
     "type": "EARLY",
     "sent_at": 1797910335
   },
-  "DOT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797865821
-  },
   "MOVE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798452784
@@ -37,15 +33,11 @@
   },
   "ERA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798017329
+    "sent_at": 1798491086
   },
   "CATI_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798145453
-  },
-  "MAV_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797865820
   },
   "SQQQ_USDT|SHORT": {
     "type": "EARLY",
@@ -175,10 +167,6 @@
     "type": "WATCH",
     "sent_at": 1798411949
   },
-  "XAU_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797865820
-  },
   "UAI_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1798290462
@@ -186,10 +174,6 @@
   "USUAL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797994198
-  },
-  "VET_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797865821
   },
   "ZKC_USDT|SHORT": {
     "type": "EARLY",
@@ -353,7 +337,7 @@
   },
   "DYM_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798077180
+    "sent_at": 1798491085
   },
   "ETH_USDT|LONG": {
     "type": "WATCH",
@@ -573,7 +557,7 @@
   },
   "POL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798321345
+    "sent_at": 1798491084
   },
   "ZORA_USDT|LONG": {
     "type": "WATCH",
@@ -686,5 +670,13 @@
   "HOLO_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798452784
+  },
+  "CC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798491085
+  },
+  "SHELL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798491086
   }
 }
