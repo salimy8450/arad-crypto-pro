@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "RSR_USDT|LONG|EARLY|1794463552",
-      "symbol": "RSR_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.001531,
-      "sl": 0.0015223696564923973,
-      "tp": [
-        0.0015396303435076027,
-        0.001543945515261404
-      ],
-      "created_at": 1794463552,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794466800
-    },
-    {
       "id": "SUN_USDT|LONG|EARLY|1794463554",
       "symbol": "SUN_USDT",
       "direction": "LONG",
@@ -9875,6 +9857,23 @@
         0.059758230088918014
       ],
       "created_at": 1798425003,
+      "first_candle_time": 1798425300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "OP_USDT|LONG|EARLY|1798425005",
+      "symbol": "OP_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.06169,
+      "sl": 0.06134945121351784,
+      "tp": [
+        0.06203054878648216,
+        0.06220082317972324
+      ],
+      "created_at": 1798425005,
       "first_candle_time": 1798425300,
       "status": "OPEN",
       "result": null,
