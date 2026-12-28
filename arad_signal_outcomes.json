@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BERA_USDT|LONG|EARLY|1794463550",
-      "symbol": "BERA_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.1006,
-      "sl": 0.10010383415572625,
-      "tp": [
-        0.10109616584427374,
-        0.1013442487664106
-      ],
-      "created_at": 1794463550,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "RSR_USDT|LONG|EARLY|1794463552",
       "symbol": "RSR_USDT",
       "direction": "LONG",
@@ -9873,6 +9855,27 @@
       ],
       "created_at": 1798411946,
       "first_candle_time": 1798412100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "STRK_USDT|LONG|EARLY|1798425003",
+      "symbol": "STRK_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.05786,
+      "sl": 0.0573854424777705,
+      "tp": [
+        0.058334557522229505,
+        0.05857183628334425,
+        0.05880911504445901,
+        0.05904639380557376,
+        0.05928367256668851,
+        0.059758230088918014
+      ],
+      "created_at": 1798425003,
+      "first_candle_time": 1798425300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
