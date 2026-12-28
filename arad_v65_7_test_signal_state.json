@@ -3,10 +3,6 @@
     "type": "WATCH",
     "sent_at": 1798230145
   },
-  "RVN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797813194
-  },
   "STBL_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1798044092
@@ -17,7 +13,7 @@
   },
   "STRK_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1798126250
+    "sent_at": 1798425004
   },
   "TRX_USDT|LONG": {
     "type": "EARLY",
@@ -111,14 +107,6 @@
     "type": "EARLY",
     "sent_at": 1797936233
   },
-  "EDEN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797813192
-  },
-  "BICO_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797813195
-  },
   "PHA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1797978718
@@ -128,8 +116,8 @@
     "sent_at": 1797994194
   },
   "OP_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798061859
+    "type": "EARLY",
+    "sent_at": 1798425006
   },
   "XPL_USDT|LONG": {
     "type": "WATCH",
@@ -183,10 +171,6 @@
     "type": "WATCH",
     "sent_at": 1798308160
   },
-  "APE_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797813187
-  },
   "RIVER_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798381657
@@ -194,10 +178,6 @@
   "EIGEN_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798077180
-  },
-  "IOTX_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797813192
   },
   "DOGE_USDT|SHORT": {
     "type": "WATCH",
@@ -533,7 +513,7 @@
   },
   "1000PEPE_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798333441
+    "sent_at": 1798425007
   },
   "BB_USDT|SHORT": {
     "type": "WATCH",
@@ -621,7 +601,7 @@
   },
   "ILV_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798321344
+    "sent_at": 1798425008
   },
   "CFX_USDT|SHORT": {
     "type": "WATCH",
@@ -693,7 +673,7 @@
   },
   "RECALL_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798398184
+    "sent_at": 1798425008
   },
   "0G_USDT|SHORT": {
     "type": "WATCH",
@@ -718,5 +698,13 @@
   "WLD_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798411950
+  },
+  "ZIL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798425007
+  },
+  "IOTX_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798425007
   }
 }
