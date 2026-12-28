@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "FOGO_USDT|SHORT|EARLY|1794463556",
-      "symbol": "FOGO_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.001944,
-      "sl": 0.0019658377665602708,
-      "tp": [
-        0.0019221622334397292,
-        0.0019112433501595938
-      ],
-      "created_at": 1794463556,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "ORDER_USDT|LONG|EARLY|1794463558",
       "symbol": "ORDER_USDT",
       "direction": "LONG",
@@ -9877,6 +9859,27 @@
         0.23155377245530057
       ],
       "created_at": 1798452780,
+      "first_candle_time": 1798452900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ADA_USDT|SHORT|EARLY|1798452782",
+      "symbol": "ADA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.1228,
+      "sl": 0.12314735569965075,
+      "tp": [
+        0.12245264430034926,
+        0.12227896645052388,
+        0.12210528860069851,
+        0.12193161075087314,
+        0.12175793290104776,
+        0.12141057720139702
+      ],
+      "created_at": 1798452782,
       "first_candle_time": 1798452900,
       "status": "OPEN",
       "result": null,
