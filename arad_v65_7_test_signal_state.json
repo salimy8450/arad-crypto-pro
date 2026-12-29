@@ -19,10 +19,6 @@
     "type": "WATCH",
     "sent_at": 1798452784
   },
-  "2Z_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797961445
-  },
   "MEME_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1798099176
@@ -40,8 +36,8 @@
     "sent_at": 1798514409
   },
   "WOO_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798044098
+    "type": "WATCH",
+    "sent_at": 1798570776
   },
   "GUN_USDT|LONG": {
     "type": "WATCH",
@@ -57,7 +53,7 @@
   },
   "GUN_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798308158
+    "sent_at": 1798570775
   },
   "MIRA_USDT|LONG": {
     "type": "WATCH",
@@ -174,18 +170,6 @@
   "HAEDAL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798381658
-  },
-  "KAT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797961444
-  },
-  "CVC_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797961442
-  },
-  "TRUST_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797961444
   },
   "SAHARA_USDT|SHORT": {
     "type": "EARLY",
@@ -388,8 +372,8 @@
     "sent_at": 1798210536
   },
   "CELR_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798230139
+    "type": "WATCH",
+    "sent_at": 1798570776
   },
   "MINA_USDT|SHORT": {
     "type": "EARLY",
@@ -650,5 +634,25 @@
   "HOLO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798543305
+  },
+  "DOGE_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798570770
+  },
+  "DRAM_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798570772
+  },
+  "TSM_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798570774
+  },
+  "MON_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798570775
+  },
+  "EDEN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798570776
   }
 }
