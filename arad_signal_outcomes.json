@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "MANA_USDT|LONG|EARLY|1794463566",
-      "symbol": "MANA_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.06944,
-      "sl": 0.06901545367602933,
-      "tp": [
-        0.06986454632397067,
-        0.07007681948595601
-      ],
-      "created_at": 1794463566,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794472800
-    },
-    {
       "id": "CGPT_USDT|SHORT|EARLY|1794463568",
       "symbol": "CGPT_USDT",
       "direction": "SHORT",
@@ -9892,6 +9874,27 @@
         39.31683600000002
       ],
       "created_at": 1798570770,
+      "first_candle_time": 1798570800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "TSM_USDT|LONG|EARLY|1798570773",
+      "symbol": "TSM_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 344.1,
+      "sl": 343.60677,
+      "tp": [
+        344.59323000000006,
+        344.8398450000001,
+        345.0864600000001,
+        345.3330750000001,
+        345.57969000000014,
+        346.0729200000002
+      ],
+      "created_at": 1798570773,
       "first_candle_time": 1798570800,
       "status": "OPEN",
       "result": null,
