@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "DYM_USDT|SHORT|EARLY|1794463564",
-      "symbol": "DYM_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.01435,
-      "sl": 0.014486364045133733,
-      "tp": [
-        0.014213635954866266,
-        0.0141454539322994
-      ],
-      "created_at": 1794463564,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794469200
-    },
-    {
       "id": "MANA_USDT|LONG|EARLY|1794463566",
       "symbol": "MANA_USDT",
       "direction": "LONG",
@@ -9889,6 +9871,27 @@
         0.04706786870171654
       ],
       "created_at": 1798570768,
+      "first_candle_time": 1798570800,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "DRAM_USDT|LONG|EARLY|1798570770",
+      "symbol": "DRAM_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 39.03,
+      "sl": 38.958290999999996,
+      "tp": [
+        39.10170900000001,
+        39.13756350000001,
+        39.17341800000001,
+        39.20927250000001,
+        39.24512700000002,
+        39.31683600000002
+      ],
+      "created_at": 1798570770,
       "first_candle_time": 1798570800,
       "status": "OPEN",
       "result": null,
