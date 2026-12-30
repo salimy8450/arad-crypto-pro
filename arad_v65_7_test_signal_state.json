@@ -67,10 +67,6 @@
     "type": "WATCH",
     "sent_at": 1798126254
   },
-  "PHA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797978718
-  },
   "KAVA_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1797994194
@@ -93,7 +89,7 @@
   },
   "OGN_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798265701
+    "sent_at": 1798589486
   },
   "SONIC_USDT|LONG": {
     "type": "WATCH",
@@ -106,10 +102,6 @@
   "BIO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1797994200
-  },
-  "FET_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797978718
   },
   "PIXEL_USDT|LONG": {
     "type": "WATCH",
@@ -175,10 +167,6 @@
     "type": "EARLY",
     "sent_at": 1798230143
   },
-  "MRNA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1797978713
-  },
   "EVAA_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1798290459
@@ -187,17 +175,9 @@
     "type": "EARLY",
     "sent_at": 1798099171
   },
-  "LAYER_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797978718
-  },
   "RECALL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798543303
-  },
-  "HOME_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1797978719
   },
   "SMSN_USDT|LONG": {
     "type": "EARLY",
@@ -216,8 +196,8 @@
     "sent_at": 1798145454
   },
   "TLM_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798017327
+    "type": "EARLY",
+    "sent_at": 1798589482
   },
   "1000000MOG_USDT|LONG": {
     "type": "WATCH",
@@ -241,7 +221,7 @@
   },
   "UNI_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1798061857
+    "sent_at": 1798589480
   },
   "WAL_USDT|SHORT": {
     "type": "WATCH",
@@ -485,7 +465,7 @@
   },
   "ZORA_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798321345
+    "sent_at": 1798589487
   },
   "OGN_USDT|SHORT": {
     "type": "WATCH",
@@ -537,7 +517,7 @@
   },
   "LTC_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1798398182
+    "sent_at": 1798589483
   },
   "RENDER_USDT|LONG": {
     "type": "WATCH",
@@ -616,8 +596,8 @@
     "sent_at": 1798514409
   },
   "POL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798514410
+    "type": "EARLY",
+    "sent_at": 1798589485
   },
   "HYPE_USDT|SHORT": {
     "type": "WATCH",
@@ -654,5 +634,17 @@
   "EDEN_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798570776
+  },
+  "BOME_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798589486
+  },
+  "CTK_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798589486
+  },
+  "MMT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798589487
   }
 }
