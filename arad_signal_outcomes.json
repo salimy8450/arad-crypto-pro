@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "10Y_USDT|LONG|EARLY|1794463578",
-      "symbol": "10Y_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 4.9238,
-      "sl": 4.910641790020441,
-      "tp": [
-        4.936958209979559,
-        4.943537314969339
-      ],
-      "created_at": 1794463578,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 2,
-      "exit_candle": 1794467700
-    },
-    {
       "id": "CTSI_USDT|LONG|EARLY|1794463580",
       "symbol": "CTSI_USDT",
       "direction": "LONG",
@@ -9900,6 +9882,27 @@
       ],
       "created_at": 1798589484,
       "first_candle_time": 1798589700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "RECALL_USDT|LONG|EARLY|1798611160",
+      "symbol": "RECALL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.01669,
+      "sl": 0.0166078657103886,
+      "tp": [
+        0.0167721342896114,
+        0.0168132014344171,
+        0.016854268579222797,
+        0.016895335724028494,
+        0.016936402868834195,
+        0.017018537158445594
+      ],
+      "created_at": 1798611160,
+      "first_candle_time": 1798611300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
