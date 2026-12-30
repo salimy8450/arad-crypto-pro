@@ -163,10 +163,6 @@
     "type": "EARLY",
     "sent_at": 1798611161
   },
-  "STONK_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798017325
-  },
   "CYS_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798145454
@@ -174,14 +170,6 @@
   "TLM_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798589482
-  },
-  "1000000MOG_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798017328
-  },
-  "LINEA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798017328
   },
   "KAT_USDT|LONG": {
     "type": "EARLY",
@@ -288,8 +276,8 @@
     "sent_at": 1798183190
   },
   "BICO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798183190
+    "type": "EARLY",
+    "sent_at": 1798640303
   },
   "FLOCK_USDT|LONG": {
     "type": "WATCH",
@@ -477,7 +465,7 @@
   },
   "BIO_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798381658
+    "sent_at": 1798640311
   },
   "KII_USDT|SHORT": {
     "type": "WATCH",
@@ -520,8 +508,8 @@
     "sent_at": 1798411948
   },
   "ICP_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798411949
+    "type": "EARLY",
+    "sent_at": 1798640305
   },
   "WLD_USDT|SHORT": {
     "type": "EARLY",
@@ -553,7 +541,7 @@
   },
   "CC_USDT|SHORT": {
     "type": "EARLY",
-    "sent_at": 1798514408
+    "sent_at": 1798640310
   },
   "SHELL_USDT|SHORT": {
     "type": "WATCH",
@@ -608,8 +596,8 @@
     "sent_at": 1798570775
   },
   "EDEN_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798570776
+    "type": "EARLY",
+    "sent_at": 1798640307
   },
   "BOME_USDT|LONG": {
     "type": "WATCH",
@@ -630,5 +618,25 @@
   "BIGTIME_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798611163
+  },
+  "SOXSX_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798640301
+  },
+  "TRUMPSOL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798640310
+  },
+  "USUAL_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798640310
+  },
+  "PUMPFUN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798640311
+  },
+  "BAN_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798640312
   }
 }
