@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ZORA_USDT|SHORT|EARLY|1794463592",
-      "symbol": "ZORA_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.004701,
-      "sl": 0.004726925886875277,
-      "tp": [
-        0.0046750741131247235,
-        0.004662111169687086
-      ],
-      "created_at": 1794463592,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "EUL_USDT|SHORT|EARLY|1794463594",
       "symbol": "EUL_USDT",
       "direction": "SHORT",
@@ -9901,6 +9883,27 @@
       ],
       "created_at": 1798640308,
       "first_candle_time": 1798640400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "EVAA_USDT|SHORT|EARLY|1798663871",
+      "symbol": "EVAA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.4169,
+      "sl": 0.41946819557350395,
+      "tp": [
+        0.41433180442649603,
+        0.41304770663974405,
+        0.41176360885299207,
+        0.4104795110662401,
+        0.4091954132794881,
+        0.40662721770598415
+      ],
+      "created_at": 1798663871,
+      "first_candle_time": 1798664100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
