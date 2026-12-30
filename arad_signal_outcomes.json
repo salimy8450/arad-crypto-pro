@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CAP_USDT|SHORT|EARLY|1794463575",
-      "symbol": "CAP_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.10108,
-      "sl": 0.10244687986745951,
-      "tp": [
-        0.0997131201325405,
-        0.09902968019881074
-      ],
-      "created_at": 1794463575,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794476100
-    },
-    {
       "id": "10Y_USDT|LONG|EARLY|1794463578",
       "symbol": "10Y_USDT",
       "direction": "LONG",
@@ -9900,6 +9882,23 @@
         39.627692051715655
       ],
       "created_at": 1798589482,
+      "first_candle_time": 1798589700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "POL_USDT|LONG|EARLY|1798589484",
+      "symbol": "POL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.05416,
+      "sl": 0.05386405717100901,
+      "tp": [
+        0.05445594282899099,
+        0.054603914243486484
+      ],
+      "created_at": 1798589484,
       "first_candle_time": 1798589700,
       "status": "OPEN",
       "result": null,
