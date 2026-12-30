@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "QNTX_USDT|SHORT|EARLY|1794463583",
-      "symbol": "QNTX_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 39.73,
-      "sl": 39.78408638625506,
-      "tp": [
-        39.67591361374493,
-        39.6488704206174
-      ],
-      "created_at": 1794463583,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794463800
-    },
-    {
       "id": "XAN_USDT|SHORT|EARLY|1794463584",
       "symbol": "XAN_USDT",
       "direction": "SHORT",
@@ -9906,6 +9888,23 @@
       ],
       "created_at": 1798611164,
       "first_candle_time": 1798611300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "SOXSX_USDT|LONG|EARLY|1798640300",
+      "symbol": "SOXSX_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 37.0,
+      "sl": 36.81814267780969,
+      "tp": [
+        37.18185732219031,
+        37.272785983285466
+      ],
+      "created_at": 1798640300,
+      "first_candle_time": 1798640400,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
