@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CTSI_USDT|LONG|EARLY|1794463580",
-      "symbol": "CTSI_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.02391,
-      "sl": 0.023803138399301055,
-      "tp": [
-        0.024016861600698946,
-        0.024070292401048417
-      ],
-      "created_at": 1794463580,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794466800
-    },
-    {
       "id": "QNTX_USDT|SHORT|EARLY|1794463583",
       "symbol": "QNTX_USDT",
       "direction": "SHORT",
@@ -9902,6 +9884,27 @@
         0.017018537158445594
       ],
       "created_at": 1798611160,
+      "first_candle_time": 1798611300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ZORA_USDT|LONG|CONFIRMED|1798611164",
+      "symbol": "ZORA_USDT",
+      "direction": "LONG",
+      "alert_type": "CONFIRMED",
+      "entry": 0.00369,
+      "sl": 0.003672587164677472,
+      "tp": [
+        0.0037074128353225284,
+        0.0037161192529837923,
+        0.0037248256706450566,
+        0.003733532088306321,
+        0.003742238505967585,
+        0.003759651341290113
+      ],
+      "created_at": 1798611164,
       "first_candle_time": 1798611300,
       "status": "OPEN",
       "result": null,
