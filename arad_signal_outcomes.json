@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "RESOLV_USDT|SHORT|EARLY|1794463598",
-      "symbol": "RESOLV_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.01353,
-      "sl": 0.013590297101322545,
-      "tp": [
-        0.013469702898677455,
-        0.013439554348016183
-      ],
-      "created_at": 1794463598,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "BAN_USDT|SHORT|EARLY|1794463600",
       "symbol": "BAN_USDT",
       "direction": "SHORT",
@@ -9905,6 +9887,27 @@
         0.002275100531676199
       ],
       "created_at": 1798663876,
+      "first_candle_time": 1798664100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ENJ_USDT|LONG|CONFIRMED|1798663881",
+      "symbol": "ENJ_USDT",
+      "direction": "LONG",
+      "alert_type": "CONFIRMED",
+      "entry": 0.01969,
+      "sl": 0.018605907813407353,
+      "tp": [
+        0.020774092186592645,
+        0.021316138279888968,
+        0.02185818437318529,
+        0.022400230466481614,
+        0.022942276559777937,
+        0.024026368746370583
+      ],
+      "created_at": 1798663881,
       "first_candle_time": 1798664100,
       "status": "OPEN",
       "result": null,
