@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "MMT_USDT|SHORT|EARLY|1794463588",
-      "symbol": "MMT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.1186,
-      "sl": 0.11941063223742822,
-      "tp": [
-        0.11778936776257178,
-        0.11738405164385766
-      ],
-      "created_at": 1794463588,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794483000
-    },
-    {
       "id": "BICO_USDT|SHORT|EARLY|1794463590",
       "symbol": "BICO_USDT",
       "direction": "SHORT",
@@ -9902,6 +9884,23 @@
         1.4203841603020972
       ],
       "created_at": 1798640304,
+      "first_candle_time": 1798640400,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "EDEN_USDT|LONG|EARLY|1798640306",
+      "symbol": "EDEN_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.04975,
+      "sl": 0.04915040398040607,
+      "tp": [
+        0.050349596019593934,
+        0.0506493940293909
+      ],
+      "created_at": 1798640306,
       "first_candle_time": 1798640400,
       "status": "OPEN",
       "result": null,
