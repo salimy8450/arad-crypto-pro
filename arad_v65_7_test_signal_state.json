@@ -1,7 +1,7 @@
 {
   "FF_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798452785
+    "sent_at": 1798611163
   },
   "STBL_USDT|SHORT": {
     "type": "EARLY",
@@ -43,10 +43,6 @@
     "type": "WATCH",
     "sent_at": 1798044099
   },
-  "SQD_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797994196
-  },
   "MELANIA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798381659
@@ -61,15 +57,11 @@
   },
   "1000PEPE_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798126254
+    "sent_at": 1798611162
   },
   "NOT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798126254
-  },
-  "KAVA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1797994194
   },
   "OP_USDT|LONG": {
     "type": "EARLY",
@@ -81,7 +73,7 @@
   },
   "DOT_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798061860
+    "sent_at": 1798611162
   },
   "FOGO_USDT|LONG": {
     "type": "EARLY",
@@ -98,10 +90,6 @@
   "ROBO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798160203
-  },
-  "BIO_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797994200
   },
   "PIXEL_USDT|LONG": {
     "type": "WATCH",
@@ -139,10 +127,6 @@
     "type": "EARLY",
     "sent_at": 1798290462
   },
-  "USUAL_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797994198
-  },
   "GMT_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798333442
@@ -176,16 +160,8 @@
     "sent_at": 1798099171
   },
   "RECALL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798543303
-  },
-  "SMSN_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1797994198
-  },
-  "HOME_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1797994199
+    "sent_at": 1798611161
   },
   "STONK_USDT|LONG": {
     "type": "EARLY",
@@ -464,8 +440,8 @@
     "sent_at": 1798491084
   },
   "ZORA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798589487
+    "type": "CONFIRMED",
+    "sent_at": 1798611165
   },
   "OGN_USDT|SHORT": {
     "type": "WATCH",
@@ -646,5 +622,13 @@
   "MMT_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798589487
+  },
+  "WLFI_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798611162
+  },
+  "BIGTIME_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798611163
   }
 }
