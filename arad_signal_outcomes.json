@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "EUL_USDT|SHORT|EARLY|1794463594",
-      "symbol": "EUL_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.8675,
-      "sl": 0.8723651885587315,
-      "tp": [
-        0.8626348114412686,
-        0.8602022171619029
-      ],
-      "created_at": 1794463594,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794472800
-    },
-    {
       "id": "OGN_USDT|SHORT|EARLY|1794463596",
       "symbol": "OGN_USDT",
       "direction": "SHORT",
@@ -9903,6 +9885,27 @@
         0.40662721770598415
       ],
       "created_at": 1798663871,
+      "first_candle_time": 1798664100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "SQD_USDT|LONG|EARLY|1798663874",
+      "symbol": "SQD_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.00995,
+      "sl": 0.00989311116539297,
+      "tp": [
+        0.010006888834607031,
+        0.010035333251910547,
+        0.010063777669214062,
+        0.010092222086517577,
+        0.010120666503821093,
+        0.010177555338428124
+      ],
+      "created_at": 1798663874,
       "first_candle_time": 1798664100,
       "status": "OPEN",
       "result": null,
