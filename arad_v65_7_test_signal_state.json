@@ -47,10 +47,6 @@
     "type": "WATCH",
     "sent_at": 1798611162
   },
-  "NOT_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798126254
-  },
   "OP_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798425006
@@ -162,22 +158,6 @@
   "SAHARA_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798160203
-  },
-  "NBIS_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798126252
-  },
-  "SOXSX_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798126253
-  },
-  "SOXL_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798126253
-  },
-  "MU_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798126255
   },
   "ZBT_USDT|LONG": {
     "type": "WATCH",
@@ -618,5 +598,21 @@
   "ATH_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798704702
+  },
+  "TRUTH_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798734195
+  },
+  "MEME_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798734196
+  },
+  "PREDICT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798734197
+  },
+  "RED_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798734197
   }
 }
