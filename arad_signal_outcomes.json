@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "GENIUS_USDT|SHORT|EARLY|1794463608",
-      "symbol": "GENIUS_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.2802,
-      "sl": 0.2807401,
-      "tp": [
-        0.2796599,
-        0.27938985000000005
-      ],
-      "created_at": 1794463608,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "CARV_USDT|SHORT|EARLY|1794463611",
       "symbol": "CARV_USDT",
       "direction": "SHORT",
@@ -9917,6 +9899,23 @@
       ],
       "created_at": 1798704700,
       "first_candle_time": 1798704900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "WOO_USDT|SHORT|EARLY|1798754532",
+      "symbol": "WOO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.00919,
+      "sl": 0.009237614799421548,
+      "tp": [
+        0.009142385200578453,
+        0.009118577800867679
+      ],
+      "created_at": 1798754532,
+      "first_candle_time": 1798754700,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
