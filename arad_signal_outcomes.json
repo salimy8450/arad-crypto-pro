@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "CARV_USDT|SHORT|EARLY|1794463611",
-      "symbol": "CARV_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.02614,
-      "sl": 0.02627288621328058,
-      "tp": [
-        0.02600711378671942,
-        0.02594067068007913
-      ],
-      "created_at": 1794463611,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794466800
-    },
-    {
       "id": "ASTER_USDT|LONG|EARLY|1794463613",
       "symbol": "ASTER_USDT",
       "direction": "LONG",
@@ -9915,6 +9897,27 @@
         0.009118577800867679
       ],
       "created_at": 1798754532,
+      "first_candle_time": 1798754700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "TRIA_USDT|SHORT|EARLY|1798754534",
+      "symbol": "TRIA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.003365,
+      "sl": 0.0034537874764342938,
+      "tp": [
+        0.003276212523565706,
+        0.003231818785348559,
+        0.0031874250471314123,
+        0.0031430313089142654,
+        0.0030986375706971185,
+        0.0030098500942628247
+      ],
+      "created_at": 1798754534,
       "first_candle_time": 1798754700,
       "status": "OPEN",
       "result": null,
