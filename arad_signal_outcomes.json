@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BAN_USDT|SHORT|EARLY|1794463600",
-      "symbol": "BAN_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.046,
-      "sl": 0.04645439099565241,
-      "tp": [
-        0.045545609004347586,
-        0.04531841350652138
-      ],
-      "created_at": 1794463600,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794471300
-    },
-    {
       "id": "RDDT_USDT|SHORT|EARLY|1794463602",
       "symbol": "RDDT_USDT",
       "direction": "SHORT",
@@ -9909,6 +9891,27 @@
       ],
       "created_at": 1798663881,
       "first_candle_time": 1798664100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ENJ_USDT|LONG|EARLY|1798704692",
+      "symbol": "ENJ_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02372,
+      "sl": 0.022290621167402835,
+      "tp": [
+        0.02514937883259717,
+        0.02586406824889575,
+        0.026578757665194335,
+        0.02729344708149292,
+        0.028008136497791502,
+        0.02943751533038867
+      ],
+      "created_at": 1798704692,
+      "first_candle_time": 1798704900,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
