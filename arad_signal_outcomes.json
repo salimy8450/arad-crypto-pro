@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SKR_USDT|SHORT|EARLY|1794463604",
-      "symbol": "SKR_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.010845,
-      "sl": 0.01092446625557032,
-      "tp": [
-        0.01076553374442968,
-        0.01072580061664452
-      ],
-      "created_at": 1794463604,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "1000BONK_USDT|SHORT|EARLY|1794463606",
       "symbol": "1000BONK_USDT",
       "direction": "SHORT",
@@ -9910,6 +9892,27 @@
         0.12788757603850182
       ],
       "created_at": 1798704694,
+      "first_candle_time": 1798704900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "XAU_USDT|LONG|EARLY|1798704696",
+      "symbol": "XAU_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 3567.11,
+      "sl": 3564.659867,
+      "tp": [
+        3569.5601330000004,
+        3570.7851995000005,
+        3572.0102660000007,
+        3573.235332500001,
+        3574.460399000001,
+        3576.9105320000012
+      ],
+      "created_at": 1798704696,
       "first_candle_time": 1798704900,
       "status": "OPEN",
       "result": null,
