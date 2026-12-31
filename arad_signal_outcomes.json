@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "ASTER_USDT|LONG|EARLY|1794463613",
-      "symbol": "ASTER_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 0.6561,
-      "sl": 0.6539567484858987,
-      "tp": [
-        0.6582432515141013,
-        0.659314877271152
-      ],
-      "created_at": 1794463613,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 2,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "VKTX_USDT|LONG|EARLY|1794463615",
       "symbol": "VKTX_USDT",
       "direction": "LONG",
@@ -9918,6 +9900,27 @@
         0.0030098500942628247
       ],
       "created_at": 1798754534,
+      "first_candle_time": 1798754700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "BIO_USDT|SHORT|EARLY|1798754536",
+      "symbol": "BIO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01329,
+      "sl": 0.013327432347369852,
+      "tp": [
+        0.013252567652630148,
+        0.013233851478945222,
+        0.013215135305260296,
+        0.01319641913157537,
+        0.013177702957890444,
+        0.013140270610520591
+      ],
+      "created_at": 1798754536,
       "first_candle_time": 1798754700,
       "status": "OPEN",
       "result": null,
