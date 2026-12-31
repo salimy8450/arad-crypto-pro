@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "RDDT_USDT|SHORT|EARLY|1794463602",
-      "symbol": "RDDT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 104.25,
-      "sl": 104.53212500000001,
-      "tp": [
-        103.96787499999999,
-        103.82681249999999
-      ],
-      "created_at": 1794463602,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794463800
-    },
-    {
       "id": "SKR_USDT|SHORT|EARLY|1794463604",
       "symbol": "SKR_USDT",
       "direction": "SHORT",
@@ -9911,6 +9893,23 @@
         0.02943751533038867
       ],
       "created_at": 1798704692,
+      "first_candle_time": 1798704900,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ADA_USDT|SHORT|EARLY|1798704694",
+      "symbol": "ADA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.1294,
+      "sl": 0.13040828264099877,
+      "tp": [
+        0.1283917173590012,
+        0.12788757603850182
+      ],
+      "created_at": 1798704694,
       "first_candle_time": 1798704900,
       "status": "OPEN",
       "result": null,
