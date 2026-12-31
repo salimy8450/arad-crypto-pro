@@ -119,10 +119,6 @@
     "type": "WATCH",
     "sent_at": 1798333442
   },
-  "ENA_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798061859
-  },
   "TRX_USDT|SHORT": {
     "type": "EARLY",
     "sent_at": 1798099179
@@ -174,10 +170,6 @@
   "WAL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798411950
-  },
-  "SNDK_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798061860
   },
   "1000000BABYDOGE_USDT|SHORT": {
     "type": "EARLY",
@@ -521,7 +513,7 @@
   },
   "HOLO_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798452784
+    "sent_at": 1798680354
   },
   "CC_USDT|SHORT": {
     "type": "EARLY",
@@ -609,7 +601,7 @@
   },
   "TRUMPSOL_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798640310
+    "sent_at": 1798680354
   },
   "USUAL_USDT|LONG": {
     "type": "WATCH",
@@ -642,5 +634,17 @@
   "ENJ_USDT|LONG": {
     "type": "CONFIRMED",
     "sent_at": 1798663882
+  },
+  "ANT_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798680354
+  },
+  "BANK_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798680354
+  },
+  "AT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798680355
   }
 }
