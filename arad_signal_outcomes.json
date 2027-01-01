@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "HOT_USDT|SHORT|EARLY|1794463624",
-      "symbol": "HOT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.000398,
-      "sl": 0.0003995694475366591,
-      "tp": [
-        0.00039643055246334094,
-        0.0003956458286950114
-      ],
-      "created_at": 1794463624,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 2,
-      "exit_candle": 1794464700
-    },
-    {
       "id": "AKT_USDT|SHORT|EARLY|1794463626",
       "symbol": "AKT_USDT",
       "direction": "SHORT",
@@ -9930,6 +9912,27 @@
       ],
       "created_at": 1798827266,
       "first_candle_time": 1798827300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "TIA_USDT|LONG|EARLY|1798846911",
+      "symbol": "TIA_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.241,
+      "sl": 0.2395373675361771,
+      "tp": [
+        0.24246263246382288,
+        0.24319394869573432,
+        0.24392526492764577,
+        0.2446565811595572,
+        0.24538789739146866,
+        0.24685052985529155
+      ],
+      "created_at": 1798846911,
+      "first_candle_time": 1798847100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
