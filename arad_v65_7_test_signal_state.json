@@ -71,10 +71,6 @@
     "type": "WATCH",
     "sent_at": 1798381657
   },
-  "DOGE_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798230146
-  },
   "XRP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798663878
@@ -94,10 +90,6 @@
   "HAEDAL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798381658
-  },
-  "SAHARA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798230143
   },
   "EVAA_USDT|SHORT": {
     "type": "EARLY",
@@ -143,21 +135,9 @@
     "type": "WATCH",
     "sent_at": 1798570776
   },
-  "MINA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798230141
-  },
-  "DOLO_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798230145
-  },
   "1000PEPE_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798425007
-  },
-  "BB_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798230146
   },
   "COIN_USDT|SHORT": {
     "type": "EARLY",
@@ -598,5 +578,33 @@
   "2Z_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798827269
+  },
+  "TIA_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798846913
+  },
+  "FET_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798846916
+  },
+  "ILV_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798846918
+  },
+  "WCT_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798846920
+  },
+  "WCT_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798846921
+  },
+  "C98_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798846921
+  },
+  "SPELL_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798846922
   }
 }
