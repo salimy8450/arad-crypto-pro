@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "VKTX_USDT|LONG|EARLY|1794463615",
-      "symbol": "VKTX_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 28.39,
-      "sl": 28.365804999999998,
-      "tp": [
-        28.414195000000003,
-        28.426292500000002
-      ],
-      "created_at": 1794463615,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794473100
-    },
-    {
       "id": "XVG_USDT|SHORT|EARLY|1794463618",
       "symbol": "XVG_USDT",
       "direction": "SHORT",
@@ -9922,6 +9904,27 @@
       ],
       "created_at": 1798754536,
       "first_candle_time": 1798754700,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "SAFE_USDT|SHORT|EARLY|1798798439",
+      "symbol": "SAFE_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.05806,
+      "sl": 0.05838793980810914,
+      "tp": [
+        0.05773206019189086,
+        0.057568090287836285,
+        0.05740412038378172,
+        0.05724015047972715,
+        0.057076180575672576,
+        0.056748240767563435
+      ],
+      "created_at": 1798798439,
+      "first_candle_time": 1798798500,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
