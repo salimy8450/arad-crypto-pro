@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SPACE_USDT|SHORT|EARLY|1794463622",
-      "symbol": "SPACE_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.003116,
-      "sl": 0.003136095945716206,
-      "tp": [
-        0.0030959040542837936,
-        0.0030858560814256905
-      ],
-      "created_at": 1794463622,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794466800
-    },
-    {
       "id": "HOT_USDT|SHORT|EARLY|1794463624",
       "symbol": "HOT_USDT",
       "direction": "SHORT",
@@ -9931,6 +9913,23 @@
       ],
       "created_at": 1798798444,
       "first_candle_time": 1798798500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "NEAR_USDT|SHORT|EARLY|1798827266",
+      "symbol": "NEAR_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 2.697,
+      "sl": 2.7451802764658324,
+      "tp": [
+        2.6488197235341677,
+        2.6247295853012513
+      ],
+      "created_at": 1798827266,
+      "first_candle_time": 1798827300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
