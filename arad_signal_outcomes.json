@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "XVG_USDT|SHORT|EARLY|1794463618",
-      "symbol": "XVG_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.001892,
-      "sl": 0.0019056576924997343,
-      "tp": [
-        0.0018783423075002658,
-        0.0018715134612503985
-      ],
-      "created_at": 1794463618,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794466800
-    },
-    {
       "id": "SLX_USDT|SHORT|EARLY|1794463620",
       "symbol": "SLX_USDT",
       "direction": "SHORT",
@@ -9924,6 +9906,27 @@
         0.056748240767563435
       ],
       "created_at": 1798798439,
+      "first_candle_time": 1798798500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ZRO_USDT|SHORT|EARLY|1798798440",
+      "symbol": "ZRO_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.5667,
+      "sl": 0.5690900691247999,
+      "tp": [
+        0.5643099308752001,
+        0.5631148963128001,
+        0.5619198617504002,
+        0.5607248271880003,
+        0.5595297926256003,
+        0.5571397235008004
+      ],
+      "created_at": 1798798440,
       "first_candle_time": 1798798500,
       "status": "OPEN",
       "result": null,
