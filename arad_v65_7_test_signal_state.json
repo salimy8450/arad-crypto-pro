@@ -111,10 +111,6 @@
     "type": "EARLY",
     "sent_at": 1798589482
   },
-  "KAT_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798183186
-  },
   "HYPE_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798398184
@@ -139,25 +135,9 @@
     "type": "WATCH",
     "sent_at": 1798265702
   },
-  "RESOLV_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798183190
-  },
-  "TSM_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798183190
-  },
   "BICO_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798640303
-  },
-  "FLOCK_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798183191
-  },
-  "JTO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798183191
   },
   "ICNT_USDT|LONG": {
     "type": "EARLY",
@@ -606,5 +586,37 @@
   "BTC_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798771087
+  },
+  "SAFE_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798798440
+  },
+  "ZRO_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798798442
+  },
+  "SEI_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798798442
+  },
+  "REZ_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798798442
+  },
+  "LINEA_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798798443
+  },
+  "COOKIE_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798798443
+  },
+  "TNSR_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798798443
+  },
+  "TRX_USDT|LONG": {
+    "type": "CONFIRMED",
+    "sent_at": 1798798445
   }
 }
