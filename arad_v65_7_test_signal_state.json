@@ -35,10 +35,6 @@
     "type": "WATCH",
     "sent_at": 1798570775
   },
-  "MIRA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798160202
-  },
   "1000PEPE_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798611162
@@ -59,10 +55,6 @@
     "type": "WATCH",
     "sent_at": 1798589486
   },
-  "ROBO_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798160203
-  },
   "PIXEL_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798308157
@@ -73,7 +65,7 @@
   },
   "ARB_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798663879
+    "sent_at": 1798771087
   },
   "RIVER_USDT|LONG": {
     "type": "WATCH",
@@ -142,18 +134,6 @@
   "TAC_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798355066
-  },
-  "SAHARA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798160203
-  },
-  "WOO_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798160203
-  },
-  "MINA_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798160204
   },
   "BNB_USDT|SHORT": {
     "type": "WATCH",
@@ -517,7 +497,7 @@
   },
   "TRUMPSOL_USDT|LONG": {
     "type": "WATCH",
-    "sent_at": 1798680354
+    "sent_at": 1798771087
   },
   "USUAL_USDT|LONG": {
     "type": "WATCH",
@@ -614,5 +594,17 @@
   "SNDK_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798754539
+  },
+  "NEAR_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798771086
+  },
+  "2Z_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798771086
+  },
+  "BTC_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798771087
   }
 }
