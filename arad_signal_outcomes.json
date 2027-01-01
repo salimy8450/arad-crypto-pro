@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "AKT_USDT|SHORT|EARLY|1794463626",
-      "symbol": "AKT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.5955,
-      "sl": 0.6008852863315368,
-      "tp": [
-        0.5901147136684632,
-        0.5874220705026949
-      ],
-      "created_at": 1794463626,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794466500
-    },
-    {
       "id": "BNT_USDT|SHORT|EARLY|1794463628",
       "symbol": "BNT_USDT",
       "direction": "SHORT",
@@ -9932,6 +9914,27 @@
         0.24685052985529155
       ],
       "created_at": 1798846911,
+      "first_candle_time": 1798847100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "FET_USDT|LONG|EARLY|1798846914",
+      "symbol": "FET_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.06962,
+      "sl": 0.06923634118031968,
+      "tp": [
+        0.07000365881968032,
+        0.07019548822952049,
+        0.07038731763936064,
+        0.07057914704920079,
+        0.07077097645904096,
+        0.07115463527872128
+      ],
+      "created_at": 1798846914,
       "first_candle_time": 1798847100,
       "status": "OPEN",
       "result": null,
