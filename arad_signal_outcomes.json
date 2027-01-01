@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "BNT_USDT|SHORT|EARLY|1794463628",
-      "symbol": "BNT_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.257,
-      "sl": 0.2578518920331621,
-      "tp": [
-        0.2561481079668379,
-        0.2557221619502569
-      ],
-      "created_at": 1794463628,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "OPENAI_USDT|LONG|EARLY|1794463630",
       "symbol": "OPENAI_USDT",
       "direction": "LONG",
@@ -9935,6 +9917,27 @@
         0.07115463527872128
       ],
       "created_at": 1798846914,
+      "first_candle_time": 1798847100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ILV_USDT|LONG|EARLY|1798846917",
+      "symbol": "ILV_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 1.851,
+      "sl": 1.8437705299351639,
+      "tp": [
+        1.858229470064836,
+        1.8618442050972541,
+        1.8654589401296722,
+        1.8690736751620902,
+        1.8726884101945083,
+        1.8799178802593444
+      ],
+      "created_at": 1798846917,
       "first_candle_time": 1798847100,
       "status": "OPEN",
       "result": null,
