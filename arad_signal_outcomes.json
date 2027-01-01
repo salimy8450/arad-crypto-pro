@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "OPENAI_USDT|LONG|EARLY|1794463630",
-      "symbol": "OPENAI_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 1271.04,
-      "sl": 1266.727787280793,
-      "tp": [
-        1275.3522127192068,
-        1277.5083190788102
-      ],
-      "created_at": 1794463630,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794465000
-    },
-    {
       "id": "TRB_USDT|SHORT|EARLY|1794463632",
       "symbol": "TRB_USDT",
       "direction": "SHORT",
@@ -9938,6 +9920,27 @@
         1.8799178802593444
       ],
       "created_at": 1798846917,
+      "first_candle_time": 1798847100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "WCT_USDT|LONG|EARLY|1798846919",
+      "symbol": "WCT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02278,
+      "sl": 0.022682488484977108,
+      "tp": [
+        0.022877511515022896,
+        0.022926267272534342,
+        0.02297502303004579,
+        0.023023778787557236,
+        0.023072534545068683,
+        0.023170046060091577
+      ],
+      "created_at": 1798846919,
       "first_candle_time": 1798847100,
       "status": "OPEN",
       "result": null,
