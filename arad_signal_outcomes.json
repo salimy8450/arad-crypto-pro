@@ -1,28 +1,6 @@
 {
   "signals": [
     {
-      "id": "LINEA_USDT|SHORT|EARLY|1794465169",
-      "symbol": "LINEA_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.00206,
-      "sl": 0.002062870734876808,
-      "tp": [
-        0.0020571292651231925,
-        0.0020556938976847884,
-        0.0020542585302463848,
-        0.002052823162807981,
-        0.002051387795369577,
-        0.0020485170604927693
-      ],
-      "created_at": 1794465169,
-      "first_candle_time": 1794465300,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 3,
-      "exit_candle": 1794465300
-    },
-    {
       "id": "ZBT_USDT|SHORT|EARLY|1794465171",
       "symbol": "ZBT_USDT",
       "direction": "SHORT",
@@ -9949,6 +9927,27 @@
       ],
       "created_at": 1798887248,
       "first_candle_time": 1798887300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "POL_USDT|LONG|EARLY|1798909985",
+      "symbol": "POL_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.0506,
+      "sl": 0.05032283707208815,
+      "tp": [
+        0.05087716292791185,
+        0.051015744391867776,
+        0.0511543258558237,
+        0.05129290731977962,
+        0.051431488783735546,
+        0.051708651711647395
+      ],
+      "created_at": 1798909985,
+      "first_candle_time": 1798910100,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
