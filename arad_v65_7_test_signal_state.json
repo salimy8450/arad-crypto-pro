@@ -139,45 +139,9 @@
     "type": "WATCH",
     "sent_at": 1798425007
   },
-  "COIN_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798244400
-  },
   "FOGO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798355066
-  },
-  "MELANIA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798244407
-  },
-  "MANA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798244410
-  },
-  "SOL_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798244413
-  },
-  "AXIS_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798244414
-  },
-  "VANA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798244415
-  },
-  "USD1_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798244415
-  },
-  "CAP_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798244416
-  },
-  "OPG_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798244417
   },
   "XAI_USDT|LONG": {
     "type": "EARLY",
@@ -508,8 +472,8 @@
     "sent_at": 1798734197
   },
   "TRIA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798754535
+    "type": "WATCH",
+    "sent_at": 1798861464
   },
   "BIO_USDT|SHORT": {
     "type": "EARLY",
@@ -525,7 +489,7 @@
   },
   "SNDK_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798754539
+    "sent_at": 1798861464
   },
   "NEAR_USDT|SHORT": {
     "type": "EARLY",
@@ -552,8 +516,8 @@
     "sent_at": 1798798442
   },
   "REZ_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798798442
+    "type": "EARLY",
+    "sent_at": 1798861461
   },
   "LINEA_USDT|LONG": {
     "type": "WATCH",
@@ -593,7 +557,7 @@
   },
   "WCT_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1798846920
+    "sent_at": 1798861463
   },
   "WCT_USDT|SHORT": {
     "type": "WATCH",
@@ -601,10 +565,22 @@
   },
   "C98_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798846921
+    "sent_at": 1798861465
   },
   "SPELL_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798846922
+  },
+  "XRP_USDT|LONG": {
+    "type": "EARLY",
+    "sent_at": 1798861458
+  },
+  "HEMI_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798861465
+  },
+  "LAYER_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798861466
   }
 }
