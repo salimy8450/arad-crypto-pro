@@ -3,10 +3,6 @@
     "type": "WATCH",
     "sent_at": 1798887250
   },
-  "INIT_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798290467
-  },
   "STRK_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798425004
@@ -48,8 +44,8 @@
     "sent_at": 1798611162
   },
   "FOGO_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798308157
+    "type": "WATCH",
+    "sent_at": 1798909988
   },
   "OGN_USDT|LONG": {
     "type": "WATCH",
@@ -74,10 +70,6 @@
   "XRP_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798663878
-  },
-  "UAI_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798290462
   },
   "GMT_USDT|SHORT": {
     "type": "WATCH",
@@ -124,8 +116,8 @@
     "sent_at": 1798827269
   },
   "BICO_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798640303
+    "type": "WATCH",
+    "sent_at": 1798909987
   },
   "CELR_USDT|SHORT": {
     "type": "WATCH",
@@ -142,26 +134,6 @@
   "NEAR_USDT|LONG": {
     "type": "WATCH",
     "sent_at": 1798514410
-  },
-  "SKYAI_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798290460
-  },
-  "IDOL_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798290466
-  },
-  "EIGEN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798290466
-  },
-  "WLD_USDT|LONG": {
-    "type": "WATCH",
-    "sent_at": 1798290467
-  },
-  "MON_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798290467
   },
   "BLESS_USDT|LONG": {
     "type": "WATCH",
@@ -313,7 +285,7 @@
   },
   "POL_USDT|LONG": {
     "type": "EARLY",
-    "sent_at": 1798589485
+    "sent_at": 1798909986
   },
   "HYPE_USDT|SHORT": {
     "type": "WATCH",
@@ -582,5 +554,17 @@
   "ATH_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798887251
+  },
+  "STRK_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798909987
+  },
+  "VVV_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798909988
+  },
+  "DASH_USDT|LONG": {
+    "type": "WATCH",
+    "sent_at": 1798909989
   }
 }
