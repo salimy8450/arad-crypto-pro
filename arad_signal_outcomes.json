@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "GTLB_USDT|SHORT|EARLY|1794463636",
-      "symbol": "GTLB_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 46.85,
-      "sl": 46.993425,
-      "tp": [
-        46.706575,
-        46.6348625
-      ],
-      "created_at": 1794463636,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794468300
-    },
-    {
       "id": "SYN_USDT|SHORT|EARLY|1794463639",
       "symbol": "SYN_USDT",
       "direction": "SHORT",
@@ -9943,6 +9925,27 @@
         0.0023470706827912083
       ],
       "created_at": 1798861459,
+      "first_candle_time": 1798861500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "WCT_USDT|LONG|EARLY|1798861462",
+      "symbol": "WCT_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.02195,
+      "sl": 0.02185662589899646,
+      "tp": [
+        0.02204337410100354,
+        0.02209006115150531,
+        0.02213674820200708,
+        0.02218343525250885,
+        0.022230122303010618,
+        0.022323496404014157
+      ],
+      "created_at": 1798861462,
       "first_candle_time": 1798861500,
       "status": "OPEN",
       "result": null,
