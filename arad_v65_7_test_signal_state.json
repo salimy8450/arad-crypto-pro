@@ -1,7 +1,7 @@
 {
   "FF_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798611163
+    "sent_at": 1798887250
   },
   "INIT_USDT|SHORT": {
     "type": "WATCH",
@@ -123,10 +123,6 @@
     "type": "WATCH",
     "sent_at": 1798827269
   },
-  "BNB_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798265702
-  },
   "BICO_USDT|LONG": {
     "type": "EARLY",
     "sent_at": 1798640303
@@ -142,18 +138,6 @@
   "FOGO_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798355066
-  },
-  "XAI_USDT|LONG": {
-    "type": "EARLY",
-    "sent_at": 1798265698
-  },
-  "GALA_USDT|SHORT": {
-    "type": "EARLY",
-    "sent_at": 1798265700
-  },
-  "ENA_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798265700
   },
   "NEAR_USDT|LONG": {
     "type": "WATCH",
@@ -200,8 +184,8 @@
     "sent_at": 1798611165
   },
   "OGN_USDT|SHORT": {
-    "type": "WATCH",
-    "sent_at": 1798333440
+    "type": "EARLY",
+    "sent_at": 1798887247
   },
   "LINK_USDT|SHORT": {
     "type": "WATCH",
@@ -421,7 +405,7 @@
   },
   "ZKP_USDT|SHORT": {
     "type": "WATCH",
-    "sent_at": 1798663880
+    "sent_at": 1798887252
   },
   "ENJ_USDT|LONG": {
     "type": "EARLY",
@@ -582,5 +566,21 @@
   "LAYER_USDT|SHORT": {
     "type": "WATCH",
     "sent_at": 1798861466
+  },
+  "ENA_USDT|SHORT": {
+    "type": "EARLY",
+    "sent_at": 1798887249
+  },
+  "MAV_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798887250
+  },
+  "SQD_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798887251
+  },
+  "ATH_USDT|SHORT": {
+    "type": "WATCH",
+    "sent_at": 1798887251
   }
 }
