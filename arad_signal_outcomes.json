@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "SYN_USDT|SHORT|EARLY|1794463639",
-      "symbol": "SYN_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.12387,
-      "sl": 0.12466908044287385,
-      "tp": [
-        0.12307091955712614,
-        0.12267137933568921
-      ],
-      "created_at": 1794463639,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794464400
-    },
-    {
       "id": "AKAM_USDT|LONG|EARLY|1794465167",
       "symbol": "AKAM_USDT",
       "direction": "LONG",
@@ -9947,6 +9929,27 @@
       ],
       "created_at": 1798861462,
       "first_candle_time": 1798861500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "OGN_USDT|SHORT|EARLY|1798887245",
+      "symbol": "OGN_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.01519,
+      "sl": 0.015226452115679068,
+      "tp": [
+        0.015153547884320932,
+        0.015135321826481397,
+        0.015117095768641864,
+        0.015098869710802331,
+        0.015080643652962796,
+        0.015044191537283728
+      ],
+      "created_at": 1798887245,
+      "first_candle_time": 1798887300,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
