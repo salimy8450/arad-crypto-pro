@@ -1,28 +1,6 @@
 {
   "signals": [
     {
-      "id": "AKAM_USDT|LONG|EARLY|1794465167",
-      "symbol": "AKAM_USDT",
-      "direction": "LONG",
-      "alert_type": "EARLY",
-      "entry": 86.22,
-      "sl": 86.134134,
-      "tp": [
-        86.305866,
-        86.34879899999999,
-        86.39173199999999,
-        86.434665,
-        86.47759799999999,
-        86.56346399999998
-      ],
-      "created_at": 1794465167,
-      "first_candle_time": 1794465300,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794466200
-    },
-    {
       "id": "LINEA_USDT|SHORT|EARLY|1794465169",
       "symbol": "LINEA_USDT",
       "direction": "SHORT",
@@ -9949,6 +9927,27 @@
         0.015044191537283728
       ],
       "created_at": 1798887245,
+      "first_candle_time": 1798887300,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "ENA_USDT|SHORT|EARLY|1798887248",
+      "symbol": "ENA_USDT",
+      "direction": "SHORT",
+      "alert_type": "EARLY",
+      "entry": 0.11338,
+      "sl": 0.11394729511755934,
+      "tp": [
+        0.11281270488244065,
+        0.11252905732366097,
+        0.1122454097648813,
+        0.11196176220610163,
+        0.11167811464732195,
+        0.11111081952976261
+      ],
+      "created_at": 1798887248,
       "first_candle_time": 1798887300,
       "status": "OPEN",
       "result": null,
