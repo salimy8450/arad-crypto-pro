@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "TRB_USDT|SHORT|EARLY|1794463632",
-      "symbol": "TRB_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 14.834,
-      "sl": 14.903015118046433,
-      "tp": [
-        14.764984881953566,
-        14.73047732293035
-      ],
-      "created_at": 1794463632,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "WIN_TP1",
-      "max_tp": 1,
-      "exit_candle": 1794474000
-    },
-    {
       "id": "TNSR_USDT|SHORT|EARLY|1794463634",
       "symbol": "TNSR_USDT",
       "direction": "SHORT",
@@ -9942,6 +9924,23 @@
       ],
       "created_at": 1798846919,
       "first_candle_time": 1798847100,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "XRP_USDT|LONG|EARLY|1798861457",
+      "symbol": "XRP_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.7226,
+      "sl": 0.7194521356919544,
+      "tp": [
+        0.7257478643080456,
+        0.7273217964620684
+      ],
+      "created_at": 1798861457,
+      "first_candle_time": 1798861500,
       "status": "OPEN",
       "result": null,
       "max_tp": 0
