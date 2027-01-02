@@ -1,24 +1,6 @@
 {
   "signals": [
     {
-      "id": "TNSR_USDT|SHORT|EARLY|1794463634",
-      "symbol": "TNSR_USDT",
-      "direction": "SHORT",
-      "alert_type": "EARLY",
-      "entry": 0.02451,
-      "sl": 0.02467344045571935,
-      "tp": [
-        0.024346559544280652,
-        0.024264839316420976
-      ],
-      "created_at": 1794463634,
-      "first_candle_time": 1794463800,
-      "status": "CLOSED",
-      "result": "LOSS_SL",
-      "max_tp": 0,
-      "exit_candle": 1794466800
-    },
-    {
       "id": "GTLB_USDT|SHORT|EARLY|1794463636",
       "symbol": "GTLB_USDT",
       "direction": "SHORT",
@@ -9940,6 +9922,27 @@
         0.7273217964620684
       ],
       "created_at": 1798861457,
+      "first_candle_time": 1798861500,
+      "status": "OPEN",
+      "result": null,
+      "max_tp": 0
+    },
+    {
+      "id": "REZ_USDT|LONG|EARLY|1798861459",
+      "symbol": "REZ_USDT",
+      "direction": "LONG",
+      "alert_type": "EARLY",
+      "entry": 0.002316,
+      "sl": 0.002308232329302198,
+      "tp": [
+        0.002323767670697802,
+        0.002327651506046703,
+        0.002331535341395604,
+        0.0023354191767445054,
+        0.002339303012093406,
+        0.0023470706827912083
+      ],
+      "created_at": 1798861459,
       "first_candle_time": 1798861500,
       "status": "OPEN",
       "result": null,
